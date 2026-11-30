@@ -3,6 +3,7 @@
 :canonical_id: § 10
 :order: 1
 :folio: 0027
+:folios: 0027, 0028, 0029, 0030, 0031, 0032
 :breadcrumb_title: § 10 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 § 10. Harmonische Eigenschaften, Pol und Polare am Kreise
 =========================================================
-
-.. folio:: 0027
-   :page: p. 23
 
 Zweites Kapitel.
 ================
@@ -36,15 +34,9 @@ I. Sind :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` Fig. 12 i
 
 .. collapse:: Archival Plate — Folio 0027, Fig. 12 (1895, S. 23)
 
-   .. picture:: 0027.g1.png
-      :alt: Archivalischer Scan von Fig. 12 (Ostwalds Klassiker Nr. 60, S. 23)
-
 Die Strahlen :math:`b, d` begegnen dem genannten Kreise :math:`M` zum zweiten Male in :math:`\mathfrak{e}, \mathfrak{f}`. Da Winkel [30] :math:`(bc) = (dc)`, so
 
 .. [*] Obschon diese Eigenschaften zu dem Hauptzwecke dieser Schrift (drittes Kapitel) wenig dienlich sind, so werden sie dennoch hier kurz entwickelt, und zwar deshalb, weil sie an und für sich interessant sind, in den Lehrbüchern aber noch fast gänzlich fehlen, und weil sie sich hier aus den vorhergehenden Betrachtungen leicht und elementar ableiten lassen.
-
-.. folio:: 0028
-   :page: p. 24
 
 ist auch Bogen :math:`\mathfrak{ec} = \mathfrak{fc}`. Daher folgt, wenn man die gleichen Sehnen :math:`\mathfrak{ec}, \mathfrak{fc}` zieht, dass Winkel :math:`\gamma = \delta` und Winkel :math:`\mathfrak{edc} = \mathfrak{fdc}`; und hieraus folgt weiter, dass der zu den drei Strahlen :math:`\mathfrak{be}, \mathfrak{bc}, \mathfrak{bf}` gehörige, dem :math:`\mathfrak{bc}` zugeordnete, vierte harmonische Strahl :math:`\mathfrak{bq}` zu :math:`\mathfrak{bc}` senkrecht ist und mit den beiden übrigen Strahlen :math:`\mathfrak{be}` (oder :math:`\mathfrak{b}B`), :math:`\mathfrak{bf}` gleiche Winkel bildet, nämlich Winkel :math:`\alpha = \beta`, und dass ebenso der zu den drei Strahlen :math:`\mathfrak{de}, \mathfrak{dc}, \mathfrak{df}` gehörige, dem :math:`\mathfrak{dc}` zugeordnete, vierte harmonische Strahl :math:`\mathfrak{dx}` zu dem Strahle :math:`\mathfrak{dc}` senkrecht ist, und mit den zwei übrigen :math:`\mathfrak{de}, \mathfrak{df}` gleiche Winkel bildet. Vermöge dieser harmonischen Strahlen folgt endlich weiter, dass :math:`\mathfrak{d}, \mathfrak{f}, \mathfrak{v}, B` und ebenso :math:`B, \mathfrak{b}, \mathfrak{e}, \mathfrak{x}` vier harmonische Punkte sind.
 
@@ -54,24 +46,15 @@ Aus diesen Betrachtungen folgt unter andern der nachstehende Satz.
 
 »Zieht man durch irgend einen festen Punkt, :math:`\mathfrak{b}` oder :math:`\mathfrak{d}`, beliebige Gerade, wie etwa :math:`B\mathfrak{bex}` oder :math:`\mathfrak{dfv}B`, welche einen festen Kreis :math:`M` schneiden, so ist der Ort desjenigen Punktes, :math:`\mathfrak{x}` oder :math:`\mathfrak{v}`, welcher zu den zwei Durchschnittspunkten, :math:`B` und :math:`\mathfrak{e}`, oder :math:`\mathfrak{f}` und :math:`B`, und zu jenem festen Punkte, :math:`\mathfrak{b}` oder :math:`\mathfrak{d}`, der vierte, dem letzteren zugeordnete, harmonische Punkt ist, eine bestimmte Gerade, :math:`\mathfrak{xd}` oder :math:`\mathfrak{pb}`, welche auf demjenigen Durchmesser des Kreises senkrecht steht, der durch den festen Punkt geht, :math:`\mathfrak{abcd}`, und welche ausserhalb des Kreises liegt (:math:`\mathfrak{xd}`) oder ihn schneidet (:math:`\mathfrak{pb}`), je nachdem der feste Punkt innerhalb (:math:`\mathfrak{b}`) oder ausserhalb (:math:`\mathfrak{d}`) desselben sich befindet.« »Im letzteren Falle, wo der feste Punkt :math:`\mathfrak{d}` ausserhalb des Kreises liegt, schneidet die genannte zugehörige Orts-Gerade :math:`\mathfrak{pb}` den Kreis in denjenigen Punkten :math:`\mathfrak{p}, \mathfrak{q}`, in welchen er von den durch den festen Punkt :math:`\mathfrak{d}` gehenden Tangenten :math:`\mathfrak{dp}, \mathfrak{dq}` berührt wird.«
 
-.. folio:: 0029
-   :page: p. 25
-
 Vermöge dieser gegenseitigen Beziehung des jedesmaligen festen Punktes, :math:`\mathfrak{b}` oder :math:`\mathfrak{d}`, und der zugehörigen Orts-Geraden, :math:`\mathfrak{xd}` oder :math:`\mathfrak{pb}`, heisst jener [32] der »harmonische Pol« der letztern, und diese heisst die »Harmonische« jenes Punktes in Bezug auf den festen Kreis.
 
 II. Zieht man aus dem festen Punkt :math:`\mathfrak{d}` irgend zwei Secanten durch den Kreis :math:`M`, etwa :math:`\mathfrak{dg}` und :math:`\mathfrak{di}`, so bestimmen die vier Durchschnittspunkte :math:`\mathfrak{e}, \mathfrak{g}, \mathfrak{h}, \mathfrak{i}` vier Gerade :math:`\mathfrak{hel}, \mathfrak{igl}, \mathfrak{eki}, \mathfrak{gkh}`, oder ein vollständiges Vierseit, dessen Diagonalen einander harmonisch schneiden (§ 4), sodass also die zwei Diagonalen :math:`\mathfrak{eg}` und :math:`\mathfrak{hi}` von der dritten :math:`\mathfrak{kl}` in denjenigen Punkten :math:`\mathfrak{n}` und :math:`\mathfrak{m}` geschnitten werden, welche zu den drei Punkten :math:`\mathfrak{d}, \mathfrak{e}, \mathfrak{g}` und :math:`\mathfrak{d}, \mathfrak{h}, \mathfrak{i}` die vierten, dem :math:`\mathfrak{d}` zugeordneten, harmonischen Punkte sind; da aber, zufolge des vorstehenden Satzes (I.), die nämlichen Geraden :math:`\mathfrak{deg}, \mathfrak{dhi}` von der Geraden :math:`\mathfrak{pbq}` in denselben harmonischen Punkten :math:`\mathfrak{n}, \mathfrak{m}` geschnitten werden, so muss folglich die Diagonale :math:`\mathfrak{kl}` mit der Geraden :math:`\mathfrak{pq}` zusammenfallen, d. h. die Punkte :math:`\mathfrak{k}, \mathfrak{l}` müssen in der Harmonischen :math:`\mathfrak{pq}` des Punktes :math:`\mathfrak{d}` liegen. Ebenso folgt, dass, wenn man durch den Punkt :math:`\mathfrak{b}` irgend zwei Secanten :math:`B\mathfrak{be}, \mathfrak{abc}` zieht (wovon die letztere nicht Durchmesser zu sein braucht), ihre vier Durchschnittspunkte :math:`B, \mathfrak{e}, \mathfrak{a}, \mathfrak{c}` mit dem Kreise, ein vollständiges Vierseit :math:`\mathfrak{aes}, B\mathfrak{es}, \mathfrak{a}B\mathfrak{r}, \mathfrak{ecr}` bestimmen, dessen dritte Diagonale :math:`\mathfrak{rs}` die zwei übrigen :math:`B\mathfrak{e}, \mathfrak{ac}` in denjenigen Punkten :math:`\mathfrak{x}, \mathfrak{d}` schneiden muss, welche zu den drei Punkten :math:`B, \mathfrak{b}, \mathfrak{e}` und :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}` die vierten, dem :math:`\mathfrak{b}` zugeordneten, harmonischen Punkte sind, dass folglich die Diagonale :math:`\mathfrak{rs}` mit der Harmonischen :math:`\mathfrak{xd}` des Punktes :math:`\mathfrak{b}` zusammenfällt. Also:
 
 »Zieht man aus irgend einem festen [33] Punkte, :math:`\mathfrak{d}` oder :math:`\mathfrak{b}`, zwei beliebige Secanten, :math:`\mathfrak{dg}, \mathfrak{di}` oder :math:`B\mathfrak{e}, \mathfrak{ac}`, durch einen festen Kreis :math:`M`, so bestimmen ihre vier Durchschnittspunkte, :math:`\mathfrak{e}, \mathfrak{g}, \mathfrak{h}, \mathfrak{i}` oder :math:`B, \mathfrak{e}, \mathfrak{a}, \mathfrak{c}`, ein einfaches) Viereck, (welches jene Secanten zu Diagonalen hat, und dessen gegenüber stehende Seitenpaare, :math:`\mathfrak{he}` und :math:`\mathfrak{ig}`, :math:`\mathfrak{ei}` und :math:`\mathfrak{gh}`, oder :math:`B\mathfrak{e}` und :math:`\mathfrak{ae}`, :math:`\mathfrak{a}B` und :math:`\mathfrak{ec}`, sich auf der Harmonischen, :math:`\mathfrak{pq}` oder :math:`\mathfrak{xd}`, des jedesmaligen festen Punktes, :math:`\mathfrak{d}` oder :math:`\mathfrak{b}`, schneiden, nämlich in den Punkten :math:`\mathfrak{l}, \mathfrak{k}` oder :math:`\mathfrak{s}, \mathfrak{r}`.«
 
-.. folio:: 0030
-   :page: p. 26
-
 III. Zufolge dieses Satzes (II.) muss also die Harmonische des Punktes :math:`\mathfrak{l}`, da :math:`\mathfrak{he}` und :math:`\mathfrak{ig}` zwei durch diesen Punkt gehende Secanten sind, durch die Punkte :math:`\mathfrak{d}` und :math:`\mathfrak{k}` gehen; sie geht aber auch, zufolge (I.), zugleich durch die Berührungspunkte der aus dem Punkt :math:`\mathfrak{l}` an den Kreis gelegten Tangenten. Daraus kann geschlossen werden: dass die Harmonische jedes beliebigen Punktes :math:`\mathfrak{l}`, der in der Geraden :math:`\mathfrak{pq}`, aber jenseits des Kreises, also auf der einen oder andern Seite in deren Verlängerung liegt, durch den harmonischen Pol :math:`\mathfrak{d}` dieser Geraden geht, und dass, umgekehrt: der harmonische Pol jeder durch den festen Punkt :math:`\mathfrak{d}` gehenden Secante in der Harmonischen :math:`\mathfrak{pq}` dieses Punktes, aber jenseits des Kreises liegt; sodass also die in den Durchschnittspunkten der Secante, etwa in :math:`\mathfrak{h}, \mathfrak{i}` bei der Secante :math:`\mathfrak{dhi}`, an den Kreis gelegten Tangenten sich in der genannten Harmonischen schneiden. Es gehen aber auch die Harmonischen aller Punkte, welche innerhalb des Kreises in der Geraden :math:`\mathfrak{pq}`, also in der Strecke :math:`\mathfrak{pq}`, liegen, durch [34] den harmonischen Pol :math:`\mathfrak{d}` dieser Geraden. Denn denkt man sich z. B. die Harmonische des Punktes :math:`\mathfrak{m}`, so muss dieselbe der Geraden :math:`\mathfrak{imh}` in demjenigen Punkte begegnen, welcher zu den drei Punkten :math:`\mathfrak{i}, \mathfrak{m}, \mathfrak{h}` der vierte, dem :math:`\mathfrak{m}` zugeordnete, harmonische Punkt ist (I.), folglich muss sie ihr in :math:`\mathfrak{d}` begegnen.
 
 Ebenso folgt, dass die Harmonische jedes Punktes in der festen Geraden :math:`\mathfrak{xd}` (welche den Kreis nicht schneidet) durch den harmonischen Pol :math:`\mathfrak{b}` der letzteren geht. Denn denkt man sich etwa die Harmonische des Punktes :math:`\mathfrak{x}`, so muss sie der Geraden :math:`\mathfrak{xe}B` in demjenigen Punkte begegnen, welcher zu den drei Punkten :math:`\mathfrak{x}, \mathfrak{e}, B` der vierte, dem :math:`\mathfrak{x}` zugeordnete, harmonische Punkt ist (I.); da aber, zufolge der obigen Betrachtung, der Punkt :math:`\mathfrak{b}` diese Eigenschaft besitzt, so muss sie folglich durch :math:`\mathfrak{b}` gehen. Da der Punkt :math:`\mathfrak{x}` ausserhalb des Kreises liegt, so sind aus ihm Tangenten an diesen möglich, durch deren Berührungspunkte seine Harmonische geht (I.).
-
-.. folio:: 0031
-   :page: p. 27
 
 Aus dieser Betrachtung fliessen unter anderen folgende Sätze:
 
@@ -90,9 +73,6 @@ IV. Die vorstehenden Betrachtungen geben ein bequemes Mittel an die Hand, um die
 Es sei etwa :math:`\mathfrak{d}` oder :math:`\mathfrak{b}` (Fig. 12) der gegebene Punkt. Man ziehe durch denselben zwei beliebige [36] Secanten, etwa :math:`\mathfrak{dg}` und :math:`\mathfrak{di}` oder :math:`B\mathfrak{e}` und :math:`\mathfrak{ac}`, verbinde die vier Durchschnittspunkte :math:`\mathfrak{e}, \mathfrak{g}, \mathfrak{h}, \mathfrak{i}` oder :math:`B, \mathfrak{e}, \mathfrak{a}, \mathfrak{c}`, in welchen sie den Kreis :math:`M` schneiden, paarweise durch zwei Paar Gerade, :math:`\mathfrak{he}, \mathfrak{ig}` und :math:`\mathfrak{hg}, \mathfrak{ie}`, oder :math:`B\mathfrak{e}, \mathfrak{ae}` und :math:`\mathfrak{a}B, \mathfrak{ec}`, so werden ihre Durchschnittspunkte, :math:`\mathfrak{l}` und :math:`\mathfrak{k}` oder :math:`\mathfrak{s}` und :math:`\mathfrak{r}`, in der verlangten Geraden (:math:`\alpha`) liegen, wodurch diese sofort gefunden ist.
 
 Ist ferner etwa die Gerade :math:`\mathfrak{pq}` oder :math:`\mathfrak{xd}` gegeben (:math:`\beta`), so suche man, auf die eben gezeigte Weise, zu irgend zwei Punkten derselben, etwa zu :math:`\mathfrak{l}` und :math:`\mathfrak{m}`, oder :math:`\mathfrak{x}` und :math:`\mathfrak{s}`, die Harmonischen, so wird ihr Durchschnittspunkt, :math:`\mathfrak{d}` oder :math:`\mathfrak{b}`, der verlangte Pol sein (III.).
-
-.. folio:: 0032
-   :page: p. 28
 
 2. »An einen gegebenen Kreis :math:`M` Tangenten zu ziehen, welche durch irgend einen gegebenen (ausserhalb des Kreises liegenden) Punkt :math:`\mathfrak{d}` gehen.«
 

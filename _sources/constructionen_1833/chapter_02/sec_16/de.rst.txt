@@ -3,6 +3,7 @@
 :canonical_id: § 16
 :order: 7
 :folio: 0050
+:folios: 0050, 0051
 :breadcrumb_title: § 16 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 16. Der Punkt der gleichen Potenzen dreier Kreise
 ===================================================
-
-.. folio:: 0050
-   :page: p. 46
 
 § 16.
 -----
@@ -24,9 +22,6 @@ Denkt man sich den Punkt :math:`\mathfrak{q}`, in welchem sich zwei der drei Lin
 Aus dieser Betrachtung ergeben sich folgende Sätze:
 
 *a*) »Die drei Linien der gleichen Potenzen :math:`N_3 Q_3`, :math:`N_2 Q_2`, :math:`N_1 Q_1`, welche zu irgend drei Kreisen in einer Ebene, paarweise genommen, gehören, treffen allemal in irgend einem Punkte :math:`\mathfrak{q}` zusammen, nämlich im Punkte der gleichen Potenzen aller drei Kreise.« Und insbesondere:
-
-.. folio:: 0051
-   :page: p. 47
 
 *b*) »Wenn drei Kreise in einer Ebene einander schneiden, so treffen sich die drei Secanten (oder Sehnen), welche sie, paarweise genommen, gemein haben, allemal in irgend einem Punkte :math:`\mathfrak{q}` (§ 15.).
 

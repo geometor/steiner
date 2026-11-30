@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 2
 :order: 3
 :folio: 0072
+:folios: 0072
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 2: Line Intersecting an Un-Drawn Conic (5 Points or 5 Tangents)
-
-.. folio:: 0072
-   :page: 68
 
 Appendix Problem 2: Line Intersecting an Un-Drawn Conic (5 Points or 5 Tangents)
 ================================================================================

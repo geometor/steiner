@@ -3,14 +3,12 @@
 :breadcrumb_title: § 1
 :order: 1
 :folio: 0007
+:folios: 0007, 0008, 0009
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 1: The Core Principle of Fixed-Circle Straightedge Constructions
 
 .. _steiner-en-s01:
-
-.. folio:: 0007
-   :page: 3
 
 § 1: The Core Principle of Fixed-Circle Straightedge Constructions
 ==================================================================
@@ -33,12 +31,6 @@ The entire reduction rests upon solving eight fundamental auxiliary problems (*F
 8. **Eighth Problem**: To find the mutual intersection points of two given (un-drawn, virtual) circles :math:`(M_1, r_1)` and :math:`(M_2, r_2)`.
 
 Once these eight problems are mastered, any composite construction involving line–line, line–circle, or circle–circle intersections reduces strictly to line–line intersections drawn with the straightedge alone!
-
-.. folio:: 0008
-   :page: 4
-
-.. folio:: 0009
-   :page: 5
 
 .. toctree::
    :hidden:

@@ -3,14 +3,12 @@
 :breadcrumb_title: § 11
 :order: 2
 :folio: 0032
+:folios: 0032, 0033, 0034, 0035, 0036
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 11: The Center of Similitude of Two Figures
 
 .. _steiner-en-s11:
-
-.. folio:: 0032
-   :page: 28
 
 § 11: The Center of Similitude of Two Figures
 =============================================
@@ -25,9 +23,6 @@
 
 .. collapse:: Archival Plate — Folio 0033, Fig. 13 (1895, p. 29)
 
-   .. picture:: 0033.g1.png
-      :alt: Archival scan of Fig. 13 from Ostwald's Klassiker Nr. 60 (p. 29)
-
 Drawing rays in all directions through a fixed point :g:`A <0033.g1:A>`, let every point :g:`a <0033.g1:a>` of plane :math:`E` correspond to a point :g:`a_1 <0033.g1:a1>` of plane :math:`E_1` on the same ray :g:`Aa_1 <0033.g1:/ A a1 />` such that all distance pairs :math:`Aa : Aa_1` maintain a constant ratio :math:`n : n_1`.
 
 Six fundamental laws follow (I–VI):
@@ -36,18 +31,6 @@ Six fundamental laws follow (I–VI):
 * **II.** Every line passing through :g:`A` corresponds to itself.
 * **III–IV.** Intersections correspond to intersections, and parallel lines correspond to parallel lines.
 * **V–VI.** Any polygon :g:`abc <0033.g1:< a b c >>` or circle corresponds to a similar and similarly situated polygon :g:`a_1 b_1 c_1 <0033.g1:< a1 b1 c1 >>` or circle. Two figures have an *external* center of similitude :math:`A` when corresponding points lie on the same side of the center, and an *internal* center :math:`I` when they lie on opposite sides.
-
-.. folio:: 0033
-   :page: 29
-
-.. folio:: 0034
-   :page: 30
-
-.. folio:: 0035
-   :page: 31
-
-.. folio:: 0036
-   :page: 32
 
 .. toctree::
    :hidden:

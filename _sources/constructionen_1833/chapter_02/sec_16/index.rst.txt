@@ -3,12 +3,10 @@
 :breadcrumb_title: § 16
 :order: 7
 :folio: 0050
+:folios: 0050, 0051
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 16: The Radical Center of Three Circles
-
-.. folio:: 0050
-   :page: 46
 
 § 16: The Radical Center of Three Circles
 =========================================
@@ -24,9 +22,6 @@ This unique concurrency point :math:`q` is the :term:`point of equal powers <pun
 * **(a)** The three radical axes of three circles concur in one point :math:`q`.
 * **(b)** If three circles intersect pairwise, their three common secant chords concur in :math:`q`.
 * **(c)** If three circles are mutually tangent, their three common tangents at the points of contact concur in :math:`q`.
-
-.. folio:: 0051
-   :page: 47
 
 .. toctree::
    :hidden:

@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 5
 :order: 6
 :folio: 0074
+:folios: 0074
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 5: Tangent at a Point Given Four Tangents and One Point
-
-.. folio:: 0074
-   :page: 70
 
 Appendix Problem 5: Tangent at a Point Given Four Tangents and One Point
 ========================================================================

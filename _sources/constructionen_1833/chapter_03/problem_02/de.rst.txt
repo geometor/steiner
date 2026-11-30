@@ -3,6 +3,7 @@
 :canonical_id: Prob. 2
 :order: 3
 :folio: 0056
+:folios: 0056
 :breadcrumb_title: Prob. 2 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke
 ======================================================================
-
-.. folio:: 0056
-   :page: p. 52
 
 Zweite Aufgabe.
 ^^^^^^^^^^^^^^^

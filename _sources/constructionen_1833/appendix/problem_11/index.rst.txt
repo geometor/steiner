@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 11
 :order: 12
 :folio: 0077
+:folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 11: Tangents from Point to Conic from 3 Tangents & 2 Points
-
-.. folio:: 0077
-   :page: 73
 
 Appendix Problem 11: Tangents from Point to Conic from 3 Tangents & 2 Points
 ============================================================================

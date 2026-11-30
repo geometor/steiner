@@ -3,6 +3,7 @@
 :canonical_id: § 13
 :order: 4
 :folio: 0045
+:folios: 0045, 0046, 0047
 :breadcrumb_title: § 13 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 13. Die vier Aehnlichkeitsaxen dreier Kreise
 ==============================================
-
-.. folio:: 0045
-   :page: p. 41
 
 § 13.
 ^^^^^
@@ -23,13 +21,7 @@
 
 .. collapse:: Archival Plate — Folio 0045, Fig. 16 (1895, S. 41)
 
-   .. picture:: 0045.g1.png
-      :alt: Archivalischer Scan von Fig. 16 (Ostwalds Klassiker Nr. 60, S. 41)
-
 **I.** Betrachtet man in einer Ebene irgend drei Kreise, deren Mittelpunkte :math:`M_1, M_2, M_3` Fig. 16. nicht in einer Geraden liegen, so gehören zu je zwei derselben zwei Aehnlichkeitspunkte, ein äusserer und ein innerer § 12.); es seien :math:`A_3` und :math:`I_3`, :math:`A_2` und :math:`I_2`, :math:`A_1` und :math:`I_1` beziehlich die Aehnlichkeitspunkte der Kreispaare :math:`M_1` und :math:`M_2`, :math:`M_1` und :math:`M_3`, :math:`M_2` und :math:`M_3`. Von diesen sechs Aehnlichkeitspunkten liegen allemal viermal drei in einer Geraden, nämlich die drei äusseren liegen in einer Geraden, und jeder äussere liegt den beiden ihm nicht zugehörigen inneren in einer Geraden; d. h., es ist sowohl :math:`A_3 A_2 A_1` als :math:`A_3 I_2 I_1` als :math:`A_2 I_1 I_3` als :math:`A_1 I_2 I_3` eine Gerade. Denn zieht [56] man z. B. die Gerade :math:`A_3 A_2`, so ist sie, vermöge der Punkte :math:`A_3, A_2`, eine äussere Aehnlichkeitslinie sowohl zu den Kreisen :math:`M_1` und :math:`M_2`, als :math:`M_1` und :math:`M_3`, mithin muss sie auch eine äussere Aehnlichkeitslinie der Kreise :math:`M_2` und :math:`M_3` sein, und als solche durch ihren äusseren Aehnlichkeitspunkt :math:`A_1` gehen. Oder, um sich hiervon augenscheinlicher zu überzeugen, denke man sich aus den Mittelpunkten :math:`M_1, M_2, M_3` der Kreise, nach irgend einer beliebigen Richtung, bis an die Gerade :math:`A_3 A_2` Parallele :math:`M_1 N_1, M_2 N_2, M_3 N_3` gezogen, so verhalten sich diese, vermöge der Aehnlichkeitspunkte :math:`A_3` und :math:`A_2`, wie die Radien der Kreise; also, wenn diese Radien durch :math:`R_1, R_2, R_3` vorgestellt werden, so verhält sich:
-
-.. folio:: 0046
-   :page: p. 42
 
 .. math::
 
@@ -51,9 +43,6 @@ Aehnlicherweise folgen die übrigen drei Fälle. Also:
 2. Wenn die drei Kreise insbesondere alle ausser einander liegen, so schneiden sich ihre gemeinschaftlichen Tangenten in ihren sechs Aehnlichkeitspunkten (§ 12, I., 1., sodass also der vorstehende Satz sich auf die Durchschnittspunkte der sechs Paar Tangenten, welche die Kreise, paarweise genommen, gemein haben, übertragen lässt.
 
 3. Wenn insbesondere der eine Kreis, etwa :math:`M_3`, die beiden übrigen berührt, so sind die zwei Berührungspunkte zugleich entweder (§ 12, I., 2. u. 4., *a* die Aehnlichkeitspunkte :math:`A_1` und :math:`A_2`, oder :math:`I_1` und :math:`I_2`, oder *b*) die Aehnlichkeitspunkte :math:`A_1` und :math:`I_2`, oder :math:`A_2` und :math:`I_1`, je nachdem er sie nämlich *a*) gleichartig, oder *b*) ungleichartig berührt (d. h. in Rücksicht auf äusserlich und innerlich berühren); daher kann man auch sagen 1.): »Wenn irgend zwei Kreise :math:`M_1, M_2` von einem beliebigen dritten Kreise :math:`M_3`
-
-.. folio:: 0047
-   :page: p. 43
 
 berührt werden, so liegen die zwei Berührungspunkte allemal mit dem äusseren (:math:`A_3`) oder inneren :math:`I_3`) Aehnlichkeitspunkt derselben in gerader Linie, je nachdem sie gleichartig oder ungleichartig vom dritten Kreise berührt werden.«
 

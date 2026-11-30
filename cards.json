@@ -59,7 +59,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/steiner/changelog.html",
       "kicker": "GEOMETOR • steiner",
-      "description": "added: Complete auditable archival folio layer in resources/constructionen_1833/ classifying all 94 300-DPI scans (84 content + 10 non-content) via structure_map.json, with page-by-page visually verified <NNNN>.rst diplomatic…",
+      "description": "changed: Adopted photon-platform/publish v0.9.0–v0.10.0 across all 26 geometric construction diagram manifests and src/geometor/steiner/assemble.py: replaced all 26 routine diagram PNGs in docsrc/constructionen_1833/ with calibrated…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "changelog"
@@ -4286,6 +4286,21 @@
         "categories": [
           "curation"
         ]
+      }
+    },
+    "log/26.334-084500/index": {
+      "id": "log/26.334-084500/index",
+      "docname": "log/26.334-084500/index",
+      "type": "log",
+      "title": "Release v0.2.1 — Vector-First Graphic Curation",
+      "url": "https://geometor.github.io/steiner/log/26.334-084500/",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Adopted photon-platform/publish v0.9.0 vector-first graphic curation across all 26 straightedge-and-circle geometric diagram manifests (publish_png: false) and src/geometor/steiner/assemble.py. Removed all 26 superseded routine diagram…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Release v0.2.1 — Vector-First Graphic Curation",
+      "facets": {
+        "date": "2026-11-30 08:45:00"
       }
     },
     "log/index": {

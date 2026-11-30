@@ -3,6 +3,7 @@
 :canonical_id: Prob. 14
 :order: 15
 :folio: 0077
+:folios: 0077
 :breadcrumb_title: Prob. 14 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten
 =========================================================================
-
-.. folio:: 0077
-   :page: p. 73
 
 Aufgabe 14.
 -----------

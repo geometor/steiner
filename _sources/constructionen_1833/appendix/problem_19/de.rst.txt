@@ -3,6 +3,7 @@
 :canonical_id: Prob. 19
 :order: 20
 :folio: 0080
+:folios: 0080
 :breadcrumb_title: Prob. 19 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten
 ==================================================================================
-
-.. folio:: 0080
-   :page: p. 76
 
 Aufgabe 19.
 -----------

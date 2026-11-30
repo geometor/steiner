@@ -3,6 +3,7 @@
 :canonical_id: § 8
 :order: 6
 :folio: 0021
+:folios: 0021, 0022, 0023, 0024
 :breadcrumb_title: § 8 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 8. Constructionen wenn ein Parallelogramm oder zwei Verhältnisse gegeben sind
 ===============================================================================
-
-.. folio:: 0021
-   :page: p. 17
 
 B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind.
 -------------------------------------------------------------------------------------------------------------------------------------------
@@ -25,9 +23,6 @@ I. »Wenn in einer Ebene irgend zwei Paar parallele Gerade, also irgend ein Para
 | *a*) nach allen Richtungen parallele Gerade ziehen, d. h. mit irgend einer gegebenen Geraden durch irgend einen gegebenen Punkt eine Parallele ziehen, und
 | *b*) jede beliebige gegebene Strecke nach irgend einem gegebenen Verhältniss vervielfachen oder theilen.«
 
-.. folio:: 0022
-   :page: p. 18
-
 Es seien :math:`AB` und :math:`DC`, :math:`AD` und :math:`BC` (Fig. 7) die gegebenen Parallelen und mithin :math:`ABCD` das gegebene Parallelogramm, dessen Diagonalen :math:`AC, BD` sich in :math:`E` schneiden.
 
 .. picture:: 0022.g1.svg
@@ -35,9 +30,6 @@ Es seien :math:`AB` und :math:`DC`, :math:`AD` und :math:`BC` (Fig. 7) die gegeb
    :caption: Fig. 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF
 
 .. collapse:: Archival Plate — Folio 0022, Fig. 7 (1895, S. 18)
-
-   .. picture:: 0022.g1.png
-      :alt: Archivalischer Scan von Fig. 7 (Ostwalds Klassiker Nr. 60, S. 18)
 
 Durch den Punkt :math:`E` lege man mit einem der zwei Paar Parallelen, etwa mit :math:`AD, BC`, eine dritte Parallele :math:`EF`, so befindet sich diese offenbar in der Mitte zwischen [23] jenen zweien, d. h. sie ist von beiden gleich weit entfernt, so dass also diese drei Parallelen jede andere Gerade (die nicht mit ihnen parallel ist) in drei solchen Punkten schneiden, wovon der eine in der Mitte zwischen den zwei übrigen liegt.
 
@@ -51,9 +43,6 @@ II. »Wenn in einer Ebene entweder:
 
 | *a*) drei Parallele, welche irgend eine vierte Gerade in gegebenem rationalen Verhältniss schneiden; oder
 | *b*) in zwei Parallelen irgend zwei Strecken,
-
-.. folio:: 0023
-   :page: p. 19
 
 |    welche ein gegebenes rationales [24] Verhältniss zu einander haben; oder
 | *c*) irgend zwei Parallele und irgend eine in gegebenem rationalen Verhältniss getheilte Strecke; oder endlich
@@ -72,9 +61,6 @@ Fall *a*. Schneiden etwa die drei Parallelen :math:`AB, CD, EF` (Fig. 8) eine vi
 
 .. collapse:: Archival Plate — Folio 0023, Fig. 8 (1895, S. 19)
 
-   .. picture:: 0023.g1.png
-      :alt: Archivalischer Scan von Fig. 8 (Ostwalds Klassiker Nr. 60, S. 19)
-
 Um ein anderes Paar Parallele zu erhalten, könnte man auch, zufolge (§ 7), mit der in rationalem Verhältniss getheilten Geraden :math:`AE` irgend [25] eine Parallele ziehen, was aber weitläufiger sein würde, als das erste Verfahren.
 
 Fall *b*. Es seien :math:`AB, CD` (Fig. 8) die gegebenen Parallelen und etwa :math:`AB, CH` die gegebenen Strecken, welche sich verhalten wie zwei gegebene Zahlen :math:`p, q`. Man ziehe durch die Endpunkte der Strecken die Geraden :math:`AC, BH`, die sich in irgend einem Punkte :math:`E` schneiden (man könnte ebenso die Geraden :math:`AH, BC` ziehen), so wird man, vermöge der ähnlichen Dreiecke :math:`AEB, CEH`, z. B. haben
@@ -82,9 +68,6 @@ Fall *b*. Es seien :math:`AB, CD` (Fig. 8) die gegebenen Parallelen und etwa :ma
 .. math::
 
    AE : CE = AB : CH = p : q;
-
-.. folio:: 0024
-   :page: p. 20
 
 mithin ist auch das Verhältniss der Strecken :math:`AC : CE` gegeben, nämlich :math:`= (p - q) : q`, sodass also dadurch der gegenwärtige Fall auf den vorigen (*a*) gebracht ist. Es ist dabei nicht nöthig die dritte Parallele :math:`EF` zu ziehen, was leicht zu sehen ist.
 
@@ -96,9 +79,6 @@ Fall *c*. Sind etwa :math:`A, B` (Fig. 9) die gegebenen Parallelen und :math:`CE
 
 .. collapse:: Archival Plate — Folio 0024, Fig. 9 (1895, S. 20)
 
-   .. picture:: 0024.g1.png
-      :alt: Archivalischer Scan von Fig. 9 (Ostwalds Klassiker Nr. 60, S. 20)
-
 Oder, man ziehe durch irgend einen beliebigen Punkt eine Parallele mit :math:`CE` (§ 7), so hat man die Aufgabe auf die obige (I.) gebracht.
 
 Fall *d*. Sind etwa :math:`AC, DF` (Fig. 10) die gegebenen Strecken, welche durch die Punkte :math:`B, E` in gegebenem Verhältniss getheilt sind, sodass [26] :math:`AB : BC = p : q` und :math:`DE : EF = r : s`, wo :math:`p, q, r, s` gegebene Zahlen sind, so ziehe man durch irgend einen Punkt eine Parallele mit :math:`AC` und durch (denselben oder irgend einen andern Punkt) eine Parallele mit :math:`DF` (§ 7); so hat man die Aufgabe auf die obige (I.) zurückgeführt. Oder man ziehe durch zwei Punkte der einen Geraden, etwa durch :math:`F, E`, mit der andern Geraden :math:`AC` Parallele (§ 7.), so hat man die Aufgabe auf den Fall *a* gebracht, und die Construction wird, in den meisten Fällen, im Ganzen etwas kürzer sein als die vorige.
@@ -108,6 +88,3 @@ Fall *d*. Sind etwa :math:`AC, DF` (Fig. 10) die gegebenen Strecken, welche durc
    :caption: Fig. 10 — Zwei nicht parallele, in B und E rational getheilte Strecken AC, DF
 
 .. collapse:: Archival Plate — Folio 0024, Fig. 10 (1895, S. 20)
-
-   .. picture:: 0024.g2.png
-      :alt: Archivalischer Scan von Fig. 10 (Ostwalds Klassiker Nr. 60, S. 20)

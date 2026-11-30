@@ -3,6 +3,7 @@
 :canonical_id: Prob. 13
 :order: 14
 :folio: 0077
+:folios: 0077
 :breadcrumb_title: Prob. 13 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt
 ==================================================================
-
-.. folio:: 0077
-   :page: p. 73
 
 Aufgabe 13.
 -----------

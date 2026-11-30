@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 8
 :order: 9
 :folio: 0076
+:folios: 0076
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
-
-.. folio:: 0076
-   :page: 72
 
 Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
 ==================================================================

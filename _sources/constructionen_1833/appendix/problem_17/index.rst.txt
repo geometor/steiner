@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 17
 :order: 18
 :folio: 0079
+:folios: 0079
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
-
-.. folio:: 0079
-   :page: 75
 
 Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
 ========================================================================================

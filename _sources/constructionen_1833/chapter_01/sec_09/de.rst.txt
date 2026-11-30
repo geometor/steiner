@@ -3,6 +3,7 @@
 :canonical_id: § 9
 :order: 7
 :folio: 0024
+:folios: 0024, 0025, 0026
 :breadcrumb_title: § 9 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,9 +12,6 @@
 § 9. Senkrechte und Winkel-Operationen bei gegebenem Quadrate
 =============================================================
 
-.. folio:: 0024
-   :page: p. 20
-
 C. Wenn ein Quadrat gegeben ist.
 --------------------------------
 
@@ -21,9 +19,6 @@ C. Wenn ein Quadrat gegeben ist.
 ~~~~
 
 Ausser den Aufgaben, welche vorhin durch Hülfe eines beliebigen Parallelogramms sich lösen liessen (§ 8, I.), können in dem besonderen Falle, wo das Parallelogramm ein Quadrat ist, unter andern noch folgende Aufgaben gelöst werden.
-
-.. folio:: 0025
-   :page: p. 21
 
 »Wenn in einer Ebene irgend ein Quadrat gegeben ist, so soll man:
 
@@ -39,17 +34,11 @@ Es sei :math:`ABCD` (Fig. 11) das gegebene Quadrat, [27] und :math:`E` der Durch
 
 .. collapse:: Archival Plate — Folio 0025, Fig. 11 (1895, S. 21)
 
-   .. picture:: 0025.g1.png
-      :alt: Archivalischer Scan von Fig. 11 (Ostwalds Klassiker Nr. 60, S. 21)
-
 Zieht man durch den Mittelpunkt eine beliebige Gerade :math:`GF`, so ist es leicht, diejenige Gerade :math:`IK` zu finden, welche im Mittelpunkt :math:`E` auf ihr senkrecht steht. Nämlich man zieht aus :math:`F` die Gerade :math:`FH` parallel der Seite :math:`BC` oder :math:`AD` (§ 6, III.), und sodann aus dem Punkt :math:`H`, in welchem sie die Seite :math:`AB` trifft, die Gerade :math:`HI` parallel der Diagonale :math:`AEC` (§ 6, I.), so wird die Gerade :math:`IEK` zu :math:`FEG` senkrecht sein. Denn zufolge dieser Construction ist, wie leicht zu sehen, :math:`FC = HB = BI`, und ferner ist :math:`BE = CE` und Winkel :math:`EBI = ECF`, folglich die Dreiecke :math:`EBI` und :math:`ECF` einander gleich, daher Winkel :math:`BEI = CEF` und folglich Winkel :math:`BEC = IEF =` einem Rechten.
 
 Da aus der Gleichheit der Dreiecke :math:`BEI` und :math:`CEF` ferner folgt, dass :math:`EI = EF`, mithin das Dreieck :math:`IEF` ein gleichschenkliges, so dass also die Gerade :math:`EL`, welche dessen Winkel an der Spitze :math:`E` hälftet, auf der Grundlinie :math:`IF` senkrecht steht: so lässt sich dieser Winkel leicht hälften. Denn zu diesem Endzweck ziehe man :math:`EN` parallel :math:`IF` und :math:`GK`, und ziehe, nach der eben gezeigten Weise, :math:`MEL` rechtwinklig auf :math:`EN`, so wird :math:`EL` den rechten Winkel :math:`IEF` hälften.
 
 Wird nun verlangt, es soll auf eine beliebige gegebene Gerade :math:`gf`, aus irgend einem gegebenen Punkte :math:`i`, ein Perpendikel gefället werden (*a*), so ziehe man durch den Mittelpunkt :math:`E` die Gerade :math:`FG` parallel :math:`fg`, errichtet :math:`KEI` rechtwinklig auf :math:`FEG` und zieht durch den gegebenen Punkt :math:`i` die Gerade [28] :math:`ie` parallel :math:`IEK` (§ 6, I.); so hat man offenbar die Forderung erfüllt. Es ist klar, dass das Verfahren sich gleich bleibt, wenn aus dem Punkte :math:`e`, in der gegebenen Geraden :math:`fg`, auf diese ein Perpendikel errichtet werden soll.
-
-.. folio:: 0026
-   :page: p. 22
 
 Wird ferner verlangt, man soll irgend einen gegebenen rechten Winkel :math:`fei` hälften (*b*), so ziehe man :math:`EF` parallel :math:`ef` und :math:`EI` parallel :math:`ei`, hälftet sofort den Winkel :math:`FEI` mittelst der Geraden :math:`EL` und zieht endlich durch den Punkt :math:`e`, mit :math:`EL` parallel, die Gerade :math:`el`, so wird diese offenbar der Forderung genügen.
 

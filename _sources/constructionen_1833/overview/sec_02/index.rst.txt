@@ -3,14 +3,12 @@
 :breadcrumb_title: § 2
 :order: 2
 :folio: 0009
+:folios: 0009, 0010
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 2: Historical Survey — Mascheroni, Poncelet, Lambert & Brianchon
 
 .. _steiner-en-s02:
-
-.. folio:: 0009
-   :page: 5
 
 § 2: Historical Survey — Mascheroni, Poncelet, Lambert & Brianchon
 ==================================================================
@@ -24,9 +22,6 @@ The question of minimal geometric instruments has a distinguished lineage:
 * Earlier, :person:`Johann Heinrich Lambert <lambert>` in *Freie Perspective* (:cite:`lambert-1759`) and :person:`Charles Julien Brianchon <brianchon>` in *Application de la théorie des transversales* (:cite:`brianchon-1817`) had solved particular linear constructions using straightedge alone by invoking perspective and transversal properties.
 
 The present work provides the first systematic, elementary, and complete realization of Poncelet's theorem, organized into three chapters and an appendix on conic sections, relying on propositions developed in part within the first volume of Steiner's *Systematische Entwickelung* (:cite:`steiner-1832`).
-
-.. folio:: 0010
-   :page: 6
 
 .. toctree::
    :hidden:

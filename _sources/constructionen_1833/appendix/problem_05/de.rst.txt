@@ -3,6 +3,7 @@
 :canonical_id: Prob. 5
 :order: 6
 :folio: 0074
+:folios: 0074
 :breadcrumb_title: Prob. 5 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten
 =============================================================
-
-.. folio:: 0074
-   :page: p. 70
 
 Aufgabe 5.
 ----------
