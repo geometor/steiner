@@ -24,32 +24,266 @@
       "image": "https://geometor.github.io/steiner/_static/figures/fig_mascheroni_steiner_duality.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/brianchon-1817": {
+      "id": "bibliography/brianchon-1817",
+      "docname": "bibliography/brianchon-1817",
+      "type": "reference",
+      "title": "Application de la théorie des transversales",
+      "url": "https://geometor.github.io/steiner/bibliography/brianchon-1817.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Charles Julien Brianchon (1817) — Application de la théorie des transversales vi + 96 pp., 4 plates. Bachelier, Paris. Transversal methods for harmonic poles and polars cited by Steiner in § 2.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Application de la théorie des transversales",
+      "facets": {
+        "author": "Charles Julien Brianchon",
+        "year": "1817",
+        "year_sort": 1817,
+        "year_display": "1817"
+      },
+      "bib": {
+        "citation_key": "brianchon_1817"
+      },
+      "labels": [
+        "cite-brianchon-1817"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/steiner/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Euclid of Alexandria (1908 / 1926) — The Thirteen Books of Euclid’s Elements Books I–VI (Plane Geometry); GEOMETOR Digital Scriptorium Edition (geometor/euclid & geometor/elements). Cambridge University Press.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/grueson-1825": {
+      "id": "bibliography/grueson-1825",
+      "docname": "bibliography/grueson-1825",
+      "type": "reference",
+      "title": "Des Herrn Abt L. Mascheroni Geometrie des Zirkels",
+      "url": "https://geometor.github.io/steiner/bibliography/grueson-1825.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Johann Philipp de Gruson (1825) — Des Herrn Abt L. Mascheroni Geometrie des Zirkels xvi + 180 S., 8 Kupfertafeln. Schlesinger, Berlin. German translation of Mascheroni’s La Geometria del Compasso studied by…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Des Herrn Abt L. Mascheroni Geometrie des Zirkels",
+      "facets": {
+        "author": "Johann Philipp de Gruson",
+        "year": "1825",
+        "year_sort": 1825,
+        "year_display": "1825"
+      },
+      "bib": {
+        "citation_key": "grueson_1825"
+      },
+      "labels": [
+        "cite-grueson-1825"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/steiner/bibliography.html",
+      "url": "https://geometor.github.io/steiner/bibliography/",
       "kicker": "GEOMETOR • steiner",
-      "description": "§§ 1–22, [1]–[110]; Ostwald’s Klassiker der exakten Wissenschaften Nr. 60, ed. A. J. von Oettingen (1895). Ferdinand Dümmler, Berlin (Wilhelm Engelmann, Leipzig, 1895).",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1863).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-steiner-1833",
-        "cite-steiner-1832",
-        "cite-poncelet-1822",
-        "cite-mascheroni-1797",
-        "cite-mohr-1672",
-        "cite-lambert-1759",
-        "cite-brianchon-1817",
-        "cite-hilbert-1899",
-        "cite-adler-1890",
-        "cite-lemoine-1902",
-        "cite-euclid-elements",
-        "cite-pappus-synagoge",
-        "cite-grueson-1825"
+        "bibliography"
+      ]
+    },
+    "bibliography/lambert-1759": {
+      "id": "bibliography/lambert-1759",
+      "docname": "bibliography/lambert-1759",
+      "type": "reference",
+      "title": "Freie Perspective, oder Anweisung, jeden perspektivischen Aufriß von freyen Stücken und ohne Grundriß zu verfertigen",
+      "url": "https://geometor.github.io/steiner/bibliography/lambert-1759.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Johann Heinrich Lambert (1759 / 1774) — Freie Perspective, oder Anweisung, jeden perspektivischen Aufriß von freyen Stücken und ohne Grundriß zu verfertigen 2 Bände (2. Aufl. Zürich: Heidegger, 1774). Heidegger…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Freie Perspective, oder Anweisung, jeden perspektivischen Aufriß von freyen Stücken und ohne Grundriß zu verfertigen",
+      "facets": {
+        "author": "Johann Heinrich Lambert",
+        "year": "1759",
+        "year_sort": 1759,
+        "year_display": "1759",
+        "edition_year": "1774"
+      },
+      "bib": {
+        "citation_key": "lambert_1759"
+      },
+      "labels": [
+        "cite-lambert-1759"
+      ]
+    },
+    "bibliography/mascheroni-1797": {
+      "id": "bibliography/mascheroni-1797",
+      "docname": "bibliography/mascheroni-1797",
+      "type": "reference",
+      "title": "La Geometria del Compasso",
+      "url": "https://geometor.github.io/steiner/bibliography/mascheroni-1797.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Lorenzo Mascheroni (1797) — La Geometria del Compasso Libri I–XII, §§ 1–213, 18 plates. Eredi di Pietro Galeazzi, Pavia. Classic compass-only treatise proving constructively that every Euclidean…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "La Geometria del Compasso",
+      "facets": {
+        "author": "Lorenzo Mascheroni",
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797"
+      },
+      "bib": {
+        "citation_key": "mascheroni_1797"
+      },
+      "labels": [
+        "cite-mascheroni-1797"
+      ]
+    },
+    "bibliography/mohr-1672": {
+      "id": "bibliography/mohr-1672",
+      "docname": "bibliography/mohr-1672",
+      "type": "reference",
+      "title": "Euclides Danicus, Bestaende udi Too Deele",
+      "url": "https://geometor.github.io/steiner/bibliography/mohr-1672.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Georg Mohr (1672) — Euclides Danicus, Bestaende udi Too Deele Parts I–II, 36 pp. (republished with German translation by J. Hjelmslev, Copenhagen: Høst & Søn, 1928). Jacob van Velsen, Amsterdam. Earliest…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Euclides Danicus, Bestaende udi Too Deele",
+      "facets": {
+        "author": "Georg Mohr",
+        "year": "1672",
+        "year_sort": 1672,
+        "year_display": "1672",
+        "edition_year": "1928"
+      },
+      "bib": {
+        "citation_key": "mohr_1672"
+      },
+      "labels": [
+        "cite-mohr-1672"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis",
+      "url": "https://geometor.github.io/steiner/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Pappus of Alexandria (c. 340 CE) — Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis ed. Friedrich Hultsch (1876–1878); ed. & trans. Alexander Jones (Springer, 1986). Weidmann, Berlin /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/poncelet-1822": {
+      "id": "bibliography/poncelet-1822",
+      "docname": "bibliography/poncelet-1822",
+      "type": "reference",
+      "title": "Traité des propriétés projectives des figures",
+      "url": "https://geometor.github.io/steiner/bibliography/poncelet-1822.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Jean-Victor Poncelet (1822) — Traité des propriétés projectives des figures Tome I, Section III, Chapitre III, §§ 351–358. Bachelier, Paris. First published announcement that all ruler-and-compass constructions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Traité des propriétés projectives des figures",
+      "facets": {
+        "author": "Jean-Victor Poncelet",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "poncelet_1822"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "bibliography/steiner-1832": {
+      "id": "bibliography/steiner-1832",
+      "docname": "bibliography/steiner-1832",
+      "type": "reference",
+      "title": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "url": "https://geometor.github.io/steiner/bibliography/steiner-1832.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Jakob Steiner (1832) — Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander Erster Theil, xvi + 322 pp., 4 plates. Fincke, Berlin. Steiner’s foundational work establishing projective…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832"
+      },
+      "bib": {
+        "citation_key": "steiner_1832"
+      },
+      "labels": [
+        "cite-steiner-1832"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf",
+      "url": "https://geometor.github.io/steiner/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Jakob Steiner (1833) — Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf höheren Unterrichts-Anstalten und zur praktischen Benutzung §§…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833",
+        "edition_year": "1895"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
       ]
     },
     "changelog": {
@@ -4697,6 +4931,55 @@
         "person-steiner"
       ]
     },
+    "sources/adler-1890": {
+      "id": "sources/adler-1890",
+      "docname": "sources/adler-1890",
+      "type": "source_record",
+      "title": "Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen",
+      "url": "https://geometor.github.io/steiner/sources/adler-1890.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "August Adler (1890 / 1906) — Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Math.-Naturwiss.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen",
+      "facets": {
+        "author": "August Adler",
+        "year": "1890",
+        "year_sort": 1890,
+        "year_display": "1890",
+        "edition_year": "1906"
+      },
+      "bib": {
+        "citation_key": "adler_1890"
+      },
+      "labels": [
+        "cite-adler-1890"
+      ]
+    },
+    "sources/hilbert-1899": {
+      "id": "sources/hilbert-1899",
+      "docname": "sources/hilbert-1899",
+      "type": "source_record",
+      "title": "Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/steiner/sources/hilbert-1899.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "David Hilbert (1899) — Grundlagen der Geometrie Siebentes Kapitel: Die geometrischen Konstruktionen auf Grund der Axiome I–IV (§§ 36–39). B. G. Teubner, Leipzig. Rigorous algebraic classification of geometric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -4709,6 +4992,30 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/lemoine-1902": {
+      "id": "sources/lemoine-1902",
+      "docname": "sources/lemoine-1902",
+      "type": "source_record",
+      "title": "Géométrographie, ou Art des constructions géométriques",
+      "url": "https://geometor.github.io/steiner/sources/lemoine-1902.html",
+      "kicker": "GEOMETOR • steiner",
+      "description": "Émile Lemoine (1902) — Géométrographie, ou Art des constructions géométriques Collection Scientia, Série Physico-Mathématique, n° 18 (pp. 74–85: Géométrographie Steinerienne). C. Naud, Éditeur, Paris.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Géométrographie, ou Art des constructions géométriques",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
       ]
     },
     "sources/steiner-1833-1895": {
@@ -4765,20 +5072,17 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-steiner-1833": "bibliography",
-    "cite-steiner-1832": "bibliography",
-    "cite-poncelet-1822": "bibliography",
-    "cite-mascheroni-1797": "bibliography",
-    "cite-mohr-1672": "bibliography",
-    "cite-lambert-1759": "bibliography",
-    "cite-brianchon-1817": "bibliography",
-    "cite-hilbert-1899": "bibliography",
-    "cite-adler-1890": "bibliography",
-    "cite-lemoine-1902": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-pappus-synagoge": "bibliography",
-    "cite-grueson-1825": "bibliography",
+    "cite-brianchon-1817": "bibliography/brianchon-1817",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-grueson-1825": "bibliography/grueson-1825",
+    "bibliography": "bibliography/index",
+    "cite-lambert-1759": "bibliography/lambert-1759",
+    "cite-mascheroni-1797": "bibliography/mascheroni-1797",
+    "cite-mohr-1672": "bibliography/mohr-1672",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-poncelet-1822": "bibliography/poncelet-1822",
+    "cite-steiner-1832": "bibliography/steiner-1832",
+    "cite-steiner-1833": "bibliography/steiner-1833",
     "connect": "connect",
     "constructionen_1833-appendix-summary": "constructionen_1833/appendix/summary",
     "steiner-02-en": "constructionen_1833/chapter_01/index",
@@ -4872,7 +5176,10 @@
     "person-pascal": "people/pascal",
     "person-poncelet": "people/poncelet",
     "person-steiner": "people/steiner",
+    "cite-adler-1890": "sources/adler-1890",
+    "cite-hilbert-1899": "sources/hilbert-1899",
     "sources": "sources/index",
+    "cite-lemoine-1902": "sources/lemoine-1902",
     "source-steiner-1833-1895": "sources/steiner-1833-1895",
     "usage": "usage/index"
   }
