@@ -1,0 +1,10 @@
+Folio 0066 (p. 62) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``62`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[85]`` in the final paragraph between ``Durchmesser`` and ``c_1 d_1`` (square brackets faint/dropped in scan).
+- **Continuity**: Completes ``Anmerkung. 1–2`` of ``Achte Aufgabe, Erster Fall`` from fol. ``0065`` (p. 61), presents ``Zweiter Fall.``, includes Fig. 24, and breaks mid-sentence onto fol. ``0067`` (p. 63).
+- **Plate**: ``0066.g1`` (Fig. 24) sits full-width between the introductory paragraph of ``Zweiter Fall.`` and the construction paragraph.
+- **Scan details**:
+  - ``2\.`` escaped in RST so docutils does not warn on a non-1 enumerated list start.
+  - ``(2. Kapit.).``, ``(Fig. 24)``, and ``(§ 12, III.)`` print with faint/dropped parentheses in the scan; restored cleanly.

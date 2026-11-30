@@ -1,0 +1,8 @@
+Folio 0088 (S. 84) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: ``84   Anmerkungen.`` (omitted from ``0088.rst``).
+- **Signature**: None.
+- **Unit Continuity**: Completes Oettingen's *Anmerkungen* (``appendix/editorial_notes``), including the five numbered endnotes ``1)``–``5)`` keyed to pages 8, 9, 28, 40, and 65.
+- **Faint Print**: Faint closing parenthesis after ``1``, ``2``, and ``5`` in ``1)``, ``2)``, ``5)``; faint closing ``«`` after ``Darstellung``; faint parentheses in ``(dem Vater ... Thermomechanik)`` and ``(An. St. Petersb. 1831)``; faint opening ``»`` in ``»Géométrie`` and ``»Eigenschaften``.
+- **Typography**: Personal names and ``Zu S. <n>.`` lemmas italicized as printed; mathematical symbol :math:`M_1` in endnote 4; ``1895`` orthography preserved verbatim (``Gedächtniss``, ``construiren``, ``Aehnlichkeitspunkten``).

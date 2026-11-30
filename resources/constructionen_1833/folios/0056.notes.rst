@@ -1,0 +1,10 @@
+Folio 0056 (p. 52) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``52`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[71]`` in Zweite Aufgabe (left bracket ``[`` faint/dropped in scan).
+- **Continuity**: Completes Erste Aufgabe (``Anmerkung. 2)``) from fol. ``0055`` (p. 51), presents ``Zweite Aufgabe.`` in full (``.. unit-break:: chapter_03/problem_02``), and opens ``Dritte Aufgabe.`` / ``A. Mittelst Paralleler.`` (``.. unit-break:: chapter_03/problem_03``) before breaking mid-sentence onto fol. ``0057`` (p. 53).
+- **Scan details**:
+  - ``Anmerkung. 2)``: closing parenthesis after ``wären`` is faint/clipped; restored as ``wären)``.
+  - ``Zweite Aufgabe.`` solution: scan prints ``(erste Aufgabe,`` and ``(§ 6, IV..`` with dropped closing parentheses; restored as ``(erste Aufgabe)`` and ``(§ 6, IV.)``.
+  - ``Dritte Aufgabe.``: opening guillemet ``»`` before ``Auf`` is faint/clipped in scan; ``a.`` is printed roman (escaped ``a\.`` in RST so docutils does not start an enumerated list split across folios); opening ``(`` before ``Fig. 19`` and ``nachdem`` are faint/dropped in scan.

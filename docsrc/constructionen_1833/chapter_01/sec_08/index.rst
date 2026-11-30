@@ -59,6 +59,15 @@ II. The exact same universal affine power holds whenever any of the following fo
    .. picture:: 0024.g2.png
       :alt: Archival scan of Fig. 10 from Ostwald's Klassiker Nr. 60 (p. 20)
 
+.. folio:: 0022
+   :page: 18
+
+.. folio:: 0023
+   :page: 19
+
+.. folio:: 0024
+   :page: 20
+
 .. toctree::
    :hidden:
 

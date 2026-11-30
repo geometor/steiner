@@ -21,6 +21,9 @@ Let :math:`B, B_1, B_2` be the vertices of the first triangle and :math:`A, A_1,
 
 *Remark (p. 68)*: The exact same method extends to arbitrary :math:`n`-gons (quadrilaterals, pentagons, etc.).
 
+.. folio:: 0072
+   :page: 68
+
 .. toctree::
    :hidden:
 

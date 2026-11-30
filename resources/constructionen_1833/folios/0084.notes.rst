@@ -1,0 +1,9 @@
+Folio 0084 (S. 80) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: ``80   Jacob Steiner. Die geometrischen Constructionen.`` (omitted from ``0084.rst``).
+- **Signature**: None.
+- **Unit Continuity**: Completes ``appendix/problem_22`` (continuing ``wenn nur / dieselben`` from ``0083``) and closes Steiner's 1833 treatise with an em-dash ``—``.
+- **Footnote**: Author's footnote marked ``*)`` after ``sichtbar sind`` normalized to RST ``[*]_`` / ``.. [*]``; ``Crelle`` italicized as printed.
+- **Printer Typo**: ``ungleiehliegend`` (line 3, broken/transposed type for ``ungleichliegend``) preserved verbatim.
+- **Notation**: Preserves italic Latin (:math:`A, B, a, d, e, a_1, d_1, e_1`).

@@ -38,6 +38,15 @@ Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
 
      \mathrm{Op.}_{\text{Perpendicular}} : 10R_1 + 5R_2, \qquad S = 15, \quad E = 10, \quad N_{\text{circles}} = 0.
 
+.. folio:: 0057
+   :page: 53
+
+.. folio:: 0058
+   :page: 54
+
+.. folio:: 0059
+   :page: 55
+
 .. toctree::
    :hidden:
 

@@ -1,0 +1,32 @@
+:folio: 0041
+:page: 37
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_12
+:title: S. 37 (fol. 0041) — § 12 (Fortsetzung): Fussnote über merkwürdige Punkte des Dreiecks (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+auf einander, und gehen ebenfalls durch den Mittelpunkt :math:`M_1` ihres zugehörigen Kreises«; »und fällt endlich :math:`G` mit der Axe :math:`MM_1` zusammen, so vereinigen sich :math:`G_1, H_1` mit ihr.«\ [*]_
+
+.. [*] Von der grossen Menge von Anwendungen, die aus den Eigenschaften des Aehnlichkeitspunktes sich ableiten lassen, und die ich an einem anderen Orte ausführlich entwickeln werde, will ich hier nur ein Beispiel kurz andeuten, welches den Zusammenhang einiger häufig betrachteten, merkwürdigen Punkte des geradlinigen Dreiecks auf eine eigenthümliche Weise aufklärt, nämlich das folgende Beispiel.
+
+   .. picture:: 0041.g1.svg
+      :alt: Figur 15 — Dreieck abc mit Mittellinien, Höhen, Umkreismittelpunkt M und Neunpunktekreis M₁
+      :caption: Fig. 15 — Merkwürdige Punkte des geradlinigen Dreiecks (§ 12, Fussnote)
+
+   .. collapse:: Archival Plate — Folio 0041, Fig. 15 (1895, S. 37)
+
+      .. picture:: 0041.g1.png
+         :alt: Archivalischer Scan von Fig. 15 (Ostwalds Klassiker Nr. 60, S. 37)
+
+   I. Zieht man in einem beliebigen Dreieck :math:`\mathfrak{abc}` (Fig. 15) aus den Ecken nach den Mitten :math:`\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1` der gegenüber liegenden Seiten gerade Linien :math:`\mathfrak{aa}_1, \mathfrak{bb}_1, \mathfrak{cc}_1`, so schneiden sich diese bekanntlich in einem und demselben Punkte :math:`I` und theilen einander dergestalt, dass sich die Abschnitte einer jeden zu einander verhalten wie :math:`2 : 1`; d. h., es verhält sich:
+
+   .. math::
+
+      1.\quad I\mathfrak{a} : I\mathfrak{a}_1 = I\mathfrak{b} : I\mathfrak{b}_1 = I\mathfrak{c} : I\mathfrak{c}_1 = 2 : 1.
+
+   Daraus folgt also, dass man den Punkt :math:`I` als Aehnlichkeitspunkt (oder Projectionspunkt) eines Beziehungssystems ansehen kann, in welchem :math:`\mathfrak{a}` und :math:`\mathfrak{a}_1`, :math:`\mathfrak{b}` und :math:`\mathfrak{b}_1`, :math:`\mathfrak{c}` und :math:`\mathfrak{c}_1` entsprechende Punkte sind, sodass :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}` der einen Ebene :math:`E` und :math:`\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1` der anderen Ebene :math:`E_1` angehören, oder dass, mit einem Wort, die Dreiecke :math:`\mathfrak{abc}` und :math:`\mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1` entsprechende Dreiecke sind, und dass je zwei ähnlichliegende Punkte, in Bezug auf diese Dreiecke, auch zugleich ähnlichliegende Punkte in Bezug auf den Aehnlichkeitspunkt :math:`I` sind, d. h. mit diesem in einer Geraden liegen, und von ihm nach dem beständigen Verhältniss von :math:`2 : 1` entfernt sind (§ 11).
+
+   Wird nun ferner als bekannt vorausgesetzt, dass die drei Lothe :math:`\mathfrak{a}_1 M, \mathfrak{b}_1 M, \mathfrak{c}_1 M`, welche aus den Mitten :math:`\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1` der Seiten des ersten Dreiecks :math:`\mathfrak{abc}` auf diese Seiten errichtet werden, einander in einem Punkte :math:`M` treffen, nämlich im Mittelpunkte des dem Dreieck umschriebenen Kreises, und wird bemerkt, dass dieselben zugleich auch auf den entsprechenden Seiten des zweiten Dreiecks :math:`\mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1` perpendikular sind (weil diese beziehlich mit jenen parallel sind): so folgt, wenn man jene Lothe für einen Augenblick als zu dem Dreieck :math:`\mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1` gehörend ansieht, vermöge des Aehnlichkeitspunktes :math:`I` unmittelbar, dass auch die ihnen entsprechenden drei Geraden, d. i. die durch die Ecken :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}` des ersten Dreiecks mit jenen Lothen parallelen, und mithin zu den

@@ -32,6 +32,12 @@ a) **Drop a perpendicular** onto any given line :g:`gf <0025.g1:/ g f />` from a
 b) **Bisect any given right angle** (via isosceles right triangle :math:`\triangle IEF` and perpendicular :g:`EL <0025.g1:/ E L />` to :math:`IF`).
 c) **Multiply any given angle** by any integer :math:`n` (repeatedly applying Problem (a) and the harmonic angle-doubling property of § 5, III).
 
+.. folio:: 0025
+   :page: 21
+
+.. folio:: 0026
+   :page: 22
+
 .. toctree::
    :hidden:
 

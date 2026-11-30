@@ -1,0 +1,34 @@
+:folio: 0078
+:page: 74
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_15
+:title: Anhang: Aufgabe 15 und Aufgabe 16 (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+.. unit-break:: appendix/problem_15
+
+Aufgabe 15.
+-----------
+
+»Diejenigen Geraden, welche durch einen gegebenen Punkt gehen und einen durch
+
+   a) drei Tangenten und die Berührungspunkte von zwei derselben, oder
+   b) drei Punkte und die Tangenten in zwei derselben
+
+gegebenen Kegelschnitt berühren, zu finden.«
+
+Wie man sieht, lassen sich z. B. die Aufgaben (8. und 9.) mittelst der Aufgaben (4. und 5.) auf die Aufgaben (2. und 3.) zurückführen, ebenso die Aufgaben (10. und 11.) mittelst der Aufgaben (6. und 7.) auf die Aufgaben (2. und 3.) u. s. w., woraus die Zahl der Auflösungen, welche jeder der gegenwärtigen Aufgaben möglicher Weise zukommen können, leicht zu finden ist.
+
+.. unit-break:: appendix/problem_16
+
+Aufgabe 16.
+-----------
+
+»Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier gemeinschaftlichen Tangenten finden.«
+
+Es mögen die Kegelschnitte durch :math:`K` und :math:`K_1`, ihre gegebenen zwei gemeinschaftlichen Punkte durch :math:`\mathfrak{R}, \mathfrak{S}`, die übrigen gegebenen drei Punkte des Kegelschnitts :math:`K` durch :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` und die des :math:`K_1` durch :math:`\mathfrak{A}_1, \mathfrak{B}_1, \mathfrak{C}_1` bezeichnet und die gesuchten [103] zwei gemeinschaftlichen Punkte :math:`\mathfrak{r}, \mathfrak{s}` genannt werden: dann kann die Aufgabe unter anderen z. B. wie folgt gelöst werden.
+
+Man ziehe etwa die Geraden :math:`\mathfrak{A}\mathfrak{R}` und :math:`\mathfrak{B}\mathfrak{S}, \mathfrak{C}\mathfrak{S}`, suche die Punkte :math:`\mathfrak{a}_1` und :math:`\mathfrak{b}_1, \mathfrak{c}_1`, in welchen sie :math:`K_1` (ausser in :math:`\mathfrak{R}` und :math:`\mathfrak{S}`) zum zweiten Mal schneiden — welches bekanntlich mittelst des Lineals allein leicht geschehen kann, da fünf Punkte von :math:`K_1` gegeben sind — ziehe sofort die Geradenpaare :math:`\mathfrak{A}\mathfrak{B}` und :math:`\mathfrak{a}_1\mathfrak{b}_1`, :math:`\mathfrak{A}\mathfrak{C}` und :math:`\mathfrak{a}_1\mathfrak{c}_1`, nenne die Punkte, in welchen sie sich kreuzen, beziehlich :math:`\mathfrak{p}, \mathfrak{q}`, und ziehe die Gerade :math:`\mathfrak{p}\mathfrak{q}`, so ist diese eine (der gegebenen :math:`\mathfrak{R}\mathfrak{S}` zugeordnete) gemeinschaftliche Secante der zwei Kegelschnitte :math:`K, K_1`, sodass also nur noch nöthig ist, die Durchschnitte derselben mit einem der letzteren zu finden (Aufg. 2. a.), um die in der Aufgabe verlangten Punkte :math:`\mathfrak{r}, \mathfrak{s}` zu haben.

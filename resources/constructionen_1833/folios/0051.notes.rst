@@ -1,0 +1,10 @@
+Folio 0051 (p. 47) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``47`` (outer right).
+- **1833 pagination**: ``[64]`` printed at the left margin immediately above ``B. Von der gemeinschaftlichen Potenz.``.
+- **Continuity**: Completes § 16 from fol. ``0050`` (p. 46), opens ``B. Von der gemeinschaftlichen Potenz.`` / ``§ 17.`` (``.. unit-break:: chapter_02/sec_17``), includes Fig. 18, and breaks mid-sentence at the bottom onto fol. ``0052`` (p. 48).
+- **Plate**: ``0051.g1`` (Fig. 18) sits visually between ``Ge-`` and ``rade Ab_1`` inside the first sentence of § 17; placed immediately under ``§ 17.`` so the opening paragraph remains unsplit for cross-folio merging onto fol. ``0052``.
+- **Scan details / printer quirks**:
+  - In *b)*, ``(oder`` has a faint opening parenthesis, and the closing guillemet ``«`` after ``(§ 15.).`` is omitted in the 1895 print.
+  - In § 17 I, ``(Fig. 18),`` is printed with faint/worn parentheses as ``Fig. 18.,``; bottom line prints ``(§ 12, III..`` with the closing parenthesis broken into a period (transcribed as ``(§ 12, III.).``).

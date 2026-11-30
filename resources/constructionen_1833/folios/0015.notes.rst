@@ -1,0 +1,10 @@
+Folio 0015 (Page 11) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_05`` (completion of § 5, V.–VI.) followed by ``.. unit-break:: chapter_01/sec_06`` before ``II. Constructionen mittelst des Lineals unter gewissen Voraussetzungen.`` / ``A.`` / ``§ 6.``.
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``11`` (right).
+- **Original 1833 Pagination**: ``[13]`` inline in ``erstgenannten [13] Geraden`` (closing bracket ``]`` faintly inked); ``[14]`` inline in ``vorhergehenden [14] Satze`` (opening/closing brackets faintly inked).
+- **Diplomatic & Typography Observations**:
+  - Cross-reference at end of § 5: ``(Vergl. Abhäng. geom. Gestalten, Thl. I. S. 77.)`` preserved verbatim.
+  - Note comma in ``A. Wenn Parallele, oder rational getheilte Strecken gegeben sind.`` as printed.
+- **Cross-Page Continuity**: Completes the opening sentence of § 6 (``muss.``); Folio ``0016`` opens a new paragraph (``Tritt nämlich ...``).

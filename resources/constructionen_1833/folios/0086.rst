@@ -1,0 +1,15 @@
+:folio: 0086
+:page: 82
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/editorial_notes
+:title: Anmerkungen (Fortsetzung)
+:language: de
+:kind: body
+:status: ok
+
+Jetzt nahm auch *Alexander von Humboldt*, dem die Wissenschaft mehrere »Entdeckungen grosser Männer« verdankt, an den Bestrebungen des Bruders theil. *Steiner* ward an der Gewerbeschule als ordentlicher Lehrer angestellt, wo er von 1825 bis 1835 fungirte. Unterdess war schon 1834 für ihn eine ausserordentliche Professur an der Berliner Universität gegründet worden, dank den Bemühungen *Humboldt*'s und *Jacobi*'s, welch letzterer schon seit 1824 an der Universität docirte und seit 1827 als Professor nach Königsberg berufen war. In demselben Jahre 1834 wurde *Steiner* auch zum Mitgliede der Akademie der Wissenschaften gewählt.
+
+*Steiner*'s erste Publicationen fallen genau mit dem Jahre der Begründung des berühmten *Crelle*'schen Journales 1826 zusammen, ja es stützte *Crelle* sein Unternehmen auf die Mitarbeit von *Steiner* und dem sechs Jahre jüngeren, mit letzterem eng befreundeten *Abel*, der von 1825—27 in Berlin lebte und 1829 dorthin übergesiedelt und in die neue Professur eingetreten wäre, wenn nicht der Tod ihn schon im April dieses Jahres ereilt hätte.
+
+Zahlreiche Aufsätze von *Steiner* bringen die ersten 3 Bände des *Crelle*'schen Journales bis zum Jahre 1828. Dann tritt eine Pause ein, die wohl verständlich ist; erst im Jahre 1832 begegnen wir dem berühmten Werke: »Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander, mit Berücksichtigung der Arbeiten alter und neuer Geometer über Porismen, Projections-Methoden, Geometrie der Lage, Transversalen, Dualität und Reciprocität etc.« I. Theil, Berlin bei G. Fincke 1832, und schon im folgenden Jahre 1833 erscheint das vorliegende Bändchen im Verlage von Ferdinand Dümmler in Berlin. Hat das erstgenannte Werk bahnbrechend eine neue Aera der Geometrie inaugurirt, so ist das zweite eine wahre Perle sorgfältiger, umsichtiger, stylvoller Betrachtung. Man gewinnt den Eindruck eines vollendeten Kunstwerkes, in dem Alles motivirt erscheint, an seinem rechten Platze steht, in treffender, bündiger Sprache. Der Anhang (pag. 66—80) dürfte wohl nur von demjenigen verstanden und gewürdigt werden, der das vorangehende Hauptwerk wenigstens in seinem ersten Theil kennt und mit den projectivischen Beziehungen, insbesondere mit der Theorie der sich deckenden projectivischen Geraden vertraut ist, wie solches der Autor auch selbst im § 20 vorliegender Schrift ausspricht. Dieser Anhang wird aber in

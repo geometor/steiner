@@ -1,0 +1,11 @@
+Folio 0021 (Page 17) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_07`` (completion of § 7) followed by ``.. unit-break:: chapter_01/sec_08`` before ``B. Wenn zwei Paar Parallele...`` / ``§ 8.``.
+- **Running Header / Signature**: ``Die geometrischen Constructionen.`` (center) — ``17`` (right); bottom signature ``Ostwald's Klassiker. 60.`` (left) — ``2`` (right).
+- **Original 1833 Pagination**: ``[22]`` at start of line ``[22] so ist x = 3...``.
+- **Diplomatic & Typography Observations**:
+  - In the first numerical example, ``\alpha`` is printed without a closing parenthesis ``)`` (unlike ``\beta)`` below); preserved verbatim.
+  - Closing parenthesis of ``(mittelst des Lineals allein)`` in ``§ 8, I.`` is faintly inked in the scan and restored cleanly.
+  - Items ``a)`` and ``b)`` formatted as a line block to avoid docutils ordinal-list warnings.
+- **Cross-Page Continuity**: Completes the enunciation of ``§ 8, I.``; Folio ``0022`` opens with the construction ``Es seien AB und DC, AD und BC (Fig. 7)...``.

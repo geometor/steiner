@@ -1,0 +1,19 @@
+:folio: 0034
+:page: 30
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_11
+:title: S. 30 (fol. 0034) — § 11 (Fortsetzung): Fundamentalsätze I–IV über den Aehnlichkeitspunkt
+:language: de
+:kind: body
+:status: ok
+
+dass sich die Strecken :math:`\mathfrak{ab}, \mathfrak{a}_1\mathfrak{b}_1` in diesen Geraden, welche durch die genannten Punkte begrenzt werden, ebenso zu einander verhalten, wie die Abstände irgend [39] zweier entsprechenden Punkte vom Punkte :math:`A`; d. h. dass sich verhält :math:`\mathfrak{ab} : \mathfrak{a}_1\mathfrak{b}_1 = n : n_1`. Denn zufolge des Beziehungssystems sind offenbar die Dreiecke :math:`\mathfrak{a}A\mathfrak{b}` und :math:`\mathfrak{a}_1A\mathfrak{b}_1` ähnlich, woraus sofort die ausgesprochenen Behauptungen unmittelbar folgen. Aehnlicher Weise folgt weiter: dass jede der zwei Geraden :math:`\mathfrak{ab}, \mathfrak{a}_1\mathfrak{b}_1` alle Punkte enthält, welche den sämmtlichen Punkten in der anderen Geraden entsprechen; nämlich irgend einem Punkte in der einen Geraden, z. B. dem Punkte :math:`\mathfrak{e}` in der Geraden :math:`\mathfrak{ab}`, entspricht derjenige Punkt :math:`\mathfrak{e}_1` in der anderen Geraden :math:`\mathfrak{a}_1\mathfrak{b}_1`, welcher mit ihm in demselben (durch :math:`A` gehenden) Strahle liegt, sodass also jeder Geraden in der einen Ebene irgend eine bestimmte Gerade in der anderen Ebene entspricht. Daraus fliessen folgende Sätze:
+
+I. »Jeder Geraden in der einen Ebene entspricht eine bestimmte Gerade in der anderen Ebene: d. h. allen Punkten in der ersten Geraden entsprechen die sämmtlichen Punkte in der zweiten Geraden: je zwei solche entsprechende Gerade sind unter sich parallel, und je zwei entsprechende Strecken in zwei solchen Geraden verhalten sich ebenso, wie die Abstände irgend zweier entsprechenden Punkte vom Punkte :math:`A`, also wie :math:`n : n_1`.« Und umgekehrt: »Eine Gerade, die durch irgend zwei Punkte in der einen Ebene geht, entspricht derjenigen Geraden, welche durch die entsprechenden Punkte in der anderen Ebene bestimmt wird.« Ein [40] wesentlicher besonderer Fall hiervon ist der folgende Satz:
+
+II. »In jeder Geraden, welche durch :math:`A` geht, also in jedem Strahl, sind zwei entsprechende Gerade vereinigt.«
+
+III. »Dem Durchschnittspunkte irgend zweier Geraden in der einen Ebene entspricht der Durchschnittspunkt der ihnen entsprechenden Geraden in der anderen Ebene.«
+
+IV. »Zieht man aus irgend zwei entsprechenden Punkten, etwa aus :math:`\mathfrak{a}` und :math:`\mathfrak{a}_1`, nach beliebiger Richtung zwei parallele Strecken, etwa :math:`\mathfrak{ae}` und :math:`\mathfrak{a}_1\mathfrak{e}_1`, die sich dem Beziehungssystem gemäss verhalten, also :math:`\mathfrak{ae} : \mathfrak{a}_1\mathfrak{e}_1 = n : n_1`, so sind ihre anderen Endpunkte,

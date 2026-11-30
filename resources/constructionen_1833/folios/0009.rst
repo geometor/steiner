@@ -1,0 +1,19 @@
+:folio: 0009
+:page: 5
+:unit: overview/sec_02
+:title: § 2. Uebersicht des Inhalts — S. 5
+:language: de
+:status: ok
+
+Ob es mir gelungen sei, den vorgesteckten [4] Zweck auf die einfachste Weise zu erreichen, vermag ich nicht zu entscheiden, auch bin ich nicht einmal überzeugt, ob selbst bei dem von mir eingeschlagenen Weg überall die bequemsten Constructionen angewendet worden sind oder nicht. Wenn indessen der Gegenstand einiges Interesse erregen sollte, so wird, bei dem eifrigen Betriebe der Geometrie in unserer Zeit, das Fehlende bald von Anderen ergänzt werden, und ich dürfte dann wohl auf einige Nachsicht rechnen.
+
+Sind die *Mascheroni*'schen Constructionen für die Mechaniker und besonders zur Anfertigung astronomischer Instrumente von grossem Vortheil, wie er behauptet, so dürften dagegen die gegenwärtigen für die Ingenieurs und Feldmesser von nicht geringerem Nutzen sein, worüber ich jedoch von diesen letztern selbst das sachverständige Urtheil erwarten will.
+
+.. unit-break:: overview/sec_02
+
+§ 2.
+----
+
+Die Sätze und Eigenschaften der Figuren, auf welchen die Lösungen der vorgenannten Aufgaben (§ 1) beruhen, sind unter andern theils im ersten Theil der »Systematischen Entwickelung der Abhängigkeit geometrischer Gestalten von einander« und theils in der Abhandlung »Einige geometrische Betrachtungen« Journal für Mathematik, Bd. I. S. 161 enthalten, so dass also, mit Beziehung auf dieselben, die vorgelegten Aufgaben auf einem Raume von wenig Seiten erledigt werden könnten. Allein da das gegenwärtige Werkchen leicht in Vieler Hände [5] kommen kann, welche jene Schriften nicht besitzen, so hielt ich es für zweckmässig, jene Sätze und Eigenschaften hier kurz zu wiederholen, wobei ich mich bemühte, sie so elementar als möglich darzustellen. Diesem gemäss besteht die gegenwärtige Arbeit aus drei Kapiteln, die folgenden Inhalts sind:
+
+Erstes Kapitel. Einige Eigenschaften geradliniger Figuren, in Rücksicht auf Transversalen, harmonische Strahlen und Punkte; Constructionen mittelst des Lineals allein, unter bestimmten Voraussetzungen, d. h., wenn entweder parallele oder in gegebenem Verhältniss getheilte Gerade gegeben sind, so lassen sich andere der Grösse und Lage nach gegebene Gerade beliebig vervielfachen und theilen, und andere Parallele ziehen, so wie auch rechte Winkel hälften und beliebige gegebene Winkel vervielfachen).

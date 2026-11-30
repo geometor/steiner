@@ -1,0 +1,22 @@
+:folio: 0065
+:page: 61
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_08
+:title: Achte Aufgabe (Fortsetzung) — Erster Fall und Anmerkung 1
+:language: de
+:kind: body
+:status: ok
+
+Radius :math:`b_1 M_1` in :math:`c_1` trifft, welcher letztere Punkt zugleich im Kreise :math:`M_1` liegt; sodann ziehe man ferner den Durchmesser :math:`af`, und sofort die Gerade :math:`fI`, die dem Strahle :math:`Ab_1` im Punkte :math:`a_1` begegnet, welcher zugleich dem Kreise :math:`M_1` angehört (§ 12, III.): so sind alsdann sowohl die zwei Punkte :math:`a` und :math:`b_1`, als :math:`b` und :math:`a_1`, als :math:`d` und :math:`c_1` potenzhaltende Punkte in Bezug auf den Aehnlichkeitspunkt :math:`A` (§ 17, I.); zieht man daher weiter die zwei Paar Sehnen :math:`ad` und :math:`b_1 c_1` (diese verlängert), :math:`bd` und :math:`a_1 c_1`, welche sich in :math:`p`, :math:`q` schneiden, und zieht endlich die Gerade :math:`pq`, so ist diese die gemeinschaftliche Secante der gegebenen Kreise (§ 17, II.), und schneidet den Hülfskreis :math:`M` in den in der Aufgabe geforderten Punkten :math:`\mathfrak{r}`, :math:`\mathfrak{s}`.
+
+.. picture:: 0065.g1.svg
+   :alt: Figur 18 (Wiederholung) — Zwei Kreise M, M_1 und gemeinschaftliche Secante rs (Achte Aufgabe)
+   :caption: Fig. 18 (Wiederholung) — Durchschnittspunkte des Hülfskreises M mit einem gegebenen Kreise M_1 (Achte Aufgabe)
+
+.. collapse:: Archival Plate — Folio 0065, Fig. 18 (Wiederholung) (1895, S. 61)
+
+   .. picture:: 0065.g1.png
+      :alt: Archivalischer Scan von Fig. 18 (Wiederholung) (Ostwalds Klassiker Nr. 60, S. 61)
+
+Anmerkung. 1. Würde ausser den vorausgesetzten Beschränkungen der Hülfsmittel noch die Bedingung hinzugefügt, man solle von dem Kreise :math:`M_1` ausser dem Punkte :math:`b_1` (und dem Mittelpunkte :math:`M_1`) keinen anderen Punkt benutzen, wäre dies etwa durch irgend obwaltende Hindernisse bedingt, so könnte man der Aufgabe mittelst des anderen Kreises :math:`M` allein unter anderen wie folgt genügen. Nachdem man, auf dieselbe Weise, wie vorhin, mittelst der Geraden :math:`b_1 b`, :math:`b_1 c` die Aehnlichkeitspunkte [84] :math:`A`, :math:`I`, sowie die Schneidepunkte :math:`a`, :math:`e` gefunden hätte, fände man mittelst des Strahls :math:`Ac` den Punkt :math:`d` und mittelst des Strahls :math:`bI` den Punkt :math:`g`; sodann mittelst der Sehne :math:`ad` und :math:`eg` den Punkt :math:`p`, und mittelst der Sehnen :math:`ag` und :math:`de` den Punkt :math:`t`; und alsdann lägen diese Punkte :math:`p`, :math:`t` in der gemeinschaftlichen Secante :math:`\mathfrak{rs}` der beiden gegebenen Kreise

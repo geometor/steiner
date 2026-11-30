@@ -1,0 +1,10 @@
+Folio 0062 (p. 58) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``58`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[79]`` in the enunciation and ``[80]`` in the final paragraph (square brackets around ``80`` faint/dropped in scan).
+- **Continuity**: Opens ``Siebente Aufgabe.`` at top of page (``chapter_03/problem_07``) and breaks mid-sentence at the bottom onto fol. ``0063`` (p. 59).
+- **Plate**: ``0062.g1`` (Fig. 23) sits in the left half beside paragraph 2; placed immediately after paragraph 1 so paragraph 2 remains intact.
+- **Scan details**:
+  - Opening guillemet ``»`` before ``Die`` in the enunciation is faint/dropped in scan; restored cleanly.
+  - Several thin parentheses are faint or dropped in the scan: ``(Fig. 23)``, ``(G und M)``, ``(G_1 und M_1)``, ``(g_1, h_1)``, ``(g, h)``, ``(§ 12, I.)``, ``(§ 11)``; restored cleanly.

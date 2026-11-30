@@ -1,0 +1,20 @@
+:folio: 0087
+:page: 83
+:signature: 6*
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/editorial_notes
+:title: Anmerkungen (Fortsetzung)
+:language: de
+:kind: body
+:status: ok
+
+der Hand eines Lehrers, der die Elemente der projectivischen Beziehungen vorzutragen hat, von Werth sein, und wir zweifelten nicht daran, ihn mitaufnehmen zu müssen, und zwar um so mehr, als wir auch die »Systematische Entwickelung etc.« demnächst in den Klassikern zu bringen gedenken. Im Uebrigen ist, mit blosser Ausmerzung der Druckfehler, nach genauer Durchsicht der Text unverändert wiedergegeben worden.
+
+Die Figuren haben wir in den Text gesetzt und dieselben nicht wiederholt, wenn beim Umschlagen des folgenden Blattes die Betrachtung fortgesetzt wird. Es sollte sich der Leser in solchem Falle die Figur selbst reproduciren, ein Verfahren, das auch *Steiner* seinen Schülern stets zu empfehlen pflegte. Die vorliegende Schrift wird auch als Einleitung zum Verständniss der »Geometrischen Constructionen« (*Crelle* Bd. I.) dienen können.
+
+*Steiner*'s Vorlesungen über synthetische Geometrie wurden 1867 herausgegeben und zwar Th. I. »Die Theorie der Kegelschnitte in elementarer Darstellung« von Dr. *C. F. Geiser* und Th. II. »Die Theorie der Kegelschnitte, gestützt auf projectivische Eigenschaften« von Dr. *H. Schröter* (Teubner, Leipzig, 2. Aufl. 1876). Ferner erschienen *Steiner*'s »Gesammelte Werke«, herausgegeben von *Weierstrass*, 2 Bände, (Berlin, Reimer) 1882.
+
+*Steiner* starb am 1. April 1863. Er hatte die letzte Zeit in seiner Heimath gelebt. Dort verkehrte er auch mit der Jugend und stiftete in seiner Geburtsstätte Utzenstorf einen Kopfrechenpreis für die Elementarschule. Der Berliner Akademie der Wissenschaften aber hat er 8000 Thaler zu Preis-Aufgaben aus dem Gebiete der synthetischen Geometrie vermacht.
+
+Wer ein lebendiges Bild von *Steiner*'s Persönlichkeit, von seiner Lehrmethode, von der Art seines Umganges mit Freunden und Schülern und zugleich eine Uebersicht über seine Gesammtleistung gewinnen will, den verweisen wir auf den gediegenen Vortrag seines Landsmannes und Neffen Dr. *C. F. Geiser*: »Zur Erinnerung an *Jacob Steiner*, ein Vortrag, gehalten in Schaffhausen am 22. August 1873«, C. Schmidt, Zürich. Jede Zeile athmet hier die Liebe und Verehrung für den grossen, unsterblichen Meister. Selbst die rauhen Seiten seines Charakters werden mit tiefem Verständniss für das originelle Wesen der gesammten Persönlichkeit in das rechte Licht gestellt.

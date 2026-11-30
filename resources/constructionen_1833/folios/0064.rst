@@ -1,0 +1,26 @@
+:folio: 0064
+:page: 60
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_07
+:title: Siebente Aufgabe (Schluss) und Achte Aufgabe (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+dem Felde, Hindernisse vor, wäre z. B. die gegebene Gerade :math:`G_1` nicht überall zugänglich, sondern wäre sie nur durch zwei Punkte, etwa durch :math:`c_1` und :math:`f_1`, gegeben, die so lägen, dass man nicht von dem einen bis zu dem anderen hinsehen könnte, so würde man auf die angegebene Weise beide Aehnlichkeitspunkte :math:`A` und :math:`I` zugleich benutzen, um jeden der beiden gesuchten Punkte :math:`g_1`, :math:`h_1` als Durchschnittspunkt zweier Strahlen, wovon der eine durch :math:`A` und der andere durch :math:`I` ginge, zu erhalten. In diesem Falle müsste aber der Gang der Auflösung etwas geändert werden. Nämlich man würde zuerst durch [82] die gegebenen Punkte :math:`c_1`, :math:`f_1` die Durchmesser :math:`c_1 M_1`, :math:`f_1 M_1` ziehen, sodann mit diesen parallel die Durchmesser :math:`ab`, :math:`de`, und dann wäre von da an das Weitere wie zuvor.
+
+4\. Wenn der gegebene Radius :math:`M_1 a_1` insbesondere in der Axe :math:`MM_1` läge, z. B. wenn er :math:`M_1 k_1` wäre, wie müsste dann bei der Lösung verfahren werden? Ein ähnlicher besonderer Fall kann bei der vorhergehenden Aufgabe eintreten, wenn nämlich die daselbst gegebene Strecke :math:`M_1 a_1` in der Richtung irgend eines Durchmessers des Hülfskreises :math:`M` liegt, und Aehnliches kann ferner bei der nachfolgenden Aufgabe (8. Aufgabe) stattfinden. Die Lösung dieser besonderen Fälle wird den Liebhabern zur Selbstübung überlassen.
+
+.. unit-break:: chapter_03/problem_08
+
+Achte Aufgabe.
+^^^^^^^^^^^^^^
+
+»Die gegenseitigen Durchschnittspunkte zweier gegebenen Kreise zu finden.«
+
+Erster Fall. Wenn der eine Kreis gezeichnet vorliegt, nämlich der Hülfskreis :math:`M` selbst ist, und der andere Kreis nur der Grösse und Lage nach gegeben ist. Es sei z. B. :math:`M_1` (Fig. 18) der Mittelpunkt und :math:`M_1 b_1` der gegebene Radius des zweiten Kreises.
+
+Bei der Lösung dieses Falles kommt es offenbar darauf an, die gemeinschaftliche Secante der zwei Kreise zu finden, weil diese sodann auf dem Hülfskreise unmittelbar die gesuchten Punkte :math:`\mathfrak{r}`, :math:`\mathfrak{s}` giebt. Dieses kann, zufolge (§ 17), unter andern auf nachstehende Weise geschehen.
+
+[83] Man ziehe im Hülfskreise :math:`M` den Durchmesser :math:`bc` dem gegebenen Radius :math:`M_1 b_1` parallel, ziehe ferner die Axe :math:`MM_1` nebst den Geraden :math:`b_1 b`, :math:`b_1 c`, die jener in den Aehnlichkeitspunkten :math:`A`, :math:`I` begegnen, und den Kreis :math:`M` zum zweiten Mal in :math:`a`, :math:`e` schneiden; nun ziehe man weiter den Strahl :math:`Ac`, der den Kreis :math:`M` zum zweiten Mal in :math:`d` und den verlängerten

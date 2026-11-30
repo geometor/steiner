@@ -1,0 +1,59 @@
+:folio: 0048
+:page: 44
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_14
+:title: § 14 (Schluss) und § 15 (Anfang) — Ort gleicher Potenzdifferenz
+:language: de
+:kind: body
+:status: ok
+
+gefunden werden, für welchen der Unterschied der Quadrate seiner Abstände von den zwei festen Punkten eine gegebene Grösse, etwa :math:`= u^2`, ist, sodass also
+
+.. math::
+
+   MN^2 - M_1 N^2 = u^2,
+
+so ist der in Frage stehende Ort offenbar eine Gerade :math:`NQ`, welche auf der durch die zwei festen Punkte bestimmten Geraden :math:`MM_1` senkrecht steht und sie dergestalt theilt, dass auch der Unterschied der Quadrate ihrer Abschnitte gleich jener gegebenen Grösse ist, d. h., dass auch
+
+.. math::
+
+   MQ^2 - M_1 Q^2 = u^2
+
+ist.
+
+.. picture:: 0048.g1.svg
+   :alt: Figur 17 — Feste Punkte M, M_1, Theilungspunkt Q und Punkt N (§ 14)
+   :caption: Fig. 17 — Feste Punkte M, M_1 und senkrechte Ortslinie NQ (§ 14)
+
+.. collapse:: Archival Plate — Folio 0048, Fig. 17 (1895, S. 44)
+
+   .. picture:: 0048.g1.png
+      :alt: Archivalischer Scan von Fig. 17 (Ostwalds Klassiker Nr. 60, S. 44)
+
+Denn erfüllt der Punkt :math:`N` die gegebene Bedingung, so hat man, wenn man aus ihm auf die Gerade :math:`MM_1` das Loth :math:`NQ` fället, vermöge der rechtwinkligen Dreiecke :math:`NQM` und :math:`NQM_1`:
+
+.. math::
+
+   NM^2 - QM^2 = NM_1^2 - QM_1^2 = NQ^2,
+
+mithin
+
+.. math::
+
+   NM^2 - NM_1^2 = QM^2 - QM_1^2 = u^2.
+
+Da nun aber die Gerade :math:`MM_1` nur in einem einzigen Punkte :math:`Q` so getheilt werden kann, dass der Unterschied der Quadrate der Abschnitte, das ist :math:`QM^2 - QM_1^2`, eine gegebene Grösse :math:`u^2` hat, so trifft also das genannte Loth :math:`NQ` die Gerade [60] :math:`MM_1` allemal in dem nämlichen festen Punkte :math:`Q`, und folglich ist der Ort von :math:`N` eine feste Gerade :math:`NQ`.
+
+Ob der Punkt :math:`Q` zwischen den zwei festen Punkten :math:`M`, :math:`M_1` liege, oder jenseits derselben, hängt von dem gegenseitigen Verhältniss der Grösse :math:`u` und der Strecke :math:`MM_1` ab, je nachdem nämlich :math:`u` kleiner oder grösser als :math:`MM_1` ist.
+
+.. unit-break:: chapter_02/sec_15
+
+§ 15.
+-----
+
+Denkt man sich um die Punkte :math:`M`, :math:`M_1` mit beliebigen Radien :math:`R`, :math:`R_1` Kreise beschrieben, und verlangt den Ort des Punktes :math:`N` für den besonderen Fall, wo die Differenz der Quadrate seiner Abstände von jenen Punkten gleich ist der Differenz der Quadrate der Radien, also wo
+
+.. math::
+
+   MN^2 - M_1 N^2 = R^2 - R_1^2 = u^2,

@@ -1,0 +1,22 @@
+:folio: 0075
+:page: 71
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_06
+:title: Anhang: Aufgabe 6 (Ende) und Aufgabe 7 (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+Man bezeichne die gegebenen Tangenten durch :math:`B, C`, und irgend zwei der drei gegebenen Punkte durch :math:`\mathfrak{a}, \alpha`. Man ziehe die Gerade :math:`\mathfrak{a}\alpha` und nenne die Punkte, in welchen sie die :math:`B` und :math:`C` schneidet, :math:`\mathfrak{b}` und :math:`\beta`, und suche sodann, auf die nämliche Weise wie oben (Aufg. 4. II.), in der Geraden :math:`\mathfrak{a}\alpha` (dort :math:`A`) die zwei Punkte :math:`\mathfrak{r}` und :math:`\mathfrak{s}`. Nun lege man ferner durch den dritten gegebenen Punkt und einen [98] der beiden andern, :math:`\mathfrak{a}` oder :math:`\alpha`, eine Gerade, und suche, auf ganz gleiche Weise, in ihr die zwei Punkte :math:`\mathfrak{r}_1` und :math:`\mathfrak{s}_1`. Sodann ziehe man die vier Geraden :math:`\mathfrak{r}\mathfrak{r}_1, \mathfrak{r}\mathfrak{s}_1, \mathfrak{s}\mathfrak{r}_1` und :math:`\mathfrak{s}\mathfrak{s}_1`, so wird jede von diesen insbesondere die Tangenten :math:`B, C` in solchen Punkten schneiden, in welchen sie von einem und demselben, durch die drei gegebenen Punkte gehenden, Kegelschnitte berührt werden. Die vorgelegte Aufgabe lässt demnach im Allgemeinen vier Auflösungen zu, oder es giebt, im Allgemeinen, vier Kegelschnitte, welche die drei gegebenen Punkte, sowie die zwei gegebenen Tangenten, gemein haben\ [*]_. Die Aufgabe wird (oder die Kegelschnitte werden) unmöglich, wenn eins der genannten Punktenpaare :math:`\mathfrak{r}` und :math:`\mathfrak{s}`, :math:`\mathfrak{r}_1` und :math:`\mathfrak{s}_1`, nicht stattfindet. Dieser Fall lässt sich aber, ohne vorherige Construction, unmittelbar aus der gegenseitigen Lage der gegebenen fünf Elemente erkennen, nämlich er findet statt, wenn die gegebenen Punkte, in Rücksicht auf die durch die Tangenten :math:`B, C` gebildeten Winkel, in Nebenwinkeln (aber keine zwei derselben mit dem Durchschnitte der Tangenten in einer Geraden) liegen. Besondere oder Grenzfälle entstehen, wenn entweder die drei gegebenen Punkte in einer Geraden, oder zwei derselben mit dem Durchschnitte der Tangenten :math:`B, C` in einer Geraden liegen; u. s. w.
+
+.. [*] Vergl. *Mémoire sur les lignes du second ordre*, p. 47 par *Brianchon*, Capitaine d'Artillerie, ancien élève de l'École Polytechnique. Paris 1817; und *Abhäng. geom. Gestalten*, S. 285. Thl. I.
+
+.. unit-break:: appendix/problem_07
+
+[99] Aufgabe 7.
+---------------
+
+»Wenn drei Tangenten und zwei Punkte eines Kegelschnittes gegeben sind, so soll man die Tangenten finden, welche denselben in jenen Punkten berühren.«
+
+Man bezeichne die gegebenen drei Tangenten durch :math:`B, C, D` und die gegebenen zwei Punkte durch :math:`\mathfrak{a}, \alpha`, und ferner die gegenseitigen Durchschnittspunkte der Tangenten-

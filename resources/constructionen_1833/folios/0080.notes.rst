@@ -1,0 +1,9 @@
+Folio 0080 (S. 76 / 1833 [105]–[106]) — Diplomatic & Editorial Notes
+====================================================================
+
+- **Running Header & Page Number**: ``76   Jacob Steiner.`` (omitted from ``0080.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Four problems introduced on this folio via ``.. unit-break:: appendix/problem_18`` through ``.. unit-break:: appendix/problem_21``; ``appendix/problem_21`` continues mid-sentence onto ``0081`` (``Mathematiker sich / damit beschäftigt``).
+- **1833 Page Milestones**: ``[105]`` printed inline inside Aufgabe 18 without closing bracket (``[105``); ``[106]`` printed in left margin of Aufgabe 21; both regularized as ``[105]`` and ``[106]``.
+- **Faint Print & Stray Marks**: Ink smudge above the period of ``Aufgabe 19.`` (resembling an exclamation mark in low-contrast view, confirmed as period + speck); stray ink mark before ``A`` in ``Aufgabe 20.``; faint terminal ``«`` in Aufgaben 19 and 21; faint parentheses in ``(18.)``, ``(7.)``, ``(16.)``, ``(19.)``, and ``(d. h., ... liegen).``; restored from clear context.
+- **Typography**: Compound terms ``nEck`` and ``nSeit`` (italic ``n`` joined to roman ``Eck`` / ``Seit``) transcribed with ``:math:`n`\ Eck`` and ``:math:`n`\ Seit``.

@@ -1,0 +1,9 @@
+Folio 0032 — Notes
+==================
+
+* **Printed page & running head**: ``28        Jacob Steiner.``; inline 1833 pagination marker ``37`` (printed without brackets between ``Gegenstande`` and ``angemessene``).
+* **Typographic observations**:
+  * In ``2.``, ``(1, \alpha.`` has a faint/dropped closing parenthesis before the comma; ``Systematische Entwickelung etc.)`` has a faint/dropped opening parenthesis before ``Systematische``.
+  * ``Théorie des polaires réciproques`` is italicized and followed by Ostwald's endnote superscript ``3`` (encoded as ``\ :sup:`3```).
+* **Unit break**: Inserts ``.. unit-break:: chapter_02/sec_11`` mid-page before ``II. Vom Aehnlichkeitspunkt.`` / ``§ 11.``.
+* **Continuity**: Continues mid-sentence from folio ``0031`` (S. 27) at ``suche man``; ends mid-sentence at ``als der Ebene E angehörend``, continuing onto folio ``0033`` (S. 29).

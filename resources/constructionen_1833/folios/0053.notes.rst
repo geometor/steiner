@@ -1,0 +1,12 @@
+Folio 0053 (p. 49) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``49`` (outer right).
+- **Signature**: ``Ostwald's Klassiker. 60.`` (bottom left), ``4`` (bottom right).
+- **1833 pagination**: Inline ``[66]`` (line 4) and ``[67]`` (line 25); square brackets around both are faint/dropped in the scan.
+- **Continuity**: Presents the main theorem and § 17 II, breaking mid-sentence at the bottom onto fol. ``0054`` (p. 50).
+- **Notation**: Radical center printed as Fraktur ``\mathfrak{q}``; common chord/secant printed as Fraktur ``\mathfrak{rs}``.
+- **Scan details / printer quirks**:
+  - Paragraph 1, line 6: ``Kreis«;`` (verbatim without final ``-e``).
+  - Paragraph 2, last word: ``I ist.)`` prints an unmatched closing parenthesis ``)`` (preserved verbatim).
+  - Paragraph 4, line 5: scan prints ``schneiden § 16, b.).`` without opening parenthesis before ``§``; restored as ``(§ 16, *b*).``.

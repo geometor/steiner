@@ -1,0 +1,9 @@
+Folio 0069 (S. 65 / 1833 [89]–[90]) — Diplomatic & Editorial Notes
+===================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   65`` (omitted from ``0069.rst``).
+- **Signature**: ``Ostwald's Klassiker. 60.`` (bottom left) and ``5`` (bottom right; omitted from ``0069.rst``).
+- **Unit Continuity**: Continues ``chapter_03/sec_19`` mid-sentence from ``0068`` and continues mid-sentence onto ``0070`` (``von der / gegenwärtigen Methode``).
+- **1833 Page Milestones**: Inline ``[89]`` and ``[90]`` preserved verbatim.
+- **Footnote & Editorial Apparatus**: Author's footnote marked ``*)`` in print normalized to RST ``[*]_`` / ``.. [*]``; Oettingen's superscript reference ``5`` at the end of the footnote (pointing to *Anmerkung* 5 on S. 84, Folio ``0088``) transcribed with ``:sup:`5```.
+- **Typography**: ``Mascheroni`` italicized in print (``*Mascheroni*'sche``); ``1895`` orthography preserved verbatim (``Beurtheilung``, ``bloss``, ``Constructionen``, ``Hülfsmitteln``, ``Kenntniss``, ``gewiss``, ``dass``).

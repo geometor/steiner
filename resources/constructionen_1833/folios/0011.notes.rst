@@ -1,0 +1,11 @@
+Folio 0011 (Page 7) — Diplomatic Notes
+======================================
+
+- **Unit**: ``chapter_01/sec_03`` (§ 3 continued).
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``7`` (right).
+- **Original 1833 Pagination**: ``[7]`` inline in ``Punkte« [7] genannt`` (closing bracket ``]`` faintly inked); ``[8]`` inline in ``drei [8] Strahlen`` (brackets around bold ``8`` faintly inked/unprinted).
+- **Notation & Typography Observations**:
+  - Consistent distinction between Fraktur points (:math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}`) and italic rays (:math:`a, b, c, d`) and vertices (:math:`A, B, C`).
+  - ``die Ganze ad`` (capitalized ``Ganze``) preserved verbatim.
+  - Parenthesis closing ``)`` after ``(die durch einen Punkt gehen)`` in III. is faint/broken in print and restored cleanly.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Punkt b des``, continuing directly with ``Strahls b,`` on Folio ``0012``.

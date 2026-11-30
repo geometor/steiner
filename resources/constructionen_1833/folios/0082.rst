@@ -1,0 +1,29 @@
+:folio: 0082
+:page: 78
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_22
+:title: Anhang: Aufgabe 22 (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+.. unit-break:: appendix/problem_22
+
+[108] Aufgabe 22.
+-----------------
+
+»Wenn irgend ein Punkt :math:`a_1` (Fig. 25) eines Kreises und dessen Mittelpunkt :math:`M_1` gegeben sind, wovon der letztere jedoch als unzugänglich vorausgesetzt wird, so soll man beliebig viele andere Punkte des Kreises finden.« Wenn z. B. der Punkt :math:`M_1` durch irgend einen hohen Gegenstand, etwa durch einen Thurm oder Baum etc., der sich auf einer kleinen Insel, oder in der Mitte einer Stadt befindet, gegeben ist, sodass man nicht leicht von allen Seiten, durch den Raum :math:`RS` hindurch, zu demselben gelangen, wohl aber ihn aus dem Punkte :math:`a_1` und aus anderen Punkten :math:`M, A, a, \dots` sehen kann, und wenn verlangt wird, man
+
+.. picture:: 0082.g1.svg
+   :alt: Figur — Anhang Aufgabe 22 (Folio 0082)
+   :caption: Anhang, Aufgabe 22 — Hilfsfigur (1895, S. 78)
+
+.. collapse:: Archival Plate — Folio 0082 (1895, S. 78)
+
+   .. picture:: 0082.g1.png
+      :alt: Archivalischer Scan der Figur zu Anhang Aufgabe 22 (Ostwalds Klassiker Nr. 60, S. 78)
+
+soll um das die Insel umgebende Wasser :math:`RS`, oder um die Stadt einen kreisförmigen Weg, Kanal etc. herumführen, welcher durch den gegebenen Punkt :math:`a_1` geht, und in dessen Mittelpunkt der Gegenstand :math:`M_1` steht: so kann ein Mann allein mit wenig Hülfsmitteln, nämlich mittelst Stäben und einer Kette oder Schnur von bestimmter Länge, beliebig viele Punkte, durch welche der genannte Weg etc. führt, wie folgt finden.
+
+Man setze in :math:`a_1` einen Stab und nehme in der Richtung :math:`M_1 a_1`, nach welcher :math:`M_1` sichtbar ist, zwei beliebige gleiche Strecken, etwa :math:`a_1 m = mn`, und setze in :math:`m, n` ebenfalls Stäbe. Auf einem ebenen Platze stecke man eine Gerade :math:`ab` :math:`ab`, welche mit :math:`a_1 mn` parallel ist (§ 6. I.), setze in dem Punkte :math:`M`, den man als Mittelpunkt des Hülfskreises an-

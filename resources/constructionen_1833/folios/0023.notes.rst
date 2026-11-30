@@ -1,0 +1,12 @@
+Folio 0023 (Page 19) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_08`` (§ 8 continued).
+- **Running Header / Signature**: ``Die geometrischen Constructionen.`` (center) — ``19`` (right); bottom-right gathering signature ``2*``.
+- **Original 1833 Pagination**: ``[24]`` inline in ``rationales [24] Verhältniss`` (opening bracket ``[`` faintly inked); ``[25]`` inline in ``irgend [25] eine Parallele`` (closing bracket ``]`` faintly inked).
+- **Plates on Folio**: ``0023.g1`` (Fig. 8, three parallels :math:`AB, CD, EF`, transversals :math:`AE, BE, GC`, point :math:`H` on :math:`CD`).
+- **Diplomatic & Typography Observations**:
+  - Opening parenthesis of ``\alpha)`` is faint/broken in print (``\alpha)``), restored cleanly.
+  - ``pfachen``, ``qfachen`` encoded as ``:math:`p`\ fachen``, ``:math:`q`\ fachen``.
+  - Faint closing parenthesis in ``(I.)`` restored cleanly.
+- **Cross-Page Continuity**: Ends with displayed proportion ``AE : CE = AB : CH = p : q;``, continuing directly with ``mithin ist auch`` on Folio ``0024``.

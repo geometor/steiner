@@ -1,0 +1,28 @@
+{
+  "folio": "0024",
+  "page": "20",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0024.g1.png",
+      "svg_file": "0024.g1.svg",
+      "type": "diagram",
+      "size": [
+        352,
+        325
+      ],
+      "unit": "chapter_01/sec_08"
+    },
+    {
+      "id": "g2",
+      "file": "0024.g2.png",
+      "svg_file": "0024.g2.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        435
+      ],
+      "unit": "chapter_01/sec_08"
+    }
+  ]
+}

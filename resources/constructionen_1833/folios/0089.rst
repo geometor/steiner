@@ -1,0 +1,55 @@
+:folio: 0089
+:page: 85
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/editorial_notes
+:title: Inhalt und Druckvermerk
+:language: de
+:kind: index
+:status: ok
+
+Inhalt.
+=======
+
+.. list-table:: Inhalt
+   :header-rows: 1
+   :widths: 85 15
+
+   * - Abschnitt
+     - Seite
+   * - Einleitende Uebersicht
+     - 3
+   * - **Erstes Kapitel**: Einige Eigenschaften geradliniger Figuren und darauf gegründete Constructionen mittelst des Lineals allein:
+     -
+   * -    I. Harmonische Strahlen und Punkte. Transversalen
+     - 6
+   * -    II. Constructionen mittelst des Lineals:
+     -
+   * -       A. Wenn Parallele oder rational getheilte Strecken gegeben sind
+     - 11
+   * -       B. Wenn zwei Paar Parallele oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind
+     - 17
+   * -       C. Wenn ein Quadrat gegeben ist
+     - 20
+   * - **Zweites Kapitel**: Ueber einige Eigenschaften des Kreises:
+     -
+   * -    I. Von harmonischen Eigenschaften
+     - 23
+   * -    II. Vom Aehnlichkeitspunkt
+     - 28
+   * -    III. Von der Potenz bei Kreisen:
+     -
+   * -       A. Vom Ort der gleichen Potenzen
+     - 43
+   * -       B. Von der gemeinschaftlichen Potenz
+     - 47
+   * - **Drittes Kapitel**: Lösung aller geometrischen Aufgaben mittelst des Lineals, wenn ein fester Kreis gegeben ist
+     - 50
+   * - **Anhang**: Vermischte Aufgaben, nebst Andeutung ihrer Lösung mittelst des Lineals und eines festen Kreises
+     - 66
+   * - **Anmerkungen**
+     - 81
+
+----
+
+Druck von Breitkopf & Härtel in Leipzig.

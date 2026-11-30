@@ -25,6 +25,9 @@ This unique concurrency point :math:`q` is the :term:`point of equal powers <pun
 * **(b)** If three circles intersect pairwise, their three common secant chords concur in :math:`q`.
 * **(c)** If three circles are mutually tangent, their three common tangents at the points of contact concur in :math:`q`.
 
+.. folio:: 0051
+   :page: 47
+
 .. toctree::
    :hidden:
 

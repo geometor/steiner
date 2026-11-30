@@ -35,9 +35,6 @@ Geometrical Constructions
 
    — :person:`Jakob Steiner <steiner>`, :cite:`*Die geometrischen Constructionen* <steiner-1833>`, **§ 1** (p. 3)
 
-.. picture:: /_static/figures/fig_mascheroni_steiner_duality.svg
-   :alt: Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry
-
 ----
 
 Table of Contents

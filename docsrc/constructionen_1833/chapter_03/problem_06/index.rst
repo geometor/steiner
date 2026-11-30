@@ -35,6 +35,9 @@ Given a segment :g:`M_1 a_1 <0060.g1:/ M1 a1 />`, we regard it as the radius of 
 2. Line :math:`ba_1` intersects :g:`MM_1 <0060.g1:/ M M1 />` at the internal :term:`center of similitude <aehnlichkeitspunkte>` :g:`I_1 <0060.g1:I1>` (or :math:`aa_1` gives the external center :math:`A_1`).
 3. Transferring center :math:`M_1` to target :g:`M_2 <0060.g1:M2>` along equal parallel radii via :g:`I_2 <0060.g1:I2>` projects radius :math:`R` back onto any desired direction around :g:`M_2 <0060.g1:M2>` in exact equal length :math:`M_1 a_1`, using straightedge alone!
 
+.. folio:: 0061
+   :page: 57
+
 .. toctree::
    :hidden:
 

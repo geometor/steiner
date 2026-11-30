@@ -45,6 +45,15 @@ Neither circle is drawn on the paper; each is specified solely by its center and
 
 This concludes the constructive proof that **every Euclidean ruler-and-compass construction can be executed with the straightedge alone given a single fixed circle and its center** :math:`M`.
 
+.. folio:: 0065
+   :page: 61
+
+.. folio:: 0066
+   :page: 62
+
+.. folio:: 0067
+   :page: 63
+
 .. toctree::
    :hidden:
 

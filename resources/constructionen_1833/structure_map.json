@@ -2,37 +2,518 @@
   "edition": "constructionen_1833",
   "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
   "author": "Jakob Steiner",
+  "year": 1833,
+  "source": "Ostwald's Klassiker Nr. 60, ed. A. J. von Oettingen, Leipzig: Wilhelm Engelmann, 1895 (University of Toronto scan, 94 folios)",
+  "total_scans": 94,
+  "language": "de",
   "tracks": [
-    "en",
+    "index",
     "de",
     "summary",
     "notes"
   ],
-  "sections": [
-    {
-      "id": "01-einleitende-uebersicht",
-      "title": "Einleitende Uebersicht: Die Reduktion der Zirkel-Operationen auf das Lineal",
-      "locus": "§§ 1–2, S. 3–6 / [1]–[6]"
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "University of Toronto front cover/barcode binding"
     },
-    {
-      "id": "02-erstes-kapitel",
-      "title": "Erstes Kapitel: Harmonische Strahlen und Punkte, vollständiges Viereck und Polaren",
-      "locus": "§§ 3–10, S. 7–28 / [7]–[28]"
+    "0002": {
+      "kind": "blank",
+      "note": "Blank front endpaper"
     },
-    {
-      "id": "03-zweites-kapitel",
-      "title": "Zweites Kapitel: Aehnlichkeitspunkte und Linie der gleichen Potenzen der Kreise",
-      "locus": "§§ 11–17, S. 29–50 / [29]–[67]"
+    "0003": {
+      "kind": "archive_boilerplate",
+      "note": "Ostwald's Klassiker Nr. 60 front series wrapper"
     },
-    {
-      "id": "04-drittes-kapitel-lineare-aufgaben",
-      "title": "Drittes Kapitel: Erste bis Fünfte Fundamental-Aufgabe",
-      "locus": "§ 18, S. 50–56 / [68]–[76]"
+    "0004": {
+      "kind": "archive_boilerplate",
+      "note": "Ostwald's Klassiker publisher series prospectus (Ankündigung, part 1)"
     },
-    {
-      "id": "05-drittes-kapitel-kreis-aufgaben",
-      "title": "Drittes Kapitel Fortsetzung: Sechste bis Achte Fundamental-Aufgabe",
-      "locus": "§ 18, S. 56–62 / [76]–[85]"
+    "0005": {
+      "kind": "frontmatter",
+      "page": "title",
+      "unit": "title-de",
+      "note": "1895 Leipzig title page (Ostwald's Klassiker Nr. 60, ed. A. J. von Oettingen)"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Blank verso of 1895 Leipzig title page"
+    },
+    "0007": {
+      "kind": "body",
+      "page": "3",
+      "unit": "overview/sec_01"
+    },
+    "0008": {
+      "kind": "body",
+      "page": "4",
+      "unit": "overview/sec_01"
+    },
+    "0009": {
+      "kind": "body",
+      "page": "5",
+      "unit": "overview/sec_02"
+    },
+    "0010": {
+      "kind": "body",
+      "page": "6",
+      "unit": "chapter_01/sec_03"
+    },
+    "0011": {
+      "kind": "body",
+      "page": "7",
+      "unit": "chapter_01/sec_03"
+    },
+    "0012": {
+      "kind": "body",
+      "page": "8",
+      "unit": "chapter_01/sec_04"
+    },
+    "0013": {
+      "kind": "body",
+      "page": "9",
+      "unit": "chapter_01/sec_05"
+    },
+    "0014": {
+      "kind": "body",
+      "page": "10",
+      "unit": "chapter_01/sec_05"
+    },
+    "0015": {
+      "kind": "body",
+      "page": "11",
+      "unit": "chapter_01/sec_06"
+    },
+    "0016": {
+      "kind": "body",
+      "page": "12",
+      "unit": "chapter_01/sec_06"
+    },
+    "0017": {
+      "kind": "body",
+      "page": "13",
+      "unit": "chapter_01/sec_06"
+    },
+    "0018": {
+      "kind": "body",
+      "page": "14",
+      "unit": "chapter_01/sec_06"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "15",
+      "unit": "chapter_01/sec_07"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "16",
+      "unit": "chapter_01/sec_07"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "17",
+      "unit": "chapter_01/sec_08"
+    },
+    "0022": {
+      "kind": "body",
+      "page": "18",
+      "unit": "chapter_01/sec_08"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "19",
+      "unit": "chapter_01/sec_08"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "20",
+      "unit": "chapter_01/sec_09"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "21",
+      "unit": "chapter_01/sec_09"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "22",
+      "unit": "chapter_01/sec_09"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "23",
+      "unit": "chapter_02/sec_10"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "24",
+      "unit": "chapter_02/sec_10"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "25",
+      "unit": "chapter_02/sec_10"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "26",
+      "unit": "chapter_02/sec_10"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "27",
+      "unit": "chapter_02/sec_10"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "28",
+      "unit": "chapter_02/sec_11"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "29",
+      "unit": "chapter_02/sec_11"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "30",
+      "unit": "chapter_02/sec_11"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "31",
+      "unit": "chapter_02/sec_11"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "32",
+      "unit": "chapter_02/sec_12"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "33",
+      "unit": "chapter_02/sec_12"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "34",
+      "unit": "chapter_02/sec_12"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "35",
+      "unit": "chapter_02/sec_12"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "36",
+      "unit": "chapter_02/sec_12"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "37",
+      "unit": "chapter_02/sec_12"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "38",
+      "unit": "chapter_02/sec_12"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "39",
+      "unit": "chapter_02/sec_12"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "40",
+      "unit": "chapter_02/sec_12"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "41",
+      "unit": "chapter_02/sec_13"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "42",
+      "unit": "chapter_02/sec_13"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "43",
+      "unit": "chapter_02/sec_14"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "44",
+      "unit": "chapter_02/sec_15"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "45",
+      "unit": "chapter_02/sec_15"
+    },
+    "0050": {
+      "kind": "body",
+      "page": "46",
+      "unit": "chapter_02/sec_16"
+    },
+    "0051": {
+      "kind": "body",
+      "page": "47",
+      "unit": "chapter_02/sec_17"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "48",
+      "unit": "chapter_02/sec_17"
+    },
+    "0053": {
+      "kind": "body",
+      "page": "49",
+      "unit": "chapter_02/sec_17"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "50",
+      "unit": "chapter_03/sec_18_intro",
+      "units": [
+        "chapter_03/sec_18_intro",
+        "chapter_03/problem_01"
+      ]
+    },
+    "0055": {
+      "kind": "body",
+      "page": "51",
+      "unit": "chapter_03/problem_01"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "52",
+      "unit": "chapter_03/problem_02",
+      "units": [
+        "chapter_03/problem_02",
+        "chapter_03/problem_03"
+      ]
+    },
+    "0057": {
+      "kind": "body",
+      "page": "53",
+      "unit": "chapter_03/problem_03"
+    },
+    "0058": {
+      "kind": "body",
+      "page": "54",
+      "unit": "chapter_03/problem_03"
+    },
+    "0059": {
+      "kind": "body",
+      "page": "55",
+      "unit": "chapter_03/problem_04",
+      "units": [
+        "chapter_03/problem_04",
+        "chapter_03/problem_05"
+      ]
+    },
+    "0060": {
+      "kind": "body",
+      "page": "56",
+      "unit": "chapter_03/problem_06"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "57",
+      "unit": "chapter_03/problem_06"
+    },
+    "0062": {
+      "kind": "body",
+      "page": "58",
+      "unit": "chapter_03/problem_07"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "59",
+      "unit": "chapter_03/problem_07"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "60",
+      "unit": "chapter_03/problem_08"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "61",
+      "unit": "chapter_03/problem_08"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "62",
+      "unit": "chapter_03/problem_08"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "63",
+      "unit": "chapter_03/sec_19"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "64",
+      "unit": "chapter_03/sec_19"
+    },
+    "0069": {
+      "kind": "body",
+      "page": "65",
+      "unit": "chapter_03/sec_19"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "66",
+      "unit": "appendix/sec_20"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "67",
+      "unit": "appendix/problem_01"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "68",
+      "unit": "appendix/problem_02",
+      "units": [
+        "appendix/problem_02",
+        "appendix/problem_03"
+      ]
+    },
+    "0073": {
+      "kind": "body",
+      "page": "69",
+      "unit": "appendix/problem_04"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "70",
+      "unit": "appendix/problem_05",
+      "units": [
+        "appendix/problem_05",
+        "appendix/problem_06"
+      ]
+    },
+    "0075": {
+      "kind": "body",
+      "page": "71",
+      "unit": "appendix/problem_07"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "72",
+      "unit": "appendix/problem_08",
+      "units": [
+        "appendix/problem_08",
+        "appendix/problem_09"
+      ]
+    },
+    "0077": {
+      "kind": "body",
+      "page": "73",
+      "unit": "appendix/problem_10",
+      "units": [
+        "appendix/problem_10",
+        "appendix/problem_11",
+        "appendix/problem_12",
+        "appendix/problem_13",
+        "appendix/problem_14"
+      ]
+    },
+    "0078": {
+      "kind": "body",
+      "page": "74",
+      "unit": "appendix/problem_15",
+      "units": [
+        "appendix/problem_15",
+        "appendix/problem_16"
+      ]
+    },
+    "0079": {
+      "kind": "body",
+      "page": "75",
+      "unit": "appendix/problem_17"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "76",
+      "unit": "appendix/problem_18",
+      "units": [
+        "appendix/problem_18",
+        "appendix/problem_19",
+        "appendix/problem_20",
+        "appendix/problem_21"
+      ]
+    },
+    "0081": {
+      "kind": "body",
+      "page": "77",
+      "unit": "appendix/problem_21"
+    },
+    "0082": {
+      "kind": "body",
+      "page": "78",
+      "unit": "appendix/problem_22"
+    },
+    "0083": {
+      "kind": "body",
+      "page": "79",
+      "unit": "appendix/problem_22"
+    },
+    "0084": {
+      "kind": "body",
+      "page": "80",
+      "unit": "appendix/problem_22"
+    },
+    "0085": {
+      "kind": "body",
+      "page": "81",
+      "unit": "appendix/editorial_notes"
+    },
+    "0086": {
+      "kind": "body",
+      "page": "82",
+      "unit": "appendix/editorial_notes"
+    },
+    "0087": {
+      "kind": "body",
+      "page": "83",
+      "unit": "appendix/editorial_notes"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "84",
+      "unit": "appendix/editorial_notes"
+    },
+    "0089": {
+      "kind": "index",
+      "page": "85",
+      "unit": "appendix/editorial_notes"
+    },
+    "0090": {
+      "kind": "blank",
+      "note": "Blank verso following Inhalt"
+    },
+    "0091": {
+      "kind": "archive_boilerplate",
+      "note": "Ostwald's Klassiker publisher series prospectus (part 2) & Mathematics series catalog"
+    },
+    "0092": {
+      "kind": "blank",
+      "note": "Blank back endpaper"
+    },
+    "0093": {
+      "kind": "archive_boilerplate",
+      "note": "University of Toronto Library book pocket"
+    },
+    "0094": {
+      "kind": "blank",
+      "note": "Inside back cover binding"
     }
-  ]
+  }
 }

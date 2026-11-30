@@ -1,0 +1,12 @@
+Folio 0018 (Page 14) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_06`` (§ 6 continued).
+- **Running Header**: ``14`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[18]`` at the start of the last line of the second paragraph under ``b)`` (``[18] so werden sich``; opening bracket ``[`` faintly inked).
+- **Diplomatic & Typography Observations**:
+  - Greek subdivision points ``\gamma, \delta, \epsilon`` (printed as ``\gamma, \delta, \varepsilon``) in ``cI\gamma, dI\delta, eI\varepsilon`` and ``C\gamma, \gamma\delta, \delta\varepsilon`` and ``C\delta, B\delta``.
+  - Faint/uninked parentheses around ``a)``, ``(oder Xf)``, ``b)``, ``c)``, and ``(Fig. 5)`` restored cleanly.
+  - Ellipses ``.....`` / ``......`` rendered as ``\dots`` in math mode.
+  - ``nfache``, ``nte``, ``(p + q)fache`` encoded with italic math variables followed by ``\ fache`` / ``\ te``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Denn``, continuing directly with ``vermöge des vollständigen Vierseits`` on Folio ``0019``.

@@ -1,0 +1,13 @@
+Folio 0010 (Page 6) — Diplomatic Notes
+======================================
+
+- **Unit**: ``overview/sec_02`` (closing paragraphs summarizing Chapters II–III and Appendix) followed by ``.. unit-break:: chapter_01/sec_03`` before ``Erstes Kapitel.``.
+- **Running Header**: ``6`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[6]`` inline in ``einige [6] wesentliche`` (closing bracket ``]`` faintly inked in scan).
+- **Plates on Folio**: ``0010.g1`` (Fig. 1, triangle :math:`ABC`, rays :math:`a, b, c, d` from :math:`B`, transversal :math:`\mathfrak{abcd}`).
+- **Notation & Typography Observations**:
+  - Points on the transversal are printed in lowercase Fraktur (:math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}`), distinct from the italic rays (:math:`a, b, c, d`) and capital italic vertices (:math:`A, B, C`).
+  - ``I. Es sei`` begins with Roman numeral ``I.`` (consistent with ``II.`` and ``III.`` on Folio ``0011`` and ``IV.`` on Folio ``0012``).
+  - Uninked/faint parentheses in ``(oder Projectionspunkten)``, ``(§ 1, a bis h).``, ``(Fig. 1)``, and the displayed similarity parentheticals ``(weil ...)`` are restored cleanly.
+  - Short ornamental divider rule between the end of § 2 and ``Erstes Kapitel.`` noted here and omitted from the text stream.
+- **Cross-Page Continuity**: Ends with the displayed proportion ``ab : bc = ad : cd.``, continuing in ``das heisst:`` on Folio ``0011``.

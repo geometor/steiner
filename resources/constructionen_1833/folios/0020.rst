@@ -1,0 +1,42 @@
+:folio: 0020
+:page: 16
+:unit: chapter_01/sec_07
+:title: § 7. Zurückführung eines rationalen Verhältnisses — S. 16
+:language: de
+:status: ok
+
+kurz andeuten, und das Auffinden der leichtesten und bequemsten Auflösung Andern überlassen.
+
+[20] Die Aufgabe ist als gelöst zu betrachten, sobald man in der gegebenen Geraden irgend drei Punkte gefunden hat, wovon der eine gleich weit von den zwei übrigen entfernt ist (§ 6, I.).
+
+Das gegebene rationale Verhältniss der gegebenen Strecken :math:`BD, DC` lässt sich immer, in welcher Form es auch gegeben sein mag, durch zwei ganze Zahlen :math:`a, b` ausdrücken, welche unter sich Primzahlen sind. Angenommen es sei :math:`a > b`. Man construire zu den drei gegebenen Punkten :math:`B, D, C` den vierten, dem :math:`D` zugeordneten, harmonischen Punkt :math:`E` (§ 5, I.), so hat man:
+
+.. math::
+
+   BD : CD = BE : CE
+
+oder, wenn man statt der Linien die ihnen entsprechenden Zahlen setzt, und :math:`CE` durch die Zahl :math:`x` ausdrückt:
+
+.. math::
+
+   a : b = (a + b + x) : x
+
+und folglich
+
+.. math::
+
+   x = \frac{b(a + b)}{a - b}.
+
+Wird :math:`BC = a + b = y` gesetzt, so hat man
+
+.. math::
+
+   x : y = \frac{b(a + b)}{a - b} : a + b
+
+oder
+
+.. math::
+
+   1. \qquad x : y = b : (a - b),
+
+das heisst: »Aus den gegebenen Strecken :math:`BD, CD`, die sich verhalten wie die Zahlen :math:`a, b`, lassen sich zwei neue Strecken :math:`BC, CE` oder :math:`y, x`, finden, die sich verhalten, wie die Differenz der gegebenen Zahlen :math:`a - b` zu der kleineren Zahl :math:`b`.« Daher wird man, durch wiederholte Anwendung dieses [21] Verfahrens, endlich zu zwei Strecken gelangen, die einander gleich sind, d. h. man wird drei Punkte haben, wovon der eine in der Mitte zwischen den zwei übrigen liegt, und wodurch sodann die vorgelegte Aufgabe auf die obige (§ 6, I.) zurückgebracht ist. Denn ist z. B. die Differenz :math:`a - b` grösser als :math:`b`, so wird man durch eine neue Construction zwei Strecken erhalten, die sich verhalten wie :math:`b : (a - 2b)`; und so kann man fortfahren, bis man zu zwei Strecken gelangt, die sich verhalten wie :math:`b : (a - nb)`, wo der Rest :math:`a - nb` kleiner als :math:`b`, und etwa :math:`= c` ist. Sodann

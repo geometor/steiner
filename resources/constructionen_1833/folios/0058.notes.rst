@@ -1,0 +1,10 @@
+Folio 0058 (p. 54) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``54`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[74]`` inside ``B. a. β.`` (closing bracket ``]`` faint/dropped in scan).
+- **Continuity**: Continues ``Dritte Aufgabe, B. a.`` from fol. ``0057`` (p. 53), presents ``B. b.``, and breaks mid-sentence onto fol. ``0059`` (p. 55).
+- **Scan details / printer quirks**:
+  - ``B. a.``: ``(§ 10).`` and ``(α).`` print with dropped opening parentheses in the scan; restored cleanly.
+  - ``B. b.``: ``b.`` escaped as ``b\.`` in RST; ``pp_1 oder qq_1)`` and ``s oder r)`` print unmatched closing parentheses (preserved verbatim); ``(§ 10, IV.),`` prints as ``(§ 10, IV..``; ``(oder qq_1)`` and ``(oder s)`` print with dropped closing parentheses.
+  - ``B. b.``, line 7: scan prints ``pq_1`` (printer typo for ``pp_1``; preserved verbatim as ``pq_1``).

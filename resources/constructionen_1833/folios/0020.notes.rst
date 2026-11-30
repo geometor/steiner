@@ -1,0 +1,10 @@
+Folio 0020 (Page 16) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_07`` (§ 7 continued).
+- **Running Header**: ``16`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[20]`` at start of paragraph 2 (``[20] Die Aufgabe...``); ``[21]`` inline in ``dieses [21] Verfahrens`` (opening bracket ``[`` faintly inked).
+- **Diplomatic & Typography Observations**:
+  - In equation ``1.``, ``x : y = b : (a - b),`` shows a faint/broken closing ``)`` and period/comma in the scan; restored cleanly.
+  - Parentheses around ``(a - 2b)`` and ``(a - nb)`` have faint closing strokes in print and are restored cleanly.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Sodann``, continuing directly with ``findet man weiter`` on Folio ``0021``.

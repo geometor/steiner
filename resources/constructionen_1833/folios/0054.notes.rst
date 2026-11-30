@@ -1,0 +1,10 @@
+Folio 0054 (p. 50) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``50`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[68]`` in § 18 I and ``[69]`` in Erste Aufgabe *a.*.
+- **Continuity**: Completes § 17 II from fol. ``0053`` (p. 49), opens ``Drittes Kapitel.`` / ``§ 18.`` (``.. unit-break:: chapter_03/sec_18_intro``), then opens ``Erste Aufgabe.`` (``.. unit-break:: chapter_03/problem_01``) before breaking mid-sentence onto fol. ``0055`` (p. 51).
+- **Scan details / printer quirks**:
+  - § 18 I, line 7: ``§ 1).`` has a faint/dropped opening parenthesis ``(``; restored as ``(§ 1)``.
+  - Erste Aufgabe enunciation: the closing guillemet and period ``«.`` after ``zu ziehen`` are absent in the scan (preserved verbatim).
+  - Erste Aufgabe *a.*: scan prints ``aMb Fig. 19).`` without opening parenthesis before ``Fig.``; restored as ``(Fig. 19)``.

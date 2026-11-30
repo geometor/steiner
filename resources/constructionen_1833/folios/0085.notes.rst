@@ -1,0 +1,7 @@
+Folio 0085 (S. 81) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: None (section opening ``Anmerkungen.`` with short centered divider rule below heading).
+- **Signature**: ``Ostwald's Klassiker. 60.`` (bottom left) and ``6`` (bottom right; omitted from ``0085.rst``).
+- **Unit Boundary**: ``.. unit-break:: appendix/editorial_notes`` inserted at top before ``Anmerkungen.`` (Arthur von Oettingen's biographical and editorial notes); continues onto ``0086``.
+- **Typography**: Personal names italicized in print (``*Jacob Steiner*``, ``*Pestalozzi*``, ``*Steiner*``, ``*Wilhelm von Humboldt*``, ``*Humboldt*``), with upright genitive ``'s``; ``1895`` orthography preserved verbatim (``besassen``, ``Theil``, ``memorirt``, ``preussischer``).

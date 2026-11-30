@@ -1,0 +1,11 @@
+Folio 0009 (Page 5) — Diplomatic Notes
+======================================
+
+- **Unit**: ``overview/sec_01`` (closing paragraphs of § 1) followed by ``.. unit-break:: overview/sec_02`` before ``§ 2.``.
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``5`` (right).
+- **Original 1833 Pagination**: ``[4]`` inline in ``vorgesteckten [4] Zweck`` (brackets faintly inked/broken around bold ``4``); ``[5]`` inline in ``Hände [5] kommen`` (closing bracket ``]`` faintly inked).
+- **Diplomatic & Typography Observations**:
+  - ``Mascheroni'schen``: ``Mascheroni`` in italics, ``'schen`` in roman.
+  - ``Erstes Kapitel. ... vervielfachen).``: indented block summarizing Chapter I; printed with a closing parenthesis ``).`` without a corresponding opening ``(`` before ``d. h.`` (preserved verbatim).
+  - Internal line-break hyphenations: ``Systema-tischen``, ``geometri-scher``, ``Abhand-lung``, ``Be-ziehung``, ``kom-men``, ``ge-theilte``, ``ver-vielfachen``, ``ge-gebene``.
+- **Cross-Page Continuity**: ``§ 2.`` continues with the synopsis of *Zweites Kapitel* at the top of Folio ``0010``.

@@ -1,0 +1,8 @@
+Folio 0077 (S. 73 / 1833 [101]–[102]) — Diplomatic & Editorial Notes
+====================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   73`` (omitted from ``0077.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Five problems on one folio, separated by ``.. unit-break:: appendix/problem_10`` through ``.. unit-break:: appendix/problem_14``.
+- **1833 Page Milestones**: ``[101]`` printed in left margin of ``Aufgabe 11.`` without closing bracket (``[101``); ``[102]`` printed in left margin of ``Aufgabe 14.`` item ``b)`` without closing bracket (``[102``); both regularized to ``[101]`` and ``[102]``.
+- **Faint Print**: Faint closing parenthesis after ``a`` in Aufgabe 10 item ``a)`` and after ``b`` in Aufgabe 14 item ``b)``; faint terminal ``«`` in Aufgaben 13 and 14.

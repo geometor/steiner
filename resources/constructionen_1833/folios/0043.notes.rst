@@ -1,0 +1,9 @@
+Folio 0043 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        39``; inline 1833 pagination marker ``52]`` (with dropped opening bracket).
+* **Layout**: The top two lines continue the main text from folio ``0042``, separated by a horizontal divider rule (``----``) from the continuation of footnote ``*)``.
+* **Typographic observations**:
+  * In ``7.``, ``(§ 17.,`` has a dropped closing parenthesis before the comma, preserved verbatim.
+  * Distinct letterforms in the footnote are preserved: Fraktur lowercase (``\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1`` for side midpoints; ``\mathfrak{d}, \mathfrak{e}, \mathfrak{f}`` and ``\mathfrak{d}_1, \mathfrak{e}_1, \mathfrak{f}_1`` on the medians), italic Latin (``a_1, b_1, c_1`` for midpoints of the upper altitude segments ``Aa, Ab, Ac``), and Greek (``\alpha_1, \beta_1, \gamma_1`` for altitude feet and ``\alpha, \beta, \gamma`` on the circumcircle).
+* **Continuity**: Main text continues from folio ``0042`` (S. 38) at ``beizulegen.`` and ends at ``sollen in der Folge, in`` (continuing at the top of folio ``0044``); footnote ``*)`` continues from folio ``0042`` at ``2. Die Punkte`` and ends at ``auch zugleich``, continuing below the horizontal rule on folio ``0044`` (S. 40).

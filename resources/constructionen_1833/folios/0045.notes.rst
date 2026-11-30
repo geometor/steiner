@@ -1,0 +1,10 @@
+Folio 0045 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen        41`` (faint/dropped period after ``Constructionen``); inline 1833 pagination markers ``54`` and ``55`` (printed without brackets) and ``[56]``.
+* **Plate**: ``0045.g1`` (Fig. 16) sits visually between the second line (``Ge-``) and third line (``raden liegen,``) of paragraph ``I.`` under ``§ 13.``; placed immediately before ``I. Betrachtet man`` so that the hyphenated word ``Ge-raden`` is not split across the directive.
+* **Typographic observations**:
+  * In the opening paragraph (``§ 12`` conclusion), ``»ähnlich liegende Gerade«`` prints with a faint/dropped closing guillemet, and ``(oder »Projectionsstrahl«`` lacks its closing parenthesis before ``genannt``.
+  * Under ``§ 13``, ``Fig. 16.`` appears without surrounding parentheses, ``§ 12.);`` lacks its opening parenthesis, and ``liegt den beiden ihm`` omits ``mit``; all preserved verbatim.
+* **Unit break**: Inserts ``.. unit-break:: chapter_02/sec_13`` mid-page before ``§ 13.``.
+* **Continuity**: Continues mid-sentence from folio ``0044`` (S. 40) at ``sollen zwei Gerade``; ends mid-word at ``Aehnlichkeits-``, continuing onto folio ``0046`` (S. 42) at ``linie``.

@@ -1,0 +1,27 @@
+:folio: 0032
+:page: 28
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_10
+:title: S. 28 (fol. 0032) — § 10 (Schluss) und II. Vom Aehnlichkeitspunkt (§ 11)
+:language: de
+:kind: body
+:status: ok
+
+suche man, auf die eben gezeigte Weise, zu irgend zwei Punkten derselben, etwa zu :math:`\mathfrak{l}` und :math:`\mathfrak{m}`, oder :math:`\mathfrak{x}` und :math:`\mathfrak{s}`, die Harmonischen, so wird ihr Durchschnittspunkt, :math:`\mathfrak{d}` oder :math:`\mathfrak{b}`, der verlangte Pol sein (III.).
+
+2. »An einen gegebenen Kreis :math:`M` Tangenten zu ziehen, welche durch irgend einen gegebenen (ausserhalb des Kreises liegenden) Punkt :math:`\mathfrak{d}` gehen.«
+
+Man construire die Harmonische :math:`\mathfrak{pq}` des gegebenen Punktes :math:`\mathfrak{d}` (1, :math:`\alpha`.), und verbinde die Punkte :math:`\mathfrak{p}, \mathfrak{q}`, in welchen sie den Kreis schneidet, mit jenem Punkte durch Gerade, :math:`\mathfrak{dp}, \mathfrak{dq}`, so sind diese die gesuchten Tangenten.
+
+Anmerkung. Andere Sätze, welche aus der obigen Betrachtung unmittelbar folgen, und welche zum Theil die dem Kreise eingeschriebenen und umschriebenen Dreiecke, Vierecke u. s. w. betreffen, werden hier, als zu weit von dem gegenwärtigen Zwecke abliegend, übergangen. Man findet dieselben, nebst den vorstehenden Sätzen und Aufgaben, in der oben genannten Schrift (Systematische Entwickelung etc.) auf umfassende, dem Gegenstande 37 angemessene Weise für alle Kegelschnitte zugleich bewiesen. — Die vorstehenden Sätze sind übrigens die Grundlage der sogenannten »*Théorie des polaires réciproques*«.\ :sup:`3`
+
+.. unit-break:: chapter_02/sec_11
+
+II. Vom Aehnlichkeitspunkt.
+---------------------------
+
+§ 11.
+^^^^^
+
+Zieht man in einer Ebene durch irgend einen Punkt :math:`A` (Fig. 13) nach allen Richtungen Strahlen (Gerade :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}`, ......) und bezieht mittelst dieser Strahlen alle Punkte der Ebene dergestalt aufeinander, dass jedem Punkte :math:`\mathfrak{a}`, in einem solchen Strahl, :math:`A\mathfrak{a}`, ein anderer Punkt :math:`\mathfrak{a}_1` im nämlichen Strahl entspricht und zwar unter der Bedingung, dass die Abstände je zweier entsprechenden Punkte von dem Punkte :math:`A`, :math:`A\mathfrak{a}` und :math:`A\mathfrak{a}_1`, durchweg ein und dasselbe gegebene Verhältniss haben, etwa :math:`n : n_1`, so wird dadurch ein solches Beziehungssystem bewirkt, in welchem die Ebene doppelt gesetzt ist, oder was man sich auch so vorstellen kann, als lägen zwei Ebenen, die :math:`E, E_1` heissen mögen, aufeinander, indem nämlich jeder Punkt sowohl als der einen, wie der anderen Ebene angehörend angesehen werden kann; z. B. den Punkt :math:`(\mathfrak{c}_1)` kann man als der Ebene :math:`E` angehörend

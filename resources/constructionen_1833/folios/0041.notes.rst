@@ -1,0 +1,9 @@
+Folio 0041 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        37``.
+* **Plate**: ``0041.g1`` (Fig. 15) is set on the right beside the opening of footnote ``*)``; embedded inside the ``.. [*]`` block between its introductory paragraph and ``I. Zieht man ...``.
+* **Footnote**: Author's footnote ``*)`` begins on this page (with marker ``[*]_`` after ``mit ihr.«``) and continues across folios ``0042``–``0043`` (and possibly beyond).
+* **Typographic observations**:
+  * In the introductory paragraph of the footnote, ``denZusammenhang`` prints with virtually no word space between ``den`` and ``Zusammenhang``; transcribed as ``den Zusammenhang``.
+* **Continuity**: Main text continues mid-sentence from folio ``0040`` (S. 36) at ``auf einander,`` and ends at ``mit ihr.«`` (continuing in the main-text strip at the top of folio ``0042``); the footnote ends mid-sentence at ``und mithin zu den``, continuing below the horizontal rule on folio ``0042`` (S. 38).

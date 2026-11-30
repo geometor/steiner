@@ -1,0 +1,9 @@
+Folio 0046 — Notes
+==================
+
+* **Printed page & running head**: ``42        Jacob Steiner.``; inline 1833 pagination marker ``[57]``.
+* **Typographic observations**:
+  * In the prose after the second displayed proportion, ``(§ 11, IV.,`` has a dropped closing parenthesis before the comma.
+  * In ``2.``, ``(§ 12, I., 1.,`` has a dropped closing parenthesis before the comma.
+  * In ``3.``, ``(§ 12, I., 2. u. 4., a`` lacks closing parentheses after ``4.`` and ``a``, and ``1.):`` lacks its opening parenthesis; all preserved verbatim.
+* **Continuity**: Continues mid-word from folio ``0045`` (S. 41) at ``linie`` (completing ``Aehnlichkeits-linie``); ends mid-sentence at ``von einem beliebigen dritten Kreise M_3``, continuing onto folio ``0047`` (S. 43).

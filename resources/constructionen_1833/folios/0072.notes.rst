@@ -1,0 +1,9 @@
+Folio 0072 (S. 68 / 1833 [94]) — Diplomatic & Editorial Notes
+==============================================================
+
+- **Running Header & Page Number**: ``68   Jacob Steiner.`` (omitted from ``0072.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Completes ``appendix/problem_01`` (``gar nicht / trifft`` + ``Anmerkung.``); ``.. unit-break:: appendix/problem_02`` inserted before ``Aufgabe 2.``; ``.. unit-break:: appendix/problem_03`` inserted before ``Aufgabe 3.`` (which continues onto ``0073``).
+- **1833 Page Milestone**: Printed as ``94]`` with missing/faint opening bracket ``[`` at left margin; regularized to ``[94]``.
+- **Faint Print & Parentheses**: Missing/faint closing parenthesis after ``a`` in ``a) fünf Punkte`` (Aufg. 2) and ``b`` in ``b) fünf Punkte`` (Aufg. 3), faint opening parenthesis before ``Abhängigk.`` in Fall b, and faint closing parenthesis in ``(genugsam verlängert)`` and ``(Aufg. 1.)`` restored from clear surrounding context.
+- **Notation**: Preserves italic Latin (:math:`A, A_1, B, B_1, M`), Fraktur capitals (:math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{p}, \mathfrak{q}, \mathfrak{r}, \mathfrak{s}`), and Greek (:math:`\alpha, \beta, \gamma`).

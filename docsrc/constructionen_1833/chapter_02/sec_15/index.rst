@@ -27,6 +27,12 @@ Steiner names :math:`d^2 - R^2` the :term:`power of the point <potenz-eines-punk
 * If the circles are tangent, it is their common tangent at the point of contact.
 * From every external point :math:`N` on the radical axis, the tangents :math:`NB` and :math:`NB_1` to the two circles are **equal**: :math:`NB^2 = MN^2 - R^2 = M_1 N^2 - R_1^2 = NB_1^2`. From every internal point, the minimum chords bisected at :math:`N` are equal.
 
+.. folio:: 0049
+   :page: 45
+
+.. folio:: 0050
+   :page: 46
+
 .. toctree::
    :hidden:
 

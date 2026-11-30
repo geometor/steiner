@@ -1,0 +1,9 @@
+Folio 0063 (p. 59) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``59`` (outer right).
+- **1833 pagination**: Inline ``[81]`` inside ``Anmerkung. 2.``.
+- **Continuity**: Completes the main construction of ``Siebente Aufgabe.`` from fol. ``0062`` (p. 58) and presents ``Anmerkung. 1–3``, breaking mid-sentence at the end of ``3.`` onto fol. ``0064`` (p. 60).
+- **Scan details**:
+  - ``2\.`` and ``3\.`` escaped in RST so docutils does not warn on non-1 enumerated list starts.
+  - ``(§ 11, I.)`` and ``(die nämlich ... (§ 12, III.))`` print with dropped opening parentheses in the scan; restored cleanly.

@@ -1,0 +1,8 @@
+Folio 0038 — Notes
+==================
+
+* **Printed page & running head**: ``34        Jacob Steiner.``; inline 1833 pagination markers ``45`` (printed without brackets between ``inneren`` and ``gemeinschaftlichen``) and ``[46]``.
+* **Typographic observations**:
+  * In ``1)``, ``A-`` uses an italic ``A`` followed by a hyphen; ``I-Aehnlichkeitspunkte`` uses an italic ``I``.
+  * The punctuation at the end of the page after ``entsprechenden Punkten`` prints faintly as a comma/period; transcribed as a comma continuing onto folio ``0039``.
+* **Continuity**: Continues mid-sentence from folio ``0037`` (S. 33) at ``im äusseren A-,``; ends mid-sentence at ``und zwar in entsprechenden Punkten,``, continuing onto folio ``0039`` (S. 35).

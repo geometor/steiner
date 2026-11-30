@@ -1,0 +1,43 @@
+:folio: 0049
+:page: 45
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_15
+:title: § 15 (Fortsetzung) — Linie der gleichen Potenzen zweier Kreise
+:language: de
+:kind: body
+:status: ok
+
+so wird, wenn insbesondere die Kreise einander schneiden, die gesuchte Ortslinie :math:`NQ` nothwendiger Weise ihre gemeinschaftliche Secante sein, d. h., sie wird durch ihre gegenseitigen Durchschnittspunkte gehen. Denn für jeden dieser zwei Punkte, wenn man ihn mit :math:`N` bezeichnet, hat man: :math:`MN = R` und :math:`M_1 N = R_1`, welches offenbar der vorliegenden, für :math:`N` festgesetzten Bedingung genügt.
+
+Wenn aber die Kreise einander nicht schneiden, so wird auch keiner von ihnen von der Ortslinie :math:`NQ` getroffen, sondern diese liegt alsdann entweder zwischen oder jenseits der Kreise, je nachdem diese ausser oder ineinander liegen.
+
+[61] Im Allgemeinen hat die Ortslinie :math:`NQ` ferner folgende Beziehung zu den zwei Kreisen:
+
+*a)* »Die aus irgend einem Punkte derselben an die Kreise gelegten Tangenten sind einander gleich«; und
+
+*b)* »Die durch irgend einen Punkt derselben, welcher innerhalb der Kreise liegt (also im Falle, wo diese einander schneiden), in beiden Kreisen gezogenen kleinsten Sehnen sind einander gleich.« Und umgekehrt:
+
+*c)* »Jeder Punkt, welchem eine von diesen zwei Eigenschaften (*a*) oder (*b*) zukömmt, liegt in der Ortslinie :math:`NQ`.«
+
+Denn denkt man sich aus irgend einem Punkte :math:`N` der Ortslinie an jeden Kreis eine Tangente gelegt, bezeichnet die Berührungspunkte durch :math:`B`, :math:`B_1`, und denkt sich ferner die Geraden :math:`MN`, :math:`M_1 N`, sowie die Radien :math:`MB`, :math:`M_1 B_1` gezogen, so hat man vermöge der rechtwinkligen Dreiecke :math:`MBN` und :math:`M_1 B_1 N`:
+
+.. math::
+
+   \begin{aligned}
+   NB^2 &= MN^2 - MB^2 = MN^2 - R^2 \text{ und} \\
+   NB_1^2 &= M_1 N^2 - M_1 B_1^2 = M_1 N^2 - R_1^2.
+   \end{aligned}
+
+Zufolge der obigen Gleichung sind aber in diesen zweien die Differenzen rechts einander gleich, daher muss auch
+
+.. math::
+
+   \begin{aligned}
+   NB^2 &= NB_1^2, \text{ oder} \\
+   NB &= NB_1
+   \end{aligned}
+
+sein, d. h., es müssen die Tangenten einander gleich sein (*a*). Aehnlicher Weise wird der zweite Fall (*b*) bewiesen.
+
+Die Ortslinie :math:`NQ` wird vermöge dieser Eigenschaft [62]

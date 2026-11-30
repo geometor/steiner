@@ -1,0 +1,8 @@
+Folio 0030 — Notes
+==================
+
+* **Printed page & running head**: ``26        Jacob Steiner.``; inline 1833 pagination marker ``[34]``.
+* **Typographic observations**:
+  * Line 1 prints ``einfaches) Viereck, (welches ...`` with the opening parenthesis before ``einfaches)`` dropped in the 1895 typesetting.
+  * In line 25, the secant label is ``\mathfrak{imh}`` (Fraktur ``\mathfrak{h}`` carries a descender).
+* **Continuity**: Continues mid-sentence from folio ``0029`` (S. 25) at ``einfaches) Viereck``; ends cleanly with a full period at ``geht (I.).``.

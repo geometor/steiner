@@ -1,0 +1,9 @@
+Folio 0071 (S. 67 / 1833 [92]–[93]) — Diplomatic & Editorial Notes
+===================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   67`` (omitted from ``0071.rst``).
+- **Signature**: ``5*`` (bottom right; omitted from ``0071.rst``).
+- **Unit Boundary**: ``.. unit-break:: appendix/problem_01`` placed before ``Aufgabe 1.``; continues mid-sentence onto ``0072`` (``gar nicht / trifft``).
+- **1833 Page Milestones**: Inline ``[92]`` and ``[93]`` preserved verbatim.
+- **Notation & Alphabets**: Preserves Steiner's three-alphabet distinction across italic Latin (:math:`A, A_1, A_2, B, B_1, B_2, M, P, a, b, c, r, s`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{a}_1, \mathfrak{a}_2, \mathfrak{b}, \mathfrak{c}, \mathfrak{p}, \mathfrak{q}, \mathfrak{r}, \mathfrak{r}_1, \mathfrak{r}_2, \mathfrak{s}, \mathfrak{s}_1, \mathfrak{s}_2`), and Greek (:math:`\alpha, \beta, \gamma, \alpha_1, \beta_1, \gamma_1`).
+- **Minor Print Imperfections**: Faint apostrophe-like ink speck before ``den Strahl`` on line 7 (ignored as noise); slightly faint parentheses around ``(beide genugsam verlängert)`` and ``(zum zweiten Mal)``.

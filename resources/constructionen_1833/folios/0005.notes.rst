@@ -1,0 +1,11 @@
+Folio 0005 (Title Page) — Diplomatic Notes
+==========================================
+
+- **Unit**: ``title-de`` (1895 Leipzig title page of Ostwald's Klassiker Nr. 60).
+- **Printed Pagination**: Unnumbered title page (preceded by blank/series prospectus folios ``0001``–``0004``; followed by blank verso ``0006``).
+- **Editorial / Library Marginalia**:
+  - Top left margin: small handwritten ink shelfmark / monogram (``Sg``).
+  - Lower right margin: handwritten library accession number and date ``37333 / 25/2/96.``.
+- **Orthography & Typography**:
+  - Preserves ``CONSTRUCTIONEN`` (``C``), ``JACOB STEINER.``, ``(1833.)``, ``Herausgegeben von A. J. v. Oettingen.``, ``Mit 25 Textfiguren.``, and publisher imprint ``LEIPZIG / VERLAG VON WILHELM ENGELMANN / 1895.``.
+  - Decorative horizontal rule between figure count and imprint rendered as RST transition ``----``.

@@ -40,6 +40,12 @@ Four concurrent straight lines :math:`a, b, c, d` emanating from a common vertex
 
 II–IV. Every transversal cutting four harmonic rays cuts them in four harmonic points; conversely, four rays joining any point to four harmonic points form a harmonic pencil. When :math:`D` recedes to infinity (:math:`Bd \parallel AC`), :math:`C` is the exact **midpoint** of :g:`AB <0010.g1:/ A C />`. Moreover, if two conjugate harmonic rays :math:`b, d` are perpendicular to each other, they bisect the interior and supplementary exterior angles between :math:`a` and :math:`c`.
 
+.. folio:: 0011
+   :page: 7
+
+.. folio:: 0012
+   :page: 8
+
 .. toctree::
    :hidden:
 

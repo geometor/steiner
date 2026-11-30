@@ -43,6 +43,33 @@ II–III. Every ray through :g:`A` or :g:`I` establishes a direct homothety mapp
    .. picture:: 0041.g1.png
       :alt: Archival scan of Fig. 15 from Ostwald's Klassiker Nr. 60 (p. 37)
 
+.. folio:: 0037
+   :page: 33
+
+.. folio:: 0038
+   :page: 34
+
+.. folio:: 0039
+   :page: 35
+
+.. folio:: 0040
+   :page: 36
+
+.. folio:: 0041
+   :page: 37
+
+.. folio:: 0042
+   :page: 38
+
+.. folio:: 0043
+   :page: 39
+
+.. folio:: 0044
+   :page: 40
+
+.. folio:: 0045
+   :page: 41
+
 .. toctree::
    :hidden:
 

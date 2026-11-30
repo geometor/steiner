@@ -1,0 +1,9 @@
+Folio 0078 (S. 74 / 1833 [103]) — Diplomatic & Editorial Notes
+===============================================================
+
+- **Running Header & Page Number**: ``74   Jacob Steiner.`` (omitted from ``0078.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: ``.. unit-break:: appendix/problem_15`` inserted before ``Aufgabe 15.``; ``.. unit-break:: appendix/problem_16`` inserted before ``Aufgabe 16.`` (which continues onto ``0079``).
+- **1833 Page Milestone**: Inline ``[103]`` preserved verbatim.
+- **Faint Print**: Faint opening/closing quotation marks in Aufgabe 15; faint/worn parentheses in Aufgabe 15 commentary (``(8. und 9.)``, ``(4. und 5.)``, ``(2. und 3.)``, ``(10. und 11.)``, ``(6. und 7.)``) and in Aufgabe 16 (``(ausser in R und S)``, ``(der gegebenen RS zugeordnete)``, ``(Aufg. 2. a.)``); restored from clear context.
+- **Notation**: Preserves italic Latin (:math:`K, K_1`), Fraktur capitals (:math:`\mathfrak{A}, \mathfrak{A}_1, \mathfrak{B}, \mathfrak{B}_1, \mathfrak{C}, \mathfrak{C}_1, \mathfrak{R}, \mathfrak{S}`), and Fraktur lowercase (:math:`\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1, \mathfrak{p}, \mathfrak{q}, \mathfrak{r}, \mathfrak{s}`).

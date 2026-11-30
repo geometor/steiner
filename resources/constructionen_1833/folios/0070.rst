@@ -1,0 +1,26 @@
+:folio: 0070
+:page: 66
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_03
+:unit: chapter_03/sec_19
+:title: § 19. Schlussbemerkung (Ende) und Anhang: § 20
+:language: de
+:kind: body
+:status: ok
+
+gegenwärtigen Methode abschrecken; denn wenn man, wie schon gesagt worden, in der gewöhnlichen Geometrie ebenso alles, was zur Construction einer zusammengesetzten Aufgabe erforderlich ist, wirklich ausführt, so wird man bald sehen, dass auch da Vieles gar nicht so einfach ist, als es scheint, wenn die Geschäfte bloss mit Worten abgemacht werden. Auch habe ich mich bereits überzeugt, dass man auf dem gegenwärtigen Wege, und zwar bei anscheinend schweren Aufgaben, sogar zu solchen einfachen Auflösungen gelangt, welche mit allen beliebigen Hülfsmitteln weder kürzer noch bequemer gemacht werden können, wie dies namentlich durch die nachfolgenden Beispiele bestätigt werden wird.
+
+.. unit-break:: appendix/sec_20
+
+Anhang.
+=======
+
+Vermischte Aufgaben, nebst Andeutung ihrer Lösung mittelst des Lineals und eines festen Kreises.
+-------------------------------------------------------------------------------------------------
+
+§ 20.
+-----
+
+Um zu zeigen, wie einfach sich manche anscheinend schwierige Aufgaben, bloss mittelst des Lineals, lösen lassen, wenn in der Ebene irgend ein fester Kreis :math:`M` gegeben ist, füge ich hier noch einige zweckmässige Beispiele bei. Die Gründe, [91] auf welchen einige der dabei angedeuteten Auflösungen beruhen, findet man im ersten Theil der »Systematischen Entwickelung etc.«, und die, auf welchen die übrigen beruhen, werden in den späteren Theilen desselben Werkes entwickelt werden. Ausserdem wird dasselbe Werk noch viele andere Aufgaben dieser Art enthalten, wie namentlich im ersten Theil schon mehrere vorkommen, welche alle hier zu wiederholen mir jedoch unnöthig schien. —
+
+In Betreff der nachfolgenden Auflösungen muss ich noch bevorworten, dass der Leser, falls es ihm darum zu thun sein sollte, die beschriebenen Constructionen auf dem Papiere wirklich zu sehen, sich, nach Anleitung der Auflösung, die jedesmaligen erforderlichen Bilder (Figuren) selber zeichnen möge.

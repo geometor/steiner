@@ -1,0 +1,12 @@
+Folio 0012 (Page 8) — Diplomatic Notes
+======================================
+
+- **Unit**: ``chapter_01/sec_03`` (closing of § 3) followed by ``.. unit-break:: chapter_01/sec_04`` before ``§ 4.``.
+- **Running Header**: ``8`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[9]`` inline in ``gleiche Winkel bildet, [9] so findet`` (brackets faintly inked/unprinted around bold ``9``).
+- **Plates on Folio**: ``0012.g1`` (Fig. 2, complete quadrilateral / *vollständiges Vierseit* with six vertices :math:`A, C, F, G, H, I` and three diagonals intersecting in :math:`B, D, E`).
+- **Diplomatic & Typography Observations**:
+  - Top of page: Fraktur points :math:`\mathfrak{b}` and :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` continue the notation from Folios ``0010``–``0011``.
+  - ``Winkel (ab) = (bc)`` and ``(ad = dc)``: outer opening/closing parentheses are faintly inked or broken in the 1895 impression (``ab = (bc)`` and ``ad = dc)``), restored cleanly for mathematical clarity.
+  - ``nämlich wie folgt.1``: editorial superscript note ``1`` (referring to Oettingen's *Anmerkungen* at the end of the volume) encoded as ``\ :sup:`1```.
+- **Cross-Page Continuity**: ``§ 4.`` continues directly with the proof ``Denkt man sich ...`` on Folio ``0013``.

@@ -55,6 +55,18 @@ From this single observation follow four fundamental affine constructions:
    .. picture:: 0019.g1.png
       :alt: Archival scan of Fig. 5 from Ostwald's Klassiker Nr. 60 (p. 15)
 
+.. folio:: 0016
+   :page: 12
+
+.. folio:: 0017
+   :page: 13
+
+.. folio:: 0018
+   :page: 14
+
+.. folio:: 0019
+   :page: 15
+
 .. toctree::
    :hidden:
 

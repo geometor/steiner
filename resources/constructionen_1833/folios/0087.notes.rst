@@ -1,0 +1,8 @@
+Folio 0087 (S. 83) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: ``Anmerkungen.   83`` (omitted from ``0087.rst``).
+- **Signature**: ``6*`` (bottom right; omitted from ``0087.rst``).
+- **Unit Continuity**: Continues ``appendix/editorial_notes`` mid-sentence from ``0086`` (``wird aber in / der Hand``) and continues onto ``0088``.
+- **Faint Print**: Faint parentheses in ``(*Crelle* Bd. I.)`` and ``(Berlin, Reimer)``; faint closing guillemet in ``»Systematische Entwickelung etc.«`` and ``»Geometrischen Constructionen«``; faint comma after ``2 Bände,``.
+- **Typography**: Personal names italicized in print (``*Steiner*``, ``*Crelle*``, ``*C. F. Geiser*``, ``*H. Schröter*``, ``*Weierstrass*``, ``*Jacob Steiner*``); ``1895`` orthography preserved verbatim (``Werth``, ``Verständniss``, ``Heimath``, ``athmet``, ``gesammten``).

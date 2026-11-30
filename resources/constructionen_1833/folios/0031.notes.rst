@@ -1,0 +1,9 @@
+Folio 0031 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        27``; inline 1833 pagination markers ``[35]`` and ``[36]``.
+* **Typographic observations**:
+  * In ``2.``, ``Die Harmonische`` (printed singular, followed by plural verb ``schneiden einander``) is preserved verbatim.
+  * Several parentheses around ``(pq oder xd)`` and ``(d oder b)`` in ``1.``, ``2.``, ``3.`` are lightly inked in the scan.
+  * In ``IV. 1.``, ``Be, ae`` shows slight ink wear on ``e`` in ``Be``.
+* **Continuity**: Continues after paragraph end on folio ``0030`` (S. 26); ends mid-sentence at ``so``, continuing onto folio ``0032`` (S. 28).

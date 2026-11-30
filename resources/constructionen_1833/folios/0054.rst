@@ -1,0 +1,35 @@
+:folio: 0054
+:page: 50
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_17
+:title: § 17 (Schluss), Drittes Kapitel § 18 und Erste Aufgabe (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+allemal zwei solche Sehnen (oder Secanten) bestimmt, welche einander in irgend einem Punkte ihrer gemeinschaftlichen Secante :math:`\mathfrak{rs}` schneiden.«
+
+.. unit-break:: chapter_03/sec_18_intro
+
+Drittes Kapitel.
+================
+
+Lösung aller geometrischen Aufgaben mittelst des Lineals, wenn ein fester Kreis gegeben ist.
+--------------------------------------------------------------------------------------------
+
+§ 18.
+~~~~~
+
+I. Durch die in den beiden vorhergehenden Kapiteln enthaltenen Betrachtungen über Eigenschaften der Figuren sind wir nun in Stand gesetzt, dem eigentlichen Zwecke dieser Schrift, [68] nämlich der Forderung: »alle geometrischen Aufgaben nur mittelst des Lineals zu lösen, wenn in der Ebene irgend ein fester Kreis gegeben ist«, zu genügen. Und zwar kommt es hierbei, wie schon Eingangs bemerkt worden (§ 1), hauptsächlich nur auf die Lösung der nachstehenden acht Aufgaben an. Die Beweisgründe, auf welchen die Richtigkeit der zur Lösung dieser Aufgaben angewendeten Constructionen beruht, werde ich, wenn sie in vorhergehenden Sätzen enthalten sind, kurz andeuten, wenn sie aber in leichten, allgemein bekannten Elementarsätzen bestehen, mit Stillschweigen übergehen.
+
+II. Nehmen wir also an, es sei in der Ebene irgend ein gezeichnet vorliegender Kreis, sowie dessen Mittelpunkt, welcher fortan durch :math:`M` bezeichnet werden soll, gegeben, und es sei nur der Gebrauch des Lineals, um zwischen gegebenen Punkten gerade Linien zu ziehen, gestattet; dabei sei man jedoch berechtigt, die gegenseitigen Durchschnittspunkte des Hülfskreises :math:`M` und beliebiger Gerader als unmittelbar gegeben anzusehen: so lassen sich die in Rede stehenden Aufgaben wie folgt lösen.
+
+.. unit-break:: chapter_03/problem_01
+
+Erste Aufgabe.
+^^^^^^^^^^^^^^
+
+»Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen
+
+*a.* Wenn die gegebene Gerade durch den Mittelpunkt des Hülfskreises geht, wie etwa :math:`aMb` (Fig. 19). — In diesem Falle [69] hat man in der Geraden unmittelbar drei Punkte, nämlich die zwei Punkte :math:`a` und :math:`b`, in welchen

@@ -1,0 +1,21 @@
+:folio: 0013
+:page: 9
+:unit: chapter_01/sec_05
+:title: § 4–§ 5. Harmonische Diagonalen & Linealconstructionen — S. 9
+:language: de
+:status: ok
+
+Denkt man sich zu den drei Strahlen :math:`a, c, d` den vierten, dem :math:`d` zugeordneten, harmonischen Strahl :math:`b`, und ebenso zu den drei Strahlen :math:`a_1, c_1, d_1` den vierten, dem :math:`d_1` zugeordneten, harmonischen Strahl :math:`b_1`, so muss jeder der zwei Strahlen :math:`b, b_1` die Diagonale :math:`ACD` in demjenigen Punkte :math:`B` schneiden, welcher zu den gegebenen drei Punkten :math:`A, C, D` der vierte, dem :math:`D` zugeordnete, harmonische Punkt ist (§ 3); ebenso müssen beide Strahlen :math:`b, b_1` die Diagonale :math:`HIE` in demjenigen Punkte :math:`B` schneiden, welcher zu den drei Punkten :math:`H, I, E` der vierte, dem :math:`E` zugeordnete, harmonische Punkt [10] ist; da aber :math:`b` und :math:`b_1` nur einen einzigen Punkt :math:`B` gemein haben können, so muss folglich derselbe zugleich der Durchschnittspunkt der Diagonalen :math:`AC, HI` sein, woraus denn hervorgeht, dass diese Diagonalen harmonisch geschnitten werden. Aehnlicher Weise kann gezeigt werden, dass die dritte Diagonale :math:`GF` von den zwei andern in den Punkten :math:`D, E` harmonisch getheilt wird. Also:
+
+»Bei jedem vollständigen Vierseit wird jede der drei Diagonalen von den zwei übrigen harmonisch geschnitten, d. h. die Punkte, in welchen eine der drei Diagonalen von den zwei übrigen geschnitten wird, sind zu den Eckpunkten, welche sie verbindet, zugeordnete harmonische Punkte, zum Beispiel :math:`A, B, C, D` sind harmonisch und :math:`B, D` sind zugeordnete harmonische Punkte.«\ :sup:`2`
+
+.. unit-break:: chapter_01/sec_05
+
+§ 5.
+----
+
+Von den zahlreichen Folgerungen und Anwendungen, die sich aus dem letzten Satze (§ 4) ziehen lassen, sollen hier nur einige und zwar zunächst folgende herausgehoben werden.
+
+I. »Zu irgend drei gegebenen Punkten in einer Geraden einen vierten harmonischen Punkt mittelst des Lineals allein zu finden.«
+
+*a*) Sind etwa die drei Punkte :math:`G, D, F` (Fig. 2) gegeben und es soll der dem :math:`D` zugeordnete vierte harmonische Punkt :math:`E` gefunden werden, so ziehe man nach einem beliebigen Punkt :math:`A` die Geraden [11] :math:`AG, AD, AF`, nehme in :math:`AD` einen beliebigen Punkt :math:`C`, und ziehe die Geraden :math:`GCI, FCH`, wodurch man die zwei Durchschnitte :math:`I` und :math:`H` erhält, und ziehe endlich die Gerade :math:`HI`, so wird diese den verlangten Punkt :math:`E` angeben. Oder:

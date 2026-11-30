@@ -1,0 +1,17 @@
+{
+  "folio": "0065",
+  "page": "61",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0065.g1.png",
+      "svg_file": "0065.g1.svg",
+      "type": "diagram",
+      "size": [
+        990,
+        590
+      ],
+      "unit": "chapter_03/problem_08"
+    }
+  ]
+}

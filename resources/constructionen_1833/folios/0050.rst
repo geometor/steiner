@@ -1,0 +1,26 @@
+:folio: 0050
+:page: 46
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_15
+:title: § 15 (Schluss) und § 16 (Anfang) — Punkt der gleichen Potenzen dreier Kreise
+:language: de
+:kind: body
+:status: ok
+
+»die Linie der gleichen Potenzen«, oder auch, in Ansehung ihrer Punkte, welche ausserhalb der Kreise liegen, »die Linie der gleichen Tangenten« der zwei Kreise genannt. Ueber die eigentlichen Gründe für die erste Benennung sehe man die oben (§ 2.) erwähnte Abhandlung (im *Journ. f. Mathem.*), wo dieser Gegenstand etwas ausführlicher behandelt ist.
+
+Wenn insbesondere die Kreise einander berühren, so ist die Linie der gleichen Potenzen zugleich ihre gemeinschaftliche Tangente in ihrem Berührungspunkte.
+
+.. unit-break:: chapter_02/sec_16
+
+§ 16.
+-----
+
+Betrachtet man in einer Ebene irgend drei Kreise :math:`M_1`, :math:`M_2`, :math:`M_3`, deren Mittelpunkte nicht in einer Geraden liegen, so haben je zwei derselben eine Linie der gleichen Potenzen; es seien :math:`N_3 Q_3`, :math:`N_2 Q_2`, :math:`N_1 Q_1` beziehlich die Linien der gleichen Potenzen der Kreise :math:`M_1` und :math:`M_2`, :math:`M_1` und :math:`M_3`, :math:`M_2` und :math:`M_3`.
+
+Denkt man sich den Punkt :math:`\mathfrak{q}`, in welchem sich zwei der drei Linien der gleichen Potenzen, etwa die Linien :math:`N_3 Q_3` und :math:`N_2 Q_2`, schneiden, so hat dieser Punkt vermöge der Linie :math:`N_3 Q_3` zu den Kreisen :math:`M_1` und :math:`M_2`, und vermöge der Linie :math:`N_2 Q_2` zu den Kreisen :math:`M_1` und :math:`M_3` gleiche Potenzen — d. h., wenn der Punkt :math:`\mathfrak{q}` ausserhalb der Kreise liegt, so sind die durch denselben gehenden Tangenten der Kreise :math:`M_1` und :math:`M_2`, sowie der Kreise :math:`M_1` und :math:`M_3`, einander gleich, also Tangente :math:`\mathfrak{q} B_1 = \mathfrak{q} B_2` und :math:`\mathfrak{q} B_1 = \mathfrak{q} B_3`, und wenn er innerhalb [63] der Kreise liegt, so sind die durch denselben gehenden kleinsten Sehnen der Kreise :math:`M_1` und :math:`M_2`, sowie der Kreise :math:`M_1` und :math:`M_3`, einander gleich — daher hat er auch zu den Kreisen :math:`M_2` und :math:`M_3` gleiche Potenzen (d. h., die durch ihn gehenden Tangenten oder kleinsten Sehnen dieser Kreise sind einander gleich, nämlich Tangente :math:`\mathfrak{q} B_2 = \mathfrak{q} B_3`), und folglich liegt er in der zu diesen Kreisen gehörenden dritten Ortslinie :math:`N_1 Q_1`. Der Punkt :math:`\mathfrak{q}` heisst vermöge dieser Eigenschaft »der Punkt der gleichen Potenzen der drei Kreise«.
+
+Aus dieser Betrachtung ergeben sich folgende Sätze:
+
+*a*) »Die drei Linien der gleichen Potenzen :math:`N_3 Q_3`, :math:`N_2 Q_2`, :math:`N_1 Q_1`, welche zu irgend drei Kreisen in einer Ebene, paarweise genommen, gehören, treffen allemal

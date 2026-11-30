@@ -26,6 +26,12 @@ III–IV. **Right Angles and Angle Bisectors**: *Given a right angle and one ray
 
 V–VI. **Collinear Line Through an Inaccessible Intersection**: *Through a given point* :math:`B`, *to draw with the straightedge alone a line concurrent with two given lines whose intersection point* :math:`F` *is inaccessible due to obstacles.* (Compare *Abhäng. geom. Gestalten*, Vol. I, p. 77, :cite:`steiner-1832`.)
 
+.. folio:: 0014
+   :page: 10
+
+.. folio:: 0015
+   :page: 11
+
 .. toctree::
    :hidden:
 

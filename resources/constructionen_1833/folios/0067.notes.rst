@@ -1,0 +1,9 @@
+Folio 0067 (p. 63) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``63`` (outer right).
+- **1833 pagination**: Inline ``[86]`` in paragraph 1 between ``der`` and ``bereits`` (closing ``]`` faint/dropped in scan).
+- **Continuity**: Completes ``Achte Aufgabe, Zweiter Fall`` from fol. ``0066`` (p. 62), opens ``§ 19. Schlussbemerkung.`` (``.. unit-break:: chapter_03/sec_19``), and breaks mid-sentence onto fol. ``0068`` (p. 64).
+- **Notation**: Distinguishes Fraktur points/lines on :math:`M_1, M_2` (``\mathfrak{p}``, ``\mathfrak{q}``, ``\mathfrak{r}``, ``\mathfrak{s}``, ``\mathfrak{pq}``) from italic auxiliary points/lines on :math:`M` (``p``, ``q``, ``r``, ``s``, ``pq``).
+- **Scan details**:
+  - Numerous thin parentheses around un-drawn/auxiliary objects are faint or clipped in the halftone scan: ``(zum zweiten Mal)``, ``(g_1 h_1)``, ``(g_2 h_2)``, ``(um die Figur ... worden)``, ``(\mathfrak{pq})``, ``(7. Aufg.)``, ``(A_2 \mathfrak{q})``, ``(p)``, ``(q)``, ``(r)``, ``(s)``, ``(A_2 r, A_2 s)``, ``(§ 18)``; restored cleanly.

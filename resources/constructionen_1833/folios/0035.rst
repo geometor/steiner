@@ -1,0 +1,27 @@
+:folio: 0035
+:page: 31
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_11
+:title: S. 31 (fol. 0035) — § 11 (Fortsetzung): Folgesätze V–VII und Lage des Aehnlichkeitspunktes
+:language: de
+:kind: body
+:status: ok
+
+:math:`\mathfrak{e}` und :math:`\mathfrak{e}_1`, ebenfalls entsprechende Punkte, und liegen als solche in irgend einem (durch :math:`A` gehenden) Strahl.«
+
+Aus diesen Fundamentalsätzen folgen nun weiter die nachstehenden Sätze.
+
+V. »Irgend einer geradlinigen Figur in der einen Ebene entspricht eine ähnliche und ähnlichliegende Figur in der anderen Ebene, nämlich die Ecken beider Figuren sind entsprechende Punkte, so dass sie paarweise in Strahlen liegen, und ihre Seiten sind entsprechende Gerade oder Strecken, also paarweise parallel.«
+
+VI. »Irgend einer krummen Linie :math:`C` in der einen Ebene :math:`E` entspricht eine [41] ähnliche und ähnlichliegende Curve :math:`C_1`, in der anderen Ebene :math:`E_1`, die Punkte, in welchen die erste Curve :math:`C` von irgend einer Geraden :math:`G` geschnitten wird, entsprechen den Punkten, in welchen die dieser entsprechende Gerade :math:`G_1` die zweite Curve :math:`C_1` schneidet, sodass also :math:`C` und :math:`G` sich in ebensovielen Punkten schneiden, als :math:`C_1` und :math:`G_1`; daher wird jeder Tangente der ersten Curve auch eine bestimmte, jener parallele, Tangente der zweiten Curve entsprechen, und zwar müssen auch ihre Berührungspunkte entsprechende Punkte sein; jeder durch :math:`A` gehende Strahl, welcher die eine Curve berührt, berührt auch die andere Curve, und zwar berührt er sie in entsprechenden Punkten«; u. s. w.
+
+Insbesondere folgt also hieraus, dass:
+
+VII. »irgend einem Kreise in der einen Ebene ebenfalls ein Kreis in der anderen Ebene entsprechen muss, und dass auch die Mittelpunkte zweier solcher Kreise entsprechende Punkte sind«; u. s. w.
+
+Zufolge dieser Eigenschaften des Beziehungssystems wird der Punkt :math:`A` »der Aehnlichkeitspunkt« oder in Ansehung der beiden aufeinander liegenden Ebenen :math:`E` und :math:`E_1` »der Projectionspunkt« genannt.
+
+Bei einem solchen Beziehungssystem sind jedoch zwei wesentlich verschiedene Fälle voneinander [42] zu unterscheiden. Man kann nämlich entweder:
+
+:math:`\alpha)` je zwei entsprechende Punkte, wie :math:`\mathfrak{a}` und :math:`\mathfrak{a}_1`, auf einerlei Seite vom Aehnlichkeitspunkt :math:`A` annehmen,

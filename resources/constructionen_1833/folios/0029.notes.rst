@@ -1,0 +1,8 @@
+Folio 0029 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        25``; inline 1833 pagination markers ``[32]`` and ``[33]``.
+* **Typographic observations**:
+  * In line 17, ``Diagonalen`` shows slight ink wear on the final ``n``.
+  * In line 30, the four-sided figure labels are ``\mathfrak{aes}, B\mathfrak{es}, \mathfrak{a}B\mathfrak{r}, \mathfrak{ecr}``; ``\mathfrak{ecr}`` has a lightly inked ``\mathfrak{c}``.
+* **Continuity**: Continues mid-sentence from folio ``0028`` (S. 24) at ``der durch den festen Punkt geht``; ends mid-sentence at ``ein``, continuing onto folio ``0030`` (S. 26).

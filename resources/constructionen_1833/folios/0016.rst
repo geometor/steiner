@@ -1,0 +1,27 @@
+:folio: 0016
+:page: 12
+:unit: chapter_01/sec_06
+:title: § 6. Construction von Parallelen und Hälftung — S. 12
+:language: de
+:status: ok
+
+Tritt nämlich der besondere Fall ein, dass bei den drei gegebenen Punkten :math:`G, D, F` der Punkt :math:`D` gerade in der Mitte zwischen den Punkten :math:`G` und :math:`F` liegt, so wird der vierte, ihm zugeordnete, harmonische Punkt :math:`E` sich in's Unendliche entfernen, d. h., so muss die Gerade :math:`HI`, durch welche er gefunden wird, mit der gegebenen Geraden :math:`GDF` parallel sein. Und umgekehrt: Schneidet man zwei Seiten :math:`AG, AF` eines beliebigen Dreiecks :math:`GAF` durch irgend eine, der Grundlinie :math:`GF` parallele, Gerade :math:`HI` (Fig. 3), verbindet die Durchschnittspunkte :math:`H, I` mit den gegenüberliegenden Ecken an der Grundlinie durch Gerade :math:`FH, GI`, welche sich im Punkte :math:`C` kreuzen, und zieht durch diesen und durch die Spitze :math:`A` des Dreiecks die Gerade :math:`ACD`, so geht diese allemal durch die Mitte :math:`D` der Grundlinie.
+
+.. picture:: 0016.g1.svg
+   :alt: Figur 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D
+   :caption: Fig. 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D
+
+.. collapse:: Archival Plate — Folio 0016, Fig. 3 (1895, S. 12)
+
+   .. picture:: 0016.g1.png
+      :alt: Archivalischer Scan von Fig. 3 (Ostwalds Klassiker Nr. 60, S. 12)
+
+[15] Hierauf gründen sich die Auflösungen folgender Aufgaben.
+
+I. »Wenn in einer Geraden drei Punkte :math:`G, D, F` (Fig. 3) gegeben sind, wovon der eine, :math:`D`, in der Mitte zwischen den zwei übrigen liegt, so soll (mittelst des Lineals allein) durch irgend einen beliebigen Punkt :math:`H` mit jener Geraden eine Parallele gezogen werden.«
+
+Man ziehe die Geraden :math:`GH, FH`, nehme in :math:`GH` einen willkürlichen Punkt :math:`A`, und ziehe :math:`AD, AF`; durch den Durchschnitt :math:`C`, der :math:`FH` und :math:`AD`, ziehe man aus :math:`G` die Gerade :math:`GCI`, welche die :math:`AF` in :math:`I` schneidet, so ist endlich :math:`HI` die geforderte Parallele.
+
+II. »Wenn irgend zwei parallele Gerade :math:`GF, HI` (Fig. 3) gegeben sind, so soll irgend eine gegebene Strecke in der einen oder andern, etwa die Strecke :math:`GF`, gehälftet werden.«
+
+Man ziehe aus einem willkürlichen Punkte :math:`A` nach den Endpunkten :math:`G, F` der gegebenen Strecke Gerade :math:`AG, AF`, welche die andere Parallele in :math:`H, I` schneiden (im Falle der Punkt :math:`A` zwischen den Parallelen läge, wie :math:`C`, oder jenseits :math:`GF`, müsste man die Geraden :math:`AG, AF` verlängern, bis sie :math:`HI` schnitten); diese Durchschnittspunkte verbinde

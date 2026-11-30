@@ -1,0 +1,17 @@
+:folio: 0083
+:page: 79
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_22
+:title: Anhang: Aufgabe 22 (Fortsetzung)
+:language: de
+:kind: body
+:status: ok
+
+nimmt, einen Stab, der von einem, [109] an dem einen Ende der Kette befindlichen, Ringe lose umschlossen wird, und nehme :math:`Ma = Mb =` der Länge der Kette und setze in :math:`a` und :math:`b` Stäbe. Nun setze man ferner in :math:`A`, wo sich die Geraden :math:`a_1 a` und :math:`M_1 M` kreuzen, sowie in :math:`I`, wo sich die Geraden :math:`a_1 b` und :math:`M_1 M` durchschneiden, einen Stab: so lassen sich alsdann, mit Hülfe dieser Vorbereitungen, leicht so viele Punkte des Kreises :math:`M_1` finden, als man will. Denn man spanne z. B. die Kette nach einer beliebigen Richtung, etwa nach :math:`c` hin, aus, setze hier einen Stab, und spanne sie sodann nach der gerade entgegengesetzten Richtung bis :math:`d` aus, und setze hier auch einen Stab, so ist sowohl der Durchschnitt der Geraden :math:`Ac` und :math:`dI`, als der Geraden :math:`Ad` und :math:`cI`, also sowohl :math:`c_1` als :math:`d_1`, ein Punkt des Kreises :math:`M_1`.
+
+Fänden solche Hindernisse statt, dass man nicht über den Raum :math:`R` hinwegsehen, also nicht aus :math:`A` und :math:`I` nach :math:`c_1` sehen könnte, so würde man vorerst nur die erforderliche Menge von Punkten längs des sichtbaren Bogens :math:`a_1 d_1` bestimmen, und sodann den Hülfskreis anderswo annehmen, um einen neuen Bogen zu erhalten, oder um den vorigen zu verlängern, und so würde man fortfahren, bis der Kreis :math:`M_1` vollständig wäre.
+
+Wären, anstatt des Mittelpunktes :math:`M_1` des zu construirenden Kreises und des einen Punktes :math:`a_1`, in dem Umfange desselben, irgend drei Punkte des letzteren, etwa :math:`a_1, d_1, e_1`, gegeben, so liesse sich die Aufgabe z. B. folgendergestalt lösen.
+
+Man stecke irgend ein Dreieck :math:`ade` ab, dessen Seiten den Seiten des gegebenen Dreiecks :math:`a_1 d_1 e_1` [110] beziehlich parallel sind; suche den Mittelpunkt :math:`M` des Kreises :math:`ade` (d. h. des dem Dreiecke :math:`ade` umschriebenen Kreises), sowie die Aehnlichkeitspunkte :math:`A, I` der Kreise :math:`ade, a_1 d_1 e_1`, und verfahre sodann ebenso wie oben. Um nämlich z. B. die Gerade :math:`ad` mit der durch die zwei Punkte :math:`a_1` und :math:`d_1` gegebenen Geraden :math:`a_1 d_1` parallel zu ziehen, ist es nöthig, die letztere über einen ihrer Endpunkte hinaus zu verlängern, um in dieser Verlängerung zwei gleiche Strecken annehmen zu können, wie vorhin die Strecken :math:`a_1 m = mn`. Dieses Verlängern ist aber bekanntlich auch in demjenigen Falle möglich, wo weder einer der beiden Endpunkte :math:`a_1, d_1` aus dem anderen zu sehen, noch die zwischen ihnen befindliche Strecke (von :math:`a_1` bis :math:`d_1`) zugänglich ist, sondern wenn nur

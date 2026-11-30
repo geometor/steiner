@@ -1,0 +1,17 @@
+{
+  "folio": "0051",
+  "page": "47",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0051.g1.png",
+      "svg_file": "0051.g1.svg",
+      "type": "diagram",
+      "size": [
+        1000,
+        670
+      ],
+      "unit": "chapter_02/sec_17"
+    }
+  ]
+}

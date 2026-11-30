@@ -33,6 +33,12 @@ I. Given three coplanar circles whose centers :g:`M_1 <0045.g1:M1>`, :g:`M_2 <00
 
 Because parallel diameters can be drawn once a fixed circle is given, all six centers and four axes of similitude are straightedge-constructible!
 
+.. folio:: 0046
+   :page: 42
+
+.. folio:: 0047
+   :page: 43
+
 .. toctree::
    :hidden:
 

@@ -1,0 +1,12 @@
+Folio 0008 (Page 4) — Diplomatic Notes
+======================================
+
+- **Unit**: ``overview/sec_01`` (continuation of § 1 from Folio ``0007``).
+- **Running Header**: ``4`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[3]`` inline in item ``d)`` (``gegebene Gerade [3] beliebig``); the closing bracket ``]`` is faintly inked/broken in the scan.
+- **Diplomatic & Ink Observations**:
+  - Line 1 (item ``a)``): ``Durchschnittte`` is printed with three ``t``s (``-ttt-``), a typographical error in the 1895 Ostwald's Klassiker setting preserved verbatim here.
+  - Item ``b)``: closing guillemet ``«`` after ``zu finden`` is uninked/missing in the print (restored cleanly as ``«`` for symmetry with ``a)``).
+  - Parentheses around ``(b)``, ``(a)``, ``(b)``, ``(A)``, and ``(d. h. ... nicht gezeichnet)`` show faint or broken left/right strokes in the scan (``(b``, ``(a``, ``(b``, ``(A)``, ``(d. h.`` / ``gezeichnet``), restored cleanly.
+  - Line-block formatting (``|``) preserves items ``a)``, ``b)``, ``A)``, and ``c)``–``h)`` without triggering docutils ordinal-list warnings.
+- **Cross-Page Continuity**: Completes the sentence on ``gelöst werden.``; Folio ``0009`` opens a new paragraph.

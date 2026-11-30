@@ -1,0 +1,10 @@
+Folio 0081 (S. 77 / 1833 [107]) — Diplomatic & Editorial Notes
+===============================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   77`` (omitted from ``0081.rst``).
+- **Signature**: None.
+- **Unit Continuity**: Completes ``appendix/problem_21`` (continuing ``Mathematiker sich / damit beschäftigt`` from ``0080``).
+- **1833 Page Milestone**: Inline ``[107]`` preserved verbatim.
+- **Footnotes**: Two authorial footnotes marked ``*)`` (after ``haben.``) and ``**)`` (after ``umschrieben ist``) normalized to RST ``[*]_`` / ``.. [*]`` (separated from text by centered three-star rule in print). ``Annales de Mathematiques`` (without acute accent on ``e``, in both footnotes) preserved verbatim.
+- **Faint Print**: Slightly faint closing parenthesis in ``(wozu man ... nöthig hat).`` and opening/closing parentheses in ``(der nämlich ... ist)`` and ``(mittelst P und a_2 b_2)``.
+- **Notation**: Distinguishes inscribed polygons in Fraktur capitals (:math:`\mathfrak{N}, \mathfrak{N}_1, \mathfrak{N}_2`) from circumscribed polygons in italic Latin (:math:`N, N_1, N_2`), alongside :math:`M, M_1, M_2, A, I, P` and Fraktur lowercase (:math:`\mathfrak{a}_2, \mathfrak{b}_2, \mathfrak{c}_2, \mathfrak{d}_1, \mathfrak{e}_1`); compound ``nEck`` / ``nEcke`` transcribed as ``:math:`n`\ Eck`` / ``:math:`n`\ Ecke``.

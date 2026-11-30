@@ -1,0 +1,22 @@
+:folio: 0018
+:page: 14
+:unit: chapter_01/sec_06
+:title: § 6. Streckentheilung & Brianchon'sches Verfahren — S. 14
+:language: de
+:status: ok
+
+:math:`GeF`, u. s. w., so werden offenbar die Strecken :math:`BC, CD, DE, EF, \dots` gleich gross sein, sodass man auf diese Weise jedes beliebige Vielfache der Strecke :math:`BC` erhält, wie zum Beispiel :math:`BF` ihr Vierfaches ist.
+
+*a*) Soll nun ein solches Vielfache von irgend einem gegebenen Punkte :math:`X` an abgeschnitten werden, so ziehe man die Gerade :math:`Xb` (oder :math:`Xf`), verlängere sie, wenn es nöthig ist, bis sie die :math:`AG` in :math:`Y` schneidet, und ziehe :math:`YfZ`, so wird :math:`XZ` die verlangte :math:`n`\ fache (hier vierfache) Strecke sein.
+
+*b*) Soll die gegebene Strecke :math:`BC` in :math:`n` gleiche Theile getheilt werden, so ziehe man, wenn :math:`bf` das :math:`n`\ fache von :math:`bc` ist, die Geraden :math:`Cb, Bf`, die sich in :math:`I` kreuzen, und ziehe sofort :math:`cI\gamma, dI\delta, eI\varepsilon, \dots`, so werden die Strecken :math:`C\gamma, \gamma\delta, \delta\varepsilon, \dots` einander gleich, und zwar jede der :math:`n`\ te Theil von der gegebenen Strecke :math:`BC` sein.
+
+Soll die gegebene Strecke :math:`BC` in zwei Abschnitte getheilt werden, die sich verhalten wie zwei gegebene Zahlen :math:`p, q`, so muss :math:`bf` das :math:`(p + q)`\ fache von :math:`bc` sein, und alsdann zählt man von :math:`b` an :math:`p` Strecken :math:`bc, cd, \dots` ab, zieht vom Endpunkte der letzten, z. B. von :math:`d`, die Gerade :math:`dI\delta`, [18] so werden sich die Abschnitte :math:`C\delta, B\delta` verhalten wie :math:`p : q`.
+
+*c*) Soll endlich eine Strecke gefunden werden, die sich zu der gegebenen verhält, wie :math:`q : p`, so ziehe man, wenn etwa :math:`fd, db` sich ebenfalls wie :math:`q : p` verhalten, die Geraden :math:`Bb, Cd`, und aus dem Punkt, in welchem diese sich kreuzen, ziehe man eine Gerade durch :math:`f`, so wird diese der Geraden :math:`BC` in irgend einem Punkte, der :math:`W` heissen mag, begegnen, und es ist sodann :math:`CW` die verlangte Strecke, d. h. es wird sich :math:`BC : CW = p : q` verhalten.
+
+Anmerkung. Soll von der gegebenen Strecke :math:`BC` bloss ein bestimmter einfacher Theil abgeschnitten werden, d. h. ein Stück abgeschnitten werden, welches sich zur ganzen verhält wie :math:`1 : n`, wo :math:`n` eine ganze Zahl ist, so kann man auch wie folgt verfahren:
+
+Aus einem willkürlichen Punkte :math:`A` (Fig. 5) ziehe man nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche mit der anderen Parallelen die Durchschnitte :math:`b, c` bilden; sodann ziehe man die Geraden :math:`Bc, Cb`, die sich in :math:`d` schneiden, und ziehe weiter :math:`AdD`, so ist :math:`CD` die Hälfte der gegebenen Strecke :math:`BC`.
+
+Wird nun ferner die Gerade :math:`cD`, die der :math:`Cb` in :math:`e` begegnet, und sofort :math:`AeE` gezogen, so ist :math:`CE = \frac{1}{3} BC`. Denn

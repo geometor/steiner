@@ -1,0 +1,8 @@
+Folio 0086 (S. 82) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: ``82   Anmerkungen.`` (omitted from ``0086.rst``).
+- **Signature**: None.
+- **Unit Continuity**: Continues ``appendix/editorial_notes`` from ``0085`` and continues mid-sentence onto ``0087`` (``wird aber in / der Hand``).
+- **Faint Print**: Faint opening quotation mark in ``»Entdeckungen grosser Männer«`` (line 2) and faint opening parenthesis in ``(pag. 66—80)`` (line 27); restored from clear pairing.
+- **Typography**: Personal names italicized in print (``*Alexander von Humboldt*``, ``*Steiner*``, ``*Humboldt*``, ``*Jacobi*``, ``*Crelle*``, ``*Abel*``) with upright ``'s`` / ``'schen``; ``1895`` orthography preserved verbatim (``fungirte``, ``docirte``, ``stylvoller``, ``motivirt``).
