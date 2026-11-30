@@ -17,25 +17,9 @@ Jakob Steiner
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: constructionen_1833/chapter_02/sec_13/0045.g1.svg
-         :alt: Fig. 16 — Four Axes of Similitude of Three Circles from Steiner § 13
-         :target: constructionen_1833/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Berlin · 1833 · 3 Chapters + Appendix · 4 Synchronized Tracks
-
-      **Geometrical Constructions (*Die geometrischen Constructionen*)** — Steiner's complete 1833 monograph across **51 leaf pages** and **26 calibrated diagrams**, advancing from harmonic pencils and centers of similitude to the Poncelet–Steiner theorem and 22 appendix problems solved without a compass.
-
-      .. container:: home-actions
-
-         * :doc:`Open Geometrical Constructions → <constructionen_1833/index>`
-         * :doc:`Chapter I: Harmonic Pencils → <constructionen_1833/chapter_01/index>`
-         * :doc:`Chapter III: Fixed-Circle Method → <constructionen_1833/chapter_03/index>`
+.. card:: constructionen_1833/index
+   :layout: hero
+   :highlights: Chapter I: Harmonic Pencils <constructionen_1833/chapter_01/index>, Chapter III: Fixed-Circle Method <constructionen_1833/chapter_03/index>
 
 Key Features
 ------------
