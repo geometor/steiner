@@ -11,7 +11,8 @@
         695,
         560
       ],
-      "unit": "chapter_01/sec_08"
+      "unit": "chapter_01/sec_08",
+      "publish_png": false
     }
   ]
 }

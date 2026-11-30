@@ -11,7 +11,8 @@
         650,
         550
       ],
-      "unit": "chapter_01/sec_06"
+      "unit": "chapter_01/sec_06",
+      "publish_png": false
     },
     {
       "id": "g2",
@@ -22,7 +23,8 @@
         640,
         415
       ],
-      "unit": "chapter_01/sec_07"
+      "unit": "chapter_01/sec_07",
+      "publish_png": false
     }
   ]
 }

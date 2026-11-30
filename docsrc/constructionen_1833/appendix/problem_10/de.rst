@@ -3,6 +3,7 @@
 :canonical_id: Prob. 10
 :order: 11
 :folio: 0077
+:folios: 0077
 :breadcrumb_title: Prob. 10 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 10: Geradenschnitt aus 3 Punkten und 2 Tangenten
 ===============================================================
-
-.. folio:: 0077
-   :page: p. 73
 
 Aufgabe 10.
 -----------

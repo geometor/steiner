@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 18
 :order: 19
 :folio: 0080
+:folios: 0080
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
-
-.. folio:: 0080
-   :page: 76
 
 Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
 ==================================================================================

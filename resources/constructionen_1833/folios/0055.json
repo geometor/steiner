@@ -11,7 +11,8 @@
         545,
         695
       ],
-      "unit": "chapter_03/problem_01"
+      "unit": "chapter_03/problem_01",
+      "publish_png": false
     }
   ]
 }

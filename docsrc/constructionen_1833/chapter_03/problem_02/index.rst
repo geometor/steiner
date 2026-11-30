@@ -3,14 +3,12 @@
 :breadcrumb_title: Prob. 2
 :order: 3
 :folio: 0056
+:folios: 0056
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Second Problem (§ 18, [71]): Segment Multiplication and Rational Division
 
 .. _steiner-en-aufgabe-2:
-
-.. folio:: 0056
-   :page: 52
 
 Second Problem (§ 18, [71]): Segment Multiplication and Rational Division
 =========================================================================

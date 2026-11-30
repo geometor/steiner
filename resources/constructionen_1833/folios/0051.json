@@ -11,7 +11,8 @@
         1000,
         670
       ],
-      "unit": "chapter_02/sec_17"
+      "unit": "chapter_02/sec_17",
+      "publish_png": false
     }
   ]
 }

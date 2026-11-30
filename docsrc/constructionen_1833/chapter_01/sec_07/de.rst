@@ -3,6 +3,7 @@
 :canonical_id: § 7
 :order: 5
 :folio: 0019
+:folios: 0019, 0020, 0021
 :breadcrumb_title: § 7 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 7. Parallele durch rational getheilte Strecken
 ================================================
-
-.. folio:: 0019
-   :page: p. 15
 
 § 7.
 ----
@@ -25,13 +23,7 @@
 
 .. collapse:: Archival Plate — Folio 0019, Fig. 6 (1895, S. 15)
 
-   .. picture:: 0019.g2.png
-      :alt: Archivalischer Scan von Fig. 6 (Ostwalds Klassiker Nr. 60, S. 15)
-
 Da diese Aufgabe wohl mehr theoretisches Interesse als praktischen Nutzen haben mag, so will ich hier die Möglichkeit ihrer Lösung nur kurz andeuten, und das Auffinden der leichtesten und bequemsten Auflösung Andern überlassen.
-
-.. folio:: 0020
-   :page: p. 16
 
 [20] Die Aufgabe ist als gelöst zu betrachten, sobald man in der gegebenen Geraden irgend drei Punkte gefunden hat, wovon der eine gleich weit von den zwei übrigen entfernt ist (§ 6, I.).
 
@@ -66,9 +58,6 @@ oder
    1. \qquad x : y = b : (a - b),
 
 das heisst: »Aus den gegebenen Strecken :math:`BD, CD`, die sich verhalten wie die Zahlen :math:`a, b`, lassen sich zwei neue Strecken :math:`BC, CE` oder :math:`y, x`, finden, die sich verhalten, wie die Differenz der gegebenen Zahlen :math:`a - b` zu der kleineren Zahl :math:`b`.« Daher wird man, durch wiederholte Anwendung dieses [21] Verfahrens, endlich zu zwei Strecken gelangen, die einander gleich sind, d. h. man wird drei Punkte haben, wovon der eine in der Mitte zwischen den zwei übrigen liegt, und wodurch sodann die vorgelegte Aufgabe auf die obige (§ 6, I.) zurückgebracht ist. Denn ist z. B. die Differenz :math:`a - b` grösser als :math:`b`, so wird man durch eine neue Construction zwei Strecken erhalten, die sich verhalten wie :math:`b : (a - 2b)`; und so kann man fortfahren, bis man zu zwei Strecken gelangt, die sich verhalten wie :math:`b : (a - nb)`, wo der Rest :math:`a - nb` kleiner als :math:`b`, und etwa :math:`= c` ist. Sodann findet man weiter zwei Strecken, die sich verhalten wie :math:`c : b - c`, u. s. w. f., was nothwendiger Weise zuletzt, da :math:`a, b, c, \dots` ganze Zahlen sind, die der Reihe nach immer kleiner werden, zu zwei Strecken führen muss, die sich verhalten wie :math:`1 : 1`.
-
-.. folio:: 0021
-   :page: p. 17
 
 Wird :math:`DE` oder :math:`b + x = z` gesetzt, so hat man, wenn statt :math:`x` der obige Werth gesetzt wird:
 

@@ -25,7 +25,7 @@ from geometor.steiner import (
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert run([]) == 0
 
 
@@ -233,14 +233,16 @@ def test_codex_leaf_partition_and_plates() -> None:
 
     assert folios == sorted(folios), f"Non-monotonic folio progression: {folios}"
 
-    # Verify all 26 PNG plates paired with 5-layer .euclid-graphic SVGs
+    # Verify all 26 calibrated 5-layer .euclid-graphic SVGs in docsrc/, zero superseded diagram PNGs
+    # in docsrc/, and all 26 original archival crops preserved untouched in resources/
     png_plates = sorted(book_dir.rglob("*.g*.png"))
     svg_plates = sorted(book_dir.rglob("*.g*.svg"))
-    assert len(png_plates) == 26
+    res_dir = Path(__file__).resolve().parents[1] / "resources" / "constructionen_1833" / "folios"
+    res_pngs = sorted(res_dir.glob("*.g*.png"))
+    assert len(png_plates) == 0
     assert len(svg_plates) == 26
-    for png_path in png_plates:
-        svg_path = png_path.with_suffix(".svg")
-        assert svg_path.exists(), f"Unpaired plate {png_path}"
+    assert len(res_pngs) == 26
+    for svg_path in svg_plates:
         svg_text = svg_path.read_text(encoding="utf-8")
         for req_id in (
             'id="elements"',

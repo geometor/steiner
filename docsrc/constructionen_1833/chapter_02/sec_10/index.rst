@@ -3,14 +3,12 @@
 :breadcrumb_title: § 10
 :order: 1
 :folio: 0027
+:folios: 0027, 0028, 0029, 0030, 0031, 0032
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 10: Harmonic Properties, Poles, and Polars of the Circle
 
 .. _steiner-en-s07:
-
-.. folio:: 0027
-   :page: 23
 
 § 10: Harmonic Properties, Poles, and Polars of the Circle
 ==========================================================
@@ -22,9 +20,6 @@
    :caption: Fig. 12 — Circle M with harmonic range a, b, c, d, vertex B, and polar pq (§ 10)
 
 .. collapse:: Archival Plate — Folio 0027, Fig. 12 (1895, p. 23)
-
-   .. picture:: 0027.g1.png
-      :alt: Archival scan of Fig. 12 from Ostwald's Klassiker Nr. 60 (p. 23)
 
 **Chapter II — Part I: Harmonic Properties of the Circle.**
 
@@ -39,21 +34,6 @@ Because the polar relation is purely harmonic, the straightedge alone constructs
 3. Line :math:`EF` is the polar line :g:`pq <0027.g1:/ p q />` of :math:`P`!
 
 If :g:`P <0027.g1:P>` lies outside the circle, its polar :g:`pq <0027.g1:/ p q />` cuts the circumference in the exact points of contact :g:`p, q <0027.g1:p>` of the two tangents :g:`dp, dq <0027.g1:/ d p />` from :g:`P`—allowing tangents to any drawn circle to be constructed with a straightedge alone in :math:`16R_1 + 9R_2` (:math:`S = 25`, zero circles)!
-
-.. folio:: 0028
-   :page: 24
-
-.. folio:: 0029
-   :page: 25
-
-.. folio:: 0030
-   :page: 26
-
-.. folio:: 0031
-   :page: 27
-
-.. folio:: 0032
-   :page: 28
 
 .. toctree::
    :hidden:

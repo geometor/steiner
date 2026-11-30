@@ -3,6 +3,7 @@
 :canonical_id: § 14
 :order: 5
 :folio: 0047
+:folios: 0047, 0048
 :breadcrumb_title: § 14 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 § 14. Vom Ort der Punkte gleicher Differenz der Abstandsquadrate
 ================================================================
-
-.. folio:: 0047
-   :page: p. 43
 
 59
 
@@ -28,9 +26,6 @@ A. Vom Ort der gleichen Potenzen.
 ^^^^^
 
 Sind in einer Ebene irgend zwei feste Punkte :math:`M, M_1` (Fig. 17.) gegeben und es soll der Ort desjenigen Punktes :math:`N` gefunden werden, für welchen der Unterschied der Quadrate seiner Abstände von den zwei festen Punkten eine gegebene Grösse, etwa :math:`= u^2`, ist, sodass also
-
-.. folio:: 0048
-   :page: p. 44
 
 .. math::
 
@@ -49,9 +44,6 @@ ist.
    :caption: Fig. 17 — Feste Punkte M, M_1 und senkrechte Ortslinie NQ (§ 14)
 
 .. collapse:: Archival Plate — Folio 0048, Fig. 17 (1895, S. 44)
-
-   .. picture:: 0048.g1.png
-      :alt: Archivalischer Scan von Fig. 17 (Ostwalds Klassiker Nr. 60, S. 44)
 
 Denn erfüllt der Punkt :math:`N` die gegebene Bedingung, so hat man, wenn man aus ihm auf die Gerade :math:`MM_1` das Loth :math:`NQ` fället, vermöge der rechtwinkligen Dreiecke :math:`NQM` und :math:`NQM_1`:
 

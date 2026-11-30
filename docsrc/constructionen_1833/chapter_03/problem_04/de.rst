@@ -3,6 +3,7 @@
 :canonical_id: Prob. 4
 :order: 5
 :folio: 0059
+:folios: 0059
 :breadcrumb_title: Prob. 4 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 Vierte Aufgabe (§ 18, [75]): Einen gegebenen Winkel anzutragen
 ==============================================================
-
-.. folio:: 0059
-   :page: p. 55
 
 Vierte Aufgabe.
 ^^^^^^^^^^^^^^^
@@ -28,8 +26,5 @@ Es sei :math:`AmC` (Fig. 21) der gegebene Winkel, :math:`EF` die gegebene Gerade
    :caption: Fig. 21 — Winkelübertragung und Winkeltheilung mittelst des Hülfskreises M (Vierte u. Fünfte Aufgabe)
 
 .. collapse:: Archival Plate — Folio 0059, Fig. 21 (1895, S. 55)
-
-   .. picture:: 0059.g1.png
-      :alt: Archivalischer Scan von Fig. 21 (Ostwalds Klassiker Nr. 60, S. 55)
 
 Ebenso wird die Aufgabe gelöst, wenn insbesondere der gegebene Punkt in der gegebenen Geraden :math:`EF` selbst liegt, wie etwa :math:`q`, d. h. wenn die gewöhnliche Aufgabe gestellt wird: »An eine gegebene Gerade :math:`EF`, in einem gegebenen Punkt :math:`q`, einen Winkel anzulegen, welcher einem der Grösse und Lage nach gegebenen Winkel :math:`AmC` gleich ist.«

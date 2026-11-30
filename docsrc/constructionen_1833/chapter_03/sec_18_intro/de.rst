@@ -3,6 +3,7 @@
 :canonical_id: § 18
 :order: 1
 :folio: 0054
+:folios: 0054
 :breadcrumb_title: § 18 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 § 18. Lösung aller geometrischen Aufgaben mittelst des Lineals und Eines festen Hülfskreises
 ============================================================================================
-
-.. folio:: 0054
-   :page: p. 50
 
 Drittes Kapitel.
 ================

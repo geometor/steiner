@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 12
 :order: 13
 :folio: 0077
+:folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
-
-.. folio:: 0077
-   :page: 73
 
 Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
 ===========================================================================

@@ -28,8 +28,10 @@ try:
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -41,8 +43,10 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 
@@ -347,11 +351,32 @@ def assemble_edition(
         if write:
             de_path.write_text(compiled, encoding="utf-8")
 
-        synced_en = _sync_en_folio_milestones(en_path, folios, write=write)
+        folio_ids = [r.folio_id for r in folios]
+        synced_en: list[str] = []
+        if write and en_path.is_file():
+            en_orig = en_path.read_text(encoding="utf-8")
+            en_clean = migrate_inline_folios_to_frontmatter(
+                strip_superseded_png_pictures(en_orig, folios),
+                explicit_folios=folio_ids,
+            )
+            if en_clean != en_orig:
+                en_path.write_text(en_clean, encoding="utf-8")
+                synced_en = folio_ids
         synced = (
-            sync_unit_graphics(folios, unit_dir)
+            sync_unit_graphics(
+                folios,
+                unit_dir,
+                invert_art_pngs=True,
+                prune_superseded_pngs=True,
+            )
             if write
-            else {"copied": [], "missing_png": [], "missing_svg": []}
+            else {
+                "copied": [],
+                "inverted_png": [],
+                "pruned_png": [],
+                "missing_png": [],
+                "missing_svg": [],
+            }
         )
         inject_provenance_into_notes(
             notes_path,

@@ -3,12 +3,10 @@
 :breadcrumb_title: § 12
 :order: 3
 :folio: 0036
+:folios: 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 12: External and Internal Centers of Similitude of Two Circles
-
-.. folio:: 0036
-   :page: 32
 
 § 12: External and Internal Centers of Similitude of Two Circles
 ================================================================
@@ -20,9 +18,6 @@
    :caption: Fig. 14 — Two circles M, M1 with parallel diameters ab, a1 b1 defining harmonic centers A, I (§ 12)
 
 .. collapse:: Archival Plate — Folio 0036, Fig. 14 (1895, p. 32)
-
-   .. picture:: 0036.g1.png
-      :alt: Archival scan of Fig. 14 from Ostwald's Klassiker Nr. 60 (p. 32)
 
 I. Given any two coplanar circles :g:`M <0036.g1:( M a )>` and :g:`M_1 <0036.g1:( M1 a1 )>` with radii :math:`R` and :math:`r_1`, draw any two parallel diameters :g:`ab <0036.g1:/ a b />` and :g:`a_1 b_1 <0036.g1:/ a1 b1 />`. The lines joining endpoints on the same side of the line of centers :g:`MM_1 <0036.g1:/ M M1 />` (:g:`aa_1, bb_1 <0036.g1:/ A a1 />`) meet the axis in the **external center of similitude** :term:`A <aehnlichkeitspunkte>`, while cross-joins (:g:`ab_1, ba_1 <0036.g1:/ a b1 />`) meet the axis in the **internal center of similitude** :term:`I <aehnlichkeitspunkte>`:
 
@@ -39,36 +34,6 @@ II–III. Every ray through :g:`A` or :g:`I` establishes a direct homothety mapp
    :caption: Fig. 15 — Triangle abc, medial triangle a1 b1 c1, centroid I, circumcenter M, orthocenter H, and nine-point center M1 (§ 12 fn.)
 
 .. collapse:: Archival Plate — Folio 0041, Fig. 15 (1895, p. 37)
-
-   .. picture:: 0041.g1.png
-      :alt: Archival scan of Fig. 15 from Ostwald's Klassiker Nr. 60 (p. 37)
-
-.. folio:: 0037
-   :page: 33
-
-.. folio:: 0038
-   :page: 34
-
-.. folio:: 0039
-   :page: 35
-
-.. folio:: 0040
-   :page: 36
-
-.. folio:: 0041
-   :page: 37
-
-.. folio:: 0042
-   :page: 38
-
-.. folio:: 0043
-   :page: 39
-
-.. folio:: 0044
-   :page: 40
-
-.. folio:: 0045
-   :page: 41
 
 .. toctree::
    :hidden:

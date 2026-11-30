@@ -3,6 +3,7 @@
 :canonical_id: § 6
 :order: 4
 :folio: 0015
+:folios: 0015, 0016, 0017, 0018, 0019
 :breadcrumb_title: § 6 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,9 +13,6 @@
 
 § 6. Constructionen wenn Parallele oder halbirte Strecken gegeben sind
 ======================================================================
-
-.. folio:: 0015
-   :page: p. 11
 
 II. Constructionen mittelst des Lineals unter gewissen Voraussetzungen.
 ------------------------------------------------------------------------
@@ -27,9 +25,6 @@ A. Wenn Parallele, oder rational getheilte Strecken gegeben sind.
 
 In Ansehung der obigen Aufgabe (§ 5, I.) findet ein wichtiger besonderer Fall statt, der näher betrachtet werden muss.
 
-.. folio:: 0016
-   :page: p. 12
-
 Tritt nämlich der besondere Fall ein, dass bei den drei gegebenen Punkten :math:`G, D, F` der Punkt :math:`D` gerade in der Mitte zwischen den Punkten :math:`G` und :math:`F` liegt, so wird der vierte, ihm zugeordnete, harmonische Punkt :math:`E` sich in's Unendliche entfernen, d. h., so muss die Gerade :math:`HI`, durch welche er gefunden wird, mit der gegebenen Geraden :math:`GDF` parallel sein. Und umgekehrt: Schneidet man zwei Seiten :math:`AG, AF` eines beliebigen Dreiecks :math:`GAF` durch irgend eine, der Grundlinie :math:`GF` parallele, Gerade :math:`HI` (Fig. 3), verbindet die Durchschnittspunkte :math:`H, I` mit den gegenüberliegenden Ecken an der Grundlinie durch Gerade :math:`FH, GI`, welche sich im Punkte :math:`C` kreuzen, und zieht durch diesen und durch die Spitze :math:`A` des Dreiecks die Gerade :math:`ACD`, so geht diese allemal durch die Mitte :math:`D` der Grundlinie.
 
 .. picture:: 0016.g1.svg
@@ -37,9 +32,6 @@ Tritt nämlich der besondere Fall ein, dass bei den drei gegebenen Punkten :math
    :caption: Fig. 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D
 
 .. collapse:: Archival Plate — Folio 0016, Fig. 3 (1895, S. 12)
-
-   .. picture:: 0016.g1.png
-      :alt: Archivalischer Scan von Fig. 3 (Ostwalds Klassiker Nr. 60, S. 12)
 
 [15] Hierauf gründen sich die Auflösungen folgender Aufgaben.
 
@@ -50,9 +42,6 @@ Man ziehe die Geraden :math:`GH, FH`, nehme in :math:`GH` einen willkürlichen P
 II. »Wenn irgend zwei parallele Gerade :math:`GF, HI` (Fig. 3) gegeben sind, so soll irgend eine gegebene Strecke in der einen oder andern, etwa die Strecke :math:`GF`, gehälftet werden.«
 
 Man ziehe aus einem willkürlichen Punkte :math:`A` nach den Endpunkten :math:`G, F` der gegebenen Strecke Gerade :math:`AG, AF`, welche die andere Parallele in :math:`H, I` schneiden (im Falle der Punkt :math:`A` zwischen den Parallelen läge, wie :math:`C`, oder jenseits :math:`GF`, müsste man die Geraden :math:`AG, AF` verlängern, bis sie :math:`HI` schnitten); diese Durchschnittspunkte verbinde man mit jenen Endpunkten durch Gerade :math:`HF, IG`, die sich in irgend einem Punkte :math:`C` schneiden; durch diesen und durch jenen angenommenen Punkt :math:`A` lege man endlich die Gerade [16] :math:`ACD`, so wird diese durch die Mitte :math:`D` der gegebenen Strecke :math:`GF` gehen.
-
-.. folio:: 0017
-   :page: p. 13
 
 III. »Wenn irgend zwei parallele Gerade gegeben sind, so soll durch irgend einen gegebenen Punkt eine dritte Parallele gezogen werden.«
 
@@ -70,13 +59,7 @@ IV. »Wenn zwei parallele Gerade und in der einen irgend eine begrenzte Strecke 
 
 .. collapse:: Archival Plate — Folio 0017, Fig. 4 (1895, S. 13)
 
-   .. picture:: 0017.g1.png
-      :alt: Archivalischer Scan von Fig. 4 (Ostwalds Klassiker Nr. 60, S. 13)
-
 Es seien :math:`BF, bf` (Fig. 4) die gegebenen Parallelen, und etwa :math:`BC` die gegebene Strecke. Man ziehe durch einen beliebigen Punkt :math:`A` eine dritte Parallele :math:`AG` (III.), und nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche [17] die zweite Parallele in :math:`b, c` schneiden; sofort ziehe man die Gerade :math:`Cb`, die der dritten Parallelen in :math:`G` begegnet, und ziehe :math:`GcD`, so wird, wie leicht zu sehen, :math:`DC = BC`, und folglich :math:`BD` doppelt so gross als die gegebene Strecke :math:`BC` sein. Zieht man nun weiter die Gerade :math:`AD` und sodann :math:`GdE`; dann ferner :math:`AE` und darauf :math:`GeF`, u. s. w., so werden offenbar die Strecken :math:`BC, CD, DE, EF, \dots` gleich gross sein, sodass man auf diese Weise jedes beliebige Vielfache der Strecke :math:`BC` erhält, wie zum Beispiel :math:`BF` ihr Vierfaches ist.
-
-.. folio:: 0018
-   :page: p. 14
 
 *a*) Soll nun ein solches Vielfache von irgend einem gegebenen Punkte :math:`X` an abgeschnitten werden, so ziehe man die Gerade :math:`Xb` (oder :math:`Xf`), verlängere sie, wenn es nöthig ist, bis sie die :math:`AG` in :math:`Y` schneidet, und ziehe :math:`YfZ`, so wird :math:`XZ` die verlangte :math:`n`\ fache (hier vierfache) Strecke sein.
 
@@ -91,9 +74,6 @@ Anmerkung. Soll von der gegebenen Strecke :math:`BC` bloss ein bestimmter einfac
 Aus einem willkürlichen Punkte :math:`A` (Fig. 5) ziehe man nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche mit der anderen Parallelen die Durchschnitte :math:`b, c` bilden; sodann ziehe man die Geraden :math:`Bc, Cb`, die sich in :math:`d` schneiden, und ziehe weiter :math:`AdD`, so ist :math:`CD` die Hälfte der gegebenen Strecke :math:`BC`.
 
 Wird nun ferner die Gerade :math:`cD`, die der :math:`Cb` in :math:`e` begegnet, und sofort :math:`AeE` gezogen, so ist :math:`CE = \frac{1}{3} BC`. Denn vermöge des vollständigen Vierseits :math:`Aced` (dessen drei Diagonalen :math:`Ae, cd, CD` sind) sind die vier Punkte :math:`B, D, E, C` harmonisch (§ 4), sodass man hat
-
-.. folio:: 0019
-   :page: p. 15
 
 .. math::
 
@@ -112,8 +92,5 @@ Auf ähnliche Weise folgt, dass, wenn man weiter :math:`cE` zieht, die die :math
    :caption: Fig. 5 — Wiederholte harmonische Theilung einer Strecke CB nach Brianchon
 
 .. collapse:: Archival Plate — Folio 0019, Fig. 5 (1895, S. 15)
-
-   .. picture:: 0019.g1.png
-      :alt: Archivalischer Scan von Fig. 5 (Ostwalds Klassiker Nr. 60, S. 15)
 
 Dieses sinnreiche Verfahren scheint von einem französischen Artillerie-Capitain, *Brianchon*, zuerst angewendet worden zu sein (*Application de la Théorie des Transversales, Paris 1818, p. 37*). Derselbe behandelt auch mehrere der vorhergehenden Aufgaben, und zeigt besonders, welche vortheilhafte Anwendungen auf dem Felde, im Kriege u. s. w. sich von solchen Aufgaben machen lassen, weshalb ich Militärs und Feldmesser auf seine Arbeit verweise.

@@ -3,14 +3,12 @@
 :breadcrumb_title: § 18
 :order: 1
 :folio: 0054
+:folios: 0054
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 18: Introduction — Reduction of All Constructions to Eight Fundamental Problems
 
 .. _steiner-04-en:
-
-.. folio:: 0054
-   :page: 50
 
 § 18: Introduction — Reduction of All Constructions to Eight Fundamental Problems
 =================================================================================

@@ -3,6 +3,7 @@
 :canonical_id: § 15
 :order: 6
 :folio: 0048
+:folios: 0048, 0049, 0050
 :breadcrumb_title: § 15 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 15. Potenz eines Punktes und Linie der gleichen Potenzen
 ==========================================================
-
-.. folio:: 0048
-   :page: p. 44
 
 § 15.
 -----
@@ -22,9 +20,6 @@ Denkt man sich um die Punkte :math:`M`, :math:`M_1` mit beliebigen Radien :math:
 .. math::
 
    MN^2 - M_1 N^2 = R^2 - R_1^2 = u^2,
-
-.. folio:: 0049
-   :page: p. 45
 
 so wird, wenn insbesondere die Kreise einander schneiden, die gesuchte Ortslinie :math:`NQ` nothwendiger Weise ihre gemeinschaftliche Secante sein, d. h., sie wird durch ihre gegenseitigen Durchschnittspunkte gehen. Denn für jeden dieser zwei Punkte, wenn man ihn mit :math:`N` bezeichnet, hat man: :math:`MN = R` und :math:`M_1 N = R_1`, welches offenbar der vorliegenden, für :math:`N` festgesetzten Bedingung genügt.
 
@@ -59,8 +54,5 @@ Zufolge der obigen Gleichung sind aber in diesen zweien die Differenzen rechts e
 sein, d. h., es müssen die Tangenten einander gleich sein (*a*). Aehnlicher Weise wird der zweite Fall (*b*) bewiesen.
 
 Die Ortslinie :math:`NQ` wird vermöge dieser Eigenschaft [62] »die Linie der gleichen Potenzen«, oder auch, in Ansehung ihrer Punkte, welche ausserhalb der Kreise liegen, »die Linie der gleichen Tangenten« der zwei Kreise genannt. Ueber die eigentlichen Gründe für die erste Benennung sehe man die oben (§ 2.) erwähnte Abhandlung (im *Journ. f. Mathem.*), wo dieser Gegenstand etwas ausführlicher behandelt ist.
-
-.. folio:: 0050
-   :page: p. 46
 
 Wenn insbesondere die Kreise einander berühren, so ist die Linie der gleichen Potenzen zugleich ihre gemeinschaftliche Tangente in ihrem Berührungspunkte.

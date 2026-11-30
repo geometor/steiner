@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 20
 :order: 21
 :folio: 0080
+:folios: 0080
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
-
-.. folio:: 0080
-   :page: 76
 
 Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
 ==============================================================================
