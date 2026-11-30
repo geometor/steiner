@@ -1,0 +1,9 @@
+Folio 0042 — Notes
+==================
+
+* **Printed page & running head**: ``38        Jacob Steiner.``; inline 1833 pagination markers ``[50]`` and ``51]`` (the latter with dropped opening bracket).
+* **Layout**: The top two lines continue the main text from folio ``0041``, separated by a horizontal divider rule (encoded as ``----``) from the continuation of footnote ``*)`` (from S. 37) occupying the remainder of the page.
+* **Typographic observations**:
+  * In the footnote continuation, closing parentheses are dropped/faint in ``(Projectionsstrahl``, ``(a_1 b_1 c_1 oder abc``, ``(a_1 M, b_1 M, c_1 M, oder aA, bA, cA``, and ``(M oder A``; preserved verbatim.
+  * In ``II.``, ``Punktenpaar`` is preserved verbatim as printed.
+* **Continuity**: Main text continues from folio ``0041`` (S. 37) at ``[50] Zum Behufe`` and ends at ``51] Benennungen`` (continuing at the top of folio ``0043``); footnote ``*)`` continues from folio ``0041`` at ``Gegenseiten dieses Dreiecks`` and ends at ``= 2 : 1.`` (continuing below the horizontal rule on folio ``0043``, S. 39).

@@ -1,0 +1,24 @@
+:folio: 0014
+:page: 10
+:unit: chapter_01/sec_05
+:title: § 5. Folgerungen und Linealconstructionen — S. 10
+:language: de
+:status: ok
+
+*b*) Sind :math:`G, F, E` gegeben und es soll der dem :math:`E` zugeordnete vierte harmonische Punkt :math:`D` gefunden werden, so ziehe man nach einem willkürlichen Punkt :math:`A` die Geraden :math:`FA, GA`, schneide sie durch eine beliebige, durch :math:`E` gehende Gerade :math:`EHI`, in den Punkten :math:`I, H`, ziehe sofort die Geraden :math:`GI, FH`, die sich in :math:`C` kreuzen, und ziehe endlich die Gerade :math:`AC`, so wird diese durch den gesuchten Punkt :math:`D` gehen.
+
+II. »Zu irgend drei gegebenen Strahlen, die durch einen Punkt gehen, einen vierten harmonischen Strahl mittelst des Lineals zu finden.«
+
+Sind etwa die drei Strahlen :math:`a, c, d` (Fig. 2) gegeben und soll der dem :math:`d` zugeordnete vierte harmonische Strahl :math:`b` gefunden werden, so ziehe man durch einen beliebigen Punkt :math:`G`, des Strahls :math:`d`, irgend zwei Gerade :math:`GA, GI`, welche die Strahlen :math:`a, c` in :math:`A, I, C, H` schneiden, ziehe sodann die Geraden :math:`AC, HI`, die sich in :math:`B` kreuzen, so wird :math:`FB` der gesuchte Strahl sein.
+
+Auf dieselbe Weise wird, wenn die Strahlen :math:`a, b, c` gegeben sind, der dem :math:`b` zugeordnete vierte harmonische Strahl :math:`d` gefunden.
+
+III. »Wenn ein rechter Winkel und ein anderer beliebiger Winkel einerlei Scheitelpunkt und einen gemeinschaftlichen [12] Schenkel haben, so soll der letzte Winkel mittelst des Lineals verdoppelt werden.«
+
+Angenommen, es sei :math:`bd` (Fig. 1) der rechte und :math:`bc` der andere Winkel, so suche man zu den drei Strahlen :math:`b, c, d` einen vierten, dem :math:`c` zugeordneten, harmonischen Strahl :math:`a` (II.), so wird alsdann, zufolge (§ 3, IV.), Winkel :math:`(ab) = (bc)`, und mithin Winkel :math:`(ac)` der verlangte doppelte Winkel sein.
+
+IV. »Wenn von drei Strahlen, die durch einen Punkt gehen, der eine mit den zwei andern gleiche Winkel bildet, so soll mittelst des Lineals ein vierter Strahl gefunden werden, welcher ebenfalls mit den zwei letztern gleiche Winkel einschliesst, und mithin zu jenem ersten rechtwinklig ist.«
+
+Die Lösung dieser Aufgabe gründet sich ebenfalls auf (II.) und (§ 3, IV.), wie die vorige.
+
+V. »Werden irgend zwei Gerade :math:`a, c` (Fig. 2) von beliebigen Geraden :math:`a_1, b_1, c_1, \dots`, die durch irgend einen Punkt :math:`G` gehen, geschnitten, und man verbindet die Durchschnittspunkte von je zwei der letzteren

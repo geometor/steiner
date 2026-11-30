@@ -1,0 +1,54 @@
+:folio: 0010
+:page: 6
+:unit: chapter_01/sec_03
+:title: Erstes Kapitel. § 3 — S. 6
+:language: de
+:status: ok
+
+Zweites Kapitel. Vom Kreise. I. Harmonische Eigenschaften des Kreises. II. Von den Aehnlichkeitspunkten (oder Projectionspunkten) zweier und mehrerer Kreise. III. Von der Potenz bei Kreisen: A. Ort der gleichen Potenzen; B. gemeinschaftliche Potenz, in Beziehung auf die Aehnlichkeitspunkte.
+
+Drittes Kapitel. Lösung aller geometrischen Aufgaben mittelst des Lineals, wenn irgend ein fester Hülfskreis gegeben ist, enthaltend die obigen acht Aufgaben (§ 1, a bis h). Schlussbemerkung.
+
+Ausserdem werden in einem Anhange noch einige [6] wesentliche Aufgaben über Kegelschnitte aufgestellt, welche als zweckmässige Beispiele der Anwendung der gegenwärtigen Methode dienen sollen.
+
+.. unit-break:: chapter_01/sec_03
+
+Erstes Kapitel.
+===============
+
+Einige Eigenschaften geradliniger Figuren und darauf gegründete Constructionen mittelst des Lineals allein.
+-----------------------------------------------------------------------------------------------------------
+
+I. Harmonische Strahlen und Punkte, Transversalen.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+§ 3.
+^^^^
+
+I. Es sei :math:`ABC` (Fig. 1) ein beliebiges Dreieck; aus der Spitze :math:`B` gehe der Strahl :math:`b` durch die Mitte :math:`\mathfrak{b}` und der Strahl :math:`d` parallel der Grundlinie :math:`AC`. Zieht man durch die Mitte :math:`\mathfrak{b}` der Grundlinie irgend eine Gerade, oder Transversale :math:`\mathfrak{ad}`, so wird diese von den zwei Seiten :math:`a, c` und von den Strahlen :math:`b, d` in den vier Punkten :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` so geschnitten, dass
+
+.. picture:: 0010.g1.svg
+   :alt: Figur 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd
+   :caption: Fig. 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd
+
+.. collapse:: Archival Plate — Folio 0010, Fig. 1 (1895, S. 6)
+
+   .. picture:: 0010.g1.png
+      :alt: Archivalischer Scan von Fig. 1 (Ostwalds Klassiker Nr. 60, S. 6)
+
+.. math::
+
+   A\mathfrak{b} : B\mathfrak{d} &= \mathfrak{a}\mathfrak{b} : \mathfrak{a}\mathfrak{d} \quad (\text{weil } \triangle \mathfrak{a}A\mathfrak{b} \sim \triangle \mathfrak{a}B\mathfrak{d}), \\
+   C\mathfrak{b} : B\mathfrak{d} &= \mathfrak{c}\mathfrak{b} : \mathfrak{c}\mathfrak{d} \quad (\text{weil } \triangle \mathfrak{c}C\mathfrak{b} \sim \triangle \mathfrak{c}B\mathfrak{d}),
+
+folglich, weil :math:`A\mathfrak{b} = C\mathfrak{b}`:
+
+.. math::
+
+   \mathfrak{a}\mathfrak{b} : \mathfrak{a}\mathfrak{d} = \mathfrak{c}\mathfrak{b} : \mathfrak{c}\mathfrak{d}
+
+oder
+
+.. math::
+
+   \mathfrak{a}\mathfrak{b} : \mathfrak{b}\mathfrak{c} = \mathfrak{a}\mathfrak{d} : \mathfrak{c}\mathfrak{d}.

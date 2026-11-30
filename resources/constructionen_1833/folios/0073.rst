@@ -1,0 +1,22 @@
+:folio: 0073
+:page: 69
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_03
+:title: Anhang: Aufgabe 3 (Fortsetzung) und Aufgabe 4 (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+Man bezeichne die Punkte, in welchen :math:`A` und :math:`A_1` von :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` geschnitten werden, beziehlich durch :math:`\mathfrak{a}` und :math:`\mathfrak{a}_1`, :math:`\mathfrak{b}` und :math:`\mathfrak{b}_1`, :math:`\mathfrak{c}` und :math:`\mathfrak{c}_1`. Man ziehe die Strahlen :math:`B\mathfrak{a}_1, B\mathfrak{b}_1, B\mathfrak{c}_1`, und nenne die Punkte, in welchen sie die Gerade :math:`A` treffen, beziehlich :math:`\alpha, \beta, \gamma`. Hierauf suche man auf gleiche Weise, wie bei den beiden vorhergehenden Aufgaben, mittelst der drei Punktenpaare :math:`\mathfrak{a}` und :math:`\alpha`, :math:`\mathfrak{b}` und :math:`\beta`, :math:`\mathfrak{c}` und :math:`\gamma` und des Hülfskreises :math:`M`, in der Geraden :math:`A` die zwei Punkte :math:`\mathfrak{r}, \mathfrak{s}`, und ziehe sofort die Geraden :math:`B\mathfrak{r}, B\mathfrak{s}`, so werden diese, und zwar diese allein, der Forderung der Aufgabe genügen. Wenn die Gerade :math:`\mathfrak{p}\mathfrak{q}`, [95] welche durch weitere Constructionen gefunden wird (siehe Aufg. 1.), den Hülfskreis :math:`M` nicht schneidet, so zeigt dies an, dass der gegebene Punkt :math:`B` innerhalb des Kegelschnitts liegt, und mithin die Aufgabe unmöglich ist; und wenn jene Gerade den Kreis berührt, so zeigt dies an, dass der Punkt im Kegelschnitte selbst liegt, und mithin nur eine einzige Gerade (in der sich zwei vereinigt haben) der Aufgabe genügen kann.
+
+Fall b. Dieser Fall kann auf entsprechende Weise auf den ersten (a) gebracht werden, wie solches bei der vorigen Aufgabe (2.) stattfand, worüber ebenfalls an dem daselbst angeführten Orte das Nähere zu finden ist.
+
+.. unit-break:: appendix/problem_04
+
+Aufgabe 4.
+----------
+
+»Wenn von einem Kegelschnitte vier Punkte und eine Tangente gegeben sind, so soll man den Punkt finden, in welchem die letztere vom Kegelschnitte berührt wird.«
+
+I. Es heisse die gegebene Gerade :math:`A`, und die vier gegebenen Punkte :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}, \mathfrak{D}`. Man ziehe durch diese Punkte drei Paar Gerade, nämlich :math:`\mathfrak{AB}` und :math:`\mathfrak{CD}`, :math:`\mathfrak{AC}` und :math:`\mathfrak{BD}`, :math:`\mathfrak{AD}` und :math:`\mathfrak{BC}`, nenne die Punkte, in welchen sie der Geraden :math:`A` begegnen, beziehlich :math:`\mathfrak{a}` und :math:`\alpha`, :math:`\mathfrak{b}` und :math:`\beta`, :math:`\mathfrak{c}` und :math:`\gamma`, und suche sofort, auf dieselbe Weise, wie bei den vorhergehenden Aufgaben, in der Geraden :math:`A` die Punkte :math:`\mathfrak{r}` und :math:`\mathfrak{s}`, so wird jeder von diesen der vorgelegten Aufgabe genügen, sodass es also im Allgemeinen zwei Kegelschnitte giebt, von denen jeder [96] durch die vier gegebenen Punkte geht und die gegebene Gerade berührt. Die Merkmale, woran man erkennt, ob die Aufgabe in der That zwei, oder nur eine, oder gar keine Auflösung zulässt (d. h., ob 2, oder nur 1, oder kein

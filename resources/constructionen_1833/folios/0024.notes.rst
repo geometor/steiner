@@ -1,0 +1,13 @@
+Folio 0024 (Page 20) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_08`` (completion of § 8, including Figs. 9 and 10) followed by ``.. unit-break:: chapter_01/sec_09`` before ``C. Wenn ein Quadrat gegeben ist.`` / ``§ 9.``.
+- **Running Header**: ``20`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[26]`` inline in ``sodass [26] AB : BC = p : q`` (opening bracket ``[`` faintly inked).
+- **Plates on Folio**:
+  - ``0024.g1`` (Fig. 9, inside ``§ 8`` Fall *c* — parallel lines :math:`A, B` and divided segment :math:`C, D, E`).
+  - ``0024.g2`` (Fig. 10, inside ``§ 8`` Fall *d* — two non-parallel divided segments :math:`A, B, C` and :math:`D, E, F`).
+- **Diplomatic & Typography Observations**:
+  - Line 2: ``nämlich = (p - q : q`` is printed without the closing parenthesis after ``q``; restored cleanly as ``= (p - q) : q``.
+  - Faint/uninked parentheses in ``(a)``, ``(Fig. 9)``, ``(§ 6, III.)``, ``(§ 7)``, ``(I.)``, ``(Fig. 10)``, ``(denselben ... Punkt)`` restored cleanly.
+- **Cross-Page Continuity**: Completes the introductory paragraph of ``§ 9.`` (``gelöst werden.``); Folio ``0025`` opens with the quoted enunciation ``»Wenn in einer Ebene irgend ein Quadrat...``.

@@ -1,0 +1,9 @@
+Folio 0074 (S. 70 / 1833 [97]) — Diplomatic & Editorial Notes
+==============================================================
+
+- **Running Header & Page Number**: ``70   Jacob Steiner.`` (omitted from ``0074.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Completes ``appendix/problem_04`` (``oder kein / Kegelschnitt`` + part II); ``.. unit-break:: appendix/problem_05`` inserted before ``Aufgabe 5.``; ``.. unit-break:: appendix/problem_06`` inserted before ``Aufgabe 6.`` (enunciation only; solution follows on ``0075``).
+- **1833 Page Milestone**: Inline ``[97]`` preserved verbatim at start of construction in Aufgabe 5.
+- **Faint Print**: Slightly faint parentheses in ``(I.)`` and ``(Aufg. 4. II.)``; ``Kegelschnittes`` (printed with ``-es`` in Aufgabe 6 enunciation) preserved verbatim.
+- **Notation**: Preserves italic Latin (:math:`A, B, C, D, M, P, a, b, r, s`), Fraktur capitals (:math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}, \mathfrak{D}`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{a}_1, \mathfrak{b}, \mathfrak{b}_1, \mathfrak{c}, \mathfrak{c}_1, \mathfrak{p}, \mathfrak{r}, \mathfrak{s}, \mathfrak{t}`), and Greek (:math:`\alpha, \alpha_1, \beta, \beta_1, \gamma`).

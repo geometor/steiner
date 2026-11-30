@@ -1,0 +1,8 @@
+Folio 0040 — Notes
+==================
+
+* **Printed page & running head**: ``36        Jacob Steiner.``; inline 1833 pagination markers ``48`` (printed without brackets) and ``49]`` (printed with dropped opening bracket).
+* **Typographic observations**:
+  * In paragraph 2, ``was, unter der Voraussetzung ... kann),`` has a dropped opening parenthesis before ``was``, and ``Aufgaben § 18`` has a dropped opening/closing parenthesis and faint/missing period at the right margin; both are preserved verbatim.
+  * In paragraph 3, ``»Geht`` at the left margin prints with a faint outer half of the opening guillemet.
+* **Continuity**: Continues mid-sentence from folio ``0039`` (S. 35) at ``Punkte q_1, p_1,``; ends mid-sentence at ``so fallen die zwei Geraden G_1, H_1``, continuing onto folio ``0041`` (S. 37).

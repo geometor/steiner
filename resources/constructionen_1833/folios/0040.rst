@@ -1,0 +1,15 @@
+:folio: 0040
+:page: 36
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_12
+:title: S. 36 (fol. 0040) — § 12 (Fortsetzung): Construction entsprechender Punkte und Geraden
+:language: de
+:kind: body
+:status: ok
+
+Punkte :math:`\mathfrak{q}_1, \mathfrak{p}_1`, 48 welche in einem und demselben Durchmesser dieses Kreises liegen und gleich weit von seinem Mittelpunkte (auf entgegengesetzten Seiten) abstehen; und es haben nur die Mittelpunkte :math:`M, M_1` der zwei Kreise allein die Eigenschaft, dass sie in Rücksicht auf beide Aehnlichkeitspunkte zugleich entsprechende Punkte sind.«
+
+Hiernach kann man leicht, wenn etwa der eine Kreis :math:`M_1` gezeichnet vorliegt, aber der andere nicht, und wenn die Aehnlichkeitspunkte :math:`A, I` gegeben sind, zu irgend einem Punkte :math:`\mathfrak{q}_1` oder :math:`\mathfrak{p}_1`, welchen man als zu dem ersten Kreise gehörend ansieht, den entsprechenden Punkt in Ansehung des zweiten Kreises für das äussere und innere Aehnlichkeitssystem finden. Nämlich man zieht die Gerade :math:`\mathfrak{q}_1 M_1 \mathfrak{p}_1`, nimmt den Punkt :math:`\mathfrak{p}_1` oder :math:`\mathfrak{q}_1` so an, dass :math:`\mathfrak{q}_1 M_1 = M_1 \mathfrak{p}_1` was, unter der Voraussetzung, dass der Kreis :math:`M_1` gegeben sei, leicht geschehen kann), und zieht die Geraden :math:`A\mathfrak{q}_1, I\mathfrak{p}_1`, so werden sich diese in dem verlangten Punkte :math:`\mathfrak{q}` schneiden. Zieht man ferner die Geraden :math:`A\mathfrak{p}_1, I\mathfrak{q}_1`, so schneiden sich diese in einem Punkte :math:`\mathfrak{p}`, welcher ebenfalls der Forderung genügt, und es ist :math:`\mathfrak{q}M\mathfrak{p}` eine Gerade, und :math:`\mathfrak{q}M = M\mathfrak{p}`. Am einfachsten sind die Punkte zu finden, welche in dem Umfange des Kreises liegen, weil nämlich für diesen Fall in jedem Durchmesser des gegebenen Kreises unmittelbar zwei gleiche Strecken gegeben sind, wie z. B. im Durchmesser :math:`\mathfrak{a}_1\mathfrak{b}_1` die Strecken :math:`\mathfrak{a}_1 M_1` und :math:`M_1 \mathfrak{b}_1`, wodurch sofort, nach der eben 49] angegebenen Weise, die Endpunkte :math:`\mathfrak{a}, \mathfrak{b}` des entsprechenden Durchmessers im anderen Kreise gefunden werden. Diese letzte Construction findet bei den unten folgenden Aufgaben § 18 häufige Anwendung.
+
+Aus dem vorstehenden Satze folgert man ferner leicht: »Dass jeder Geraden, die man als zu dem einen Kreise gehörend ansieht, wie z. B. irgend einer Geraden :math:`G`, die man sich als zum Kreise :math:`M` gehörend vorstellt, in Rücksicht auf die zwei Aehnlichkeitspunkte :math:`A, I` zwei verschiedene, zum Kreise :math:`M_1` gehörige, Gerade :math:`G_1, H_1` entsprechen, welche unter sich parallel sind (weil jede es mit jener :math:`G` ist), und welche gleich weit vom Mittelpunkte :math:`M_1` abstehen. »Geht die Gerade :math:`G` insbesondere durch den Mittelpunkt :math:`M` des zugehörigen Kreises, so fallen die zwei Geraden :math:`G_1, H_1`

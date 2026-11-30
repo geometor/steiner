@@ -1,0 +1,9 @@
+Folio 0059 (p. 55) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``55`` (outer right).
+- **1833 pagination**: Inline ``[75]`` inside Vierte Aufgabe enunciation (closing bracket ``]`` faint in scan).
+- **Continuity**: Completes ``Dritte Aufgabe, B. b.`` from fol. ``0058`` (p. 54), presents ``Vierte Aufgabe.`` in full (``.. unit-break:: chapter_03/problem_04``), includes Fig. 21, and opens ``Fünfte Aufgabe.`` (``.. unit-break:: chapter_03/problem_05``) before continuing onto fol. ``0060`` (p. 56).
+- **Plate**: ``0059.g1`` (Fig. 21) sits in the right half beside lines 3–19 of the first solution paragraph of Vierte Aufgabe; placed right after that paragraph (before ``Ebenso wird...``).
+- **Scan details**:
+  - ``nach (a`` (line 1), ``(Fig. 21``, ``(1. Aufgabe``, ``(§ 6, I.)`` print with worn/dropped parentheses in the scan; restored cleanly.

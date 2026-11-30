@@ -1,0 +1,23 @@
+:folio: 0067
+:page: 63
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_08
+:title: Achte Aufgabe (Schluss) und § 19 Schlussbemerkung (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+:math:`M`, :math:`M_1` in Bezug auf den Aehnlichkeitspunkt :math:`A_2` sind. Man ziehe weiter die Geraden :math:`ce`, :math:`df`, welche den Hülfskreis :math:`M` (zum zweiten Mal) in :math:`g`, :math:`h` schneiden, und lege sofort die Strahlen :math:`A_2 g` und :math:`A_2 h`, :math:`A_1 g` und :math:`A_1 h`, welche den Geraden :math:`c_2 c_1`, :math:`d_1 d_2` beziehlich in den Punkten :math:`g_1` und :math:`h_1`, :math:`g_2` und :math:`h_2` begegnen, so liegen diese Punkte zugleich auf den Kreisen :math:`M_1`, :math:`M_2`, und zwar sind sowohl :math:`c_1` und :math:`g_2`, als :math:`g_1` und :math:`c_2`, als :math:`d_1` und :math:`h_2`, als :math:`h_1` und :math:`d_2` potenzhaltende Punkte in Bezug auf ihren äusseren Aehnlichkeitspunkt (:math:`A`). Denkt man sich also weiter die Sehnen (:math:`g_1 h_1`), (:math:`g_2 h_2`) gezogen (um die Figur nicht zu überfüllen, sind diese und einige folgende Linien nicht wirklich gezogen worden), und bezeichnet die Punkte, in welchen sie beziehlich die Durchmesser :math:`c_2 d_2`, :math:`c_1 d_1` schneiden, durch :math:`\mathfrak{p}`, :math:`\mathfrak{q}`, und zieht endlich die Gerade (:math:`\mathfrak{pq}`), so ist diese die gemeinschaftliche Secante der Kreise :math:`M_1`, :math:`M_2` (§ 17, II.), und es ist somit die vorgelegte Aufgabe auf die vorhergehende (7. Aufg.) zurückgebracht, indem nunmehr nur noch die gegenseitigen Durchschnittspunkte der Geraden (:math:`\mathfrak{pq}`) und eines der beiden Kreise, etwa des Kreises :math:`M_1`, zu finden nöthig sind. Dieses kann aber mittelst der [86] bereits vorhandenen Hülfslinien sehr leicht geschehen. Nämlich man ziehe die Strahlen (:math:`A_2 \mathfrak{p}`), (:math:`A_2 \mathfrak{q}`), nenne die Punkte, in welchen sie der Sehne :math:`gh` und dem Durchmesser :math:`cd` beziehlich begegnen, (:math:`p`), (:math:`q`); ziehe weiter die Gerade :math:`pq`, nenne die Punkte, in welchen sie den Hülfskreis :math:`M` schneidet, (:math:`r`), (:math:`s`) und ziehe endlich die Strahlen (:math:`A_2 r`, :math:`A_2 s`), so werden diese die Gerade (:math:`\mathfrak{pq}`) in den der Aufgabe genügenden Punkten :math:`\mathfrak{r}`, :math:`\mathfrak{s}` treffen.
+
+Mehrere andere Auflösungsarten der vorliegenden Aufgabe übergehe ich hier, weil keine einfacher ist, als die eben beendigte. Die eine besteht z. B. darin, dass man die Linien der gleichen Potenzen (oder gemeinschaftlichen Secanten) der Kreispaare :math:`M` und :math:`M_1`, :math:`M` und :math:`M_2` sucht (1. Fall), und aus ihrem Durchschnittspunkte (:math:`\mathfrak{q}`) auf die Axe :math:`M_1 M_2` ein Loth fällt, welches alsdann die gemeinschaftliche Secante der Kreise :math:`M_1`, :math:`M_2` ist, u. s. w.
+
+.. unit-break:: chapter_03/sec_19
+
+§ 19.
+~~~~~
+
+Schlussbemerkung.
+^^^^^^^^^^^^^^^^^
+
+Dass nunmehr alle geometrischen Aufgaben, im engeren Sinne genommen, sich in der That durch Hülfe der vorhergehenden acht Aufgaben (§ 18) behandeln lassen, das heisst, dass ihre Auflösung in einer geringeren oder grösseren

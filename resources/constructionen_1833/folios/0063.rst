@@ -1,0 +1,17 @@
+:folio: 0063
+:page: 59
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_07
+:title: Siebente Aufgabe (Fortsetzung) — Construction und Anmerkungen 1–3
+:language: de
+:kind: body
+:status: ok
+
+die Geraden :math:`Ad`, :math:`eI`, die sich in :math:`d_1` schneiden, ziehe den Durchmesser :math:`e_1 M_1` (oder :math:`d_1 M_1`), der jenem :math:`de` entspricht, also mit ihm parallel ist, und der die Gerade :math:`G_1` in :math:`f_1` schneidet, und ziehe endlich den Strahl :math:`Af_1`, welcher dem Durchmesser :math:`de` in :math:`f` begegnet, so sind :math:`f` und :math:`f_1` ebenfalls ähnlichliegende Punkte in Bezug auf den Aehnlichkeitspunkt :math:`A`. Daher sind die Geraden :math:`cf`, :math:`c_1 f_1` oder :math:`G`, :math:`G_1`, in Bezug auf den Aehnlichkeitspunkt :math:`A`, ähnlichliegend (§ 11, I.), und ebenso die Punkte :math:`g` und :math:`g_1`, :math:`h` und :math:`h_1`, in welchen sie die zugehörigen Kreise :math:`M`, :math:`M_1` schneiden. Man ziehe demnach weiter die Gerade :math:`cf`, die den Kreis :math:`M` in :math:`g`, :math:`h` schneidet, und sodann die Strahlen :math:`Ag`, :math:`Ah`, so treffen diese die gegebene Gerade :math:`G_1` in den in der Aufgabe verlangten Punkten :math:`g_1`, :math:`h_1`.
+
+Anmerkung. 1. In Hinsicht der gegenseitigen Lage des Kreises :math:`M` und der Geraden :math:`G` sind drei Fälle möglich, nämlich entweder 1) schneiden sie sich in zwei Punkten, oder 2) sie berühren sich in einem Punkte, oder 3) sie treffen einander gar nicht; in jedem dieser drei Fälle findet dann offenbar in Hinsicht der gegenseitigen Lage des gegebenen Kreises :math:`M_1` und der gegebenen Geraden :math:`G_1` ein Gleiches statt.
+
+2\. Wäre der Radius :math:`M_1 a_1` zufällig mit der gegebenen Geraden :math:`G_1` parallel, so würde der Punkt :math:`c_1` unendlich entfernt liegen, und alsdann wäre es bequemer, statt seiner irgend einen anderen Punkt in der Construction zu gebrauchen, der nämlich auf dieselbe Weise, wie der Punkt :math:`f_1` hervorgebracht [81] und benutzt würde. Bei Anwendungen auf dem Felde würde zur Bequemlichkeit auch schon in dem Falle ein anderer Punkt zu Hülfe genommen werden, wenn nur der Punkt :math:`c_1` sehr entfernt läge, d. h. schon wenn die Geraden :math:`a_1 M_1` und :math:`G_1` einen sehr spitzen Winkel bildeten.
+
+3\. So wie man durch die Hülfe des äusseren Aehnlichkeitspunktes :math:`A` die zur Lösung der Aufgabe nöthige Gerade :math:`G`, oder Sehne :math:`gh`, construirt hat, ebenso kann man mittelst des inneren Aehnlichkeitspunktes :math:`I` eine Gerade :math:`H` hervorbringen, die in Bezug auf denselben der gegebenen Geraden :math:`G_1` entspricht, und wo man alsdann mittelst zweier durch :math:`I` und durch die Durchschnittspunkte der :math:`H` und des Hülfskreises :math:`M` (die nämlich die anderen Endpunkte der durch :math:`g`, :math:`h` gehenden Durchmesser des Kreises :math:`M` sind (§ 12, III.)) gehenden Strahlen die nämlichen gesuchten Punkte :math:`g_1`, :math:`h_1` findet, wie dort. Kämen daher bei einem praktischen Falle, etwa auf

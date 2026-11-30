@@ -1,0 +1,11 @@
+Folio 0026 (Page 22) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_09`` (end of § 9 and end of *Erstes Kapitel*).
+- **Running Header**: ``22`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[28]`` inline in ``die Gerade [28] ie parallel`` (closing bracket ``]`` faintly inked); ``[29]`` inline in ``sodann [29] durch einen neuen`` (brackets around bold ``29`` faintly inked/unprinted).
+- **Diplomatic & Typography Observations**:
+  - Faint/uninked parentheses around angle pairs ``(ab)``, ``(bc)``, ``(ac)``, ``(cb)``, ``(ca)``, ``(ad)``, ``(ae)``, and section/item markers ``(b)``, ``(c)``, ``(§ 5, III.)`` restored cleanly.
+  - ``nten`` encoded as ``:math:`n`\ ten``; ``2^n + 1- bis 2^{n+1}fachen`` encoded as ``:math:`2^n + 1`\ - bis :math:`2^{n+1}`\ fachen``.
+  - Short ornamental divider rule at bottom of page marks the end of Chapter I (noted here and omitted from text stream).
+- **Cross-Page Continuity**: Completes Chapter I (§ 9); Folio ``0027`` begins Chapter II (*Zweites Kapitel. Vom Kreise.*).

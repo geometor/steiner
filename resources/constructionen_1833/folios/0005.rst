@@ -1,0 +1,32 @@
+:folio: 0005
+:page: title
+:unit: title-de
+:title: Titelblatt (Ostwald's Klassiker Nr. 60, 1895)
+:language: de
+:status: ok
+
+================================================================================================
+Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises
+================================================================================================
+
+| Die
+| GEOMETRISCHEN CONSTRUCTIONEN,
+| ausgeführt mittelst
+| der geraden Linie und eines festen Kreises,
+| als Lehrgegenstand auf höheren Unterrichts-Anstalten
+| und zur praktischen Benutzung
+| von
+| JACOB STEINER.
+| (1833.)
+
+| Herausgegeben
+| von
+| A. J. v. Oettingen.
+
+| Mit 25 Textfiguren.
+
+----
+
+| LEIPZIG
+| VERLAG VON WILHELM ENGELMANN
+| 1895.

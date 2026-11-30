@@ -42,6 +42,9 @@ Dropping the perpendicular :g:`NQ <0048.g1:/ N Q />` onto the line :g:`MM_1 <004
 
 Because there is a **unique** point :g:`Q <0048.g1:Q>` on line :math:`MM_1` satisfying :math:`QM^2 - QM_1^2 = u^2`, the locus of :g:`N` is the fixed straight line :g:`NQ <0048.g1:/ N Q />` **perpendicular** to :g:`MM_1 <0048.g1:/ M M1 />`.
 
+.. folio:: 0048
+   :page: 44
+
 .. toctree::
    :hidden:
 

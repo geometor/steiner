@@ -1,0 +1,10 @@
+Folio 0036 — Notes
+==================
+
+* **Printed page & running head**: ``32        Jacob Steiner.``; inline 1833 pagination marker ``[43]``.
+* **Plate**: ``0036.g1`` (Fig. 14) is set beside the right-column text of the final paragraph; placed immediately before ``Es seien M, M_1`` so the sentence spanning onto folio ``0037`` remains uninterrupted.
+* **Typographic observations**:
+  * In paragraph 4 of ``§ 11``, ``innern`` (printed without ``e``) and the dropped opening parenthesis before ``V. u. VI.)`` are preserved verbatim.
+  * In the final paragraph under ``§ 12``, ``(Fig. 14`` has a dropped closing parenthesis and ``»Axe`` has a dropped closing guillemet ``«``, preserved verbatim.
+* **Unit break**: Inserts ``.. unit-break:: chapter_02/sec_12`` mid-page before ``§ 12.``.
+* **Continuity**: Continues mid-sentence from folio ``0035`` (S. 31) at ``wie bei der vorstehenden Betrachtung``; ends mid-sentence at ``mit dem inneren Aehnlichkeitspunkt in``, continuing onto folio ``0037`` (S. 33).

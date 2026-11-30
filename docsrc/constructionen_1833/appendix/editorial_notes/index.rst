@@ -23,6 +23,18 @@ Editor :person:`Arthur Joachim von Oettingen <oettingen>` supplied ten numbered 
 * **Euler Line & Nine-Point Circle Note (Note 4, ad p. 37 / Fig. 15)**: Tracing the collineation of orthocenter :math:`H`, centroid :math:`I`, circumcenter :math:`M`, and nine-point center :math:`M_1` back to Euler, Brianchon–Poncelet (1821), and Feuerbach (1822).
 * **Pagination Preservation**: Bracketed bold numbers ``[1]``–``[110]`` embedded throughout the 1895 text mark the exact page boundaries of Steiner's original 1833 Berlin edition (Ferdinand Dümmler).
 
+.. folio:: 0086
+   :page: 82
+
+.. folio:: 0087
+   :page: 83
+
+.. folio:: 0088
+   :page: 84
+
+.. folio:: 0089
+   :page: 85
+
 .. toctree::
    :hidden:
 

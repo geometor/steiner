@@ -1,0 +1,10 @@
+Folio 0027 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        23``; inline 1833 pagination marker ``[30]`` before ``(bc) = (dc)``.
+* **Plate**: ``0027.g1`` (Fig. 12) placed after paragraph I (visually splits paragraph I at ``etwa a`` / ``und c,``; placed after paragraph I to keep paragraph I intact and preserve the trailing split paragraph for cross-folio merging).
+* **Typographic observations**:
+  * Points on the base line and circle are set in lowercase Fraktur (``\mathfrak{a}``–``\mathfrak{f}``), while rays (``a, b, c, d``), vertex ``B``, and circle center ``M`` are set in italic Antiqua.
+  * Footnote marker ``*)`` in the subsection heading is encoded as ``[*]_`` with ``.. [*]`` at page foot.
+  * ``Fig. 12`` is printed without parentheses; ``(§ 3)`` and ``(§ 3, IV.)`` have faintly inked parentheses.
+* **Continuity**: Opens Chapter II (``Zweites Kapitel`` / ``§ 10``) at page top with zero carryover from ``§ 9``. Ends mid-sentence at ``Da Winkel [30] (bc) = (dc), so``, continuing directly onto folio ``0028`` (S. 24).

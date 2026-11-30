@@ -1,0 +1,11 @@
+Folio 0017 (Page 13) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_06`` (§ 6 continued).
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``13`` (right).
+- **Original 1833 Pagination**: ``[16]`` inline in ``die Gerade [16] ACD``; ``[17]`` inline in ``welche [17] die zweite Parallele``.
+- **Plates on Folio**: ``0017.g1`` (Fig. 4, parallel lines :math:`BF`, :math:`bf`, third parallel :math:`AG`, and subdivisions :math:`B, C, D, E, F`). Placed right before the paragraph ``Es seien BF, bf (Fig. 4)...`` so that the cross-folio incomplete sentence at the bottom of the page can merge cleanly onto Folio ``0018``.
+- **Diplomatic & Typography Observations**:
+  - Faint/uninked parentheses in ``(II.)``, ``(I.)``, ``(in der nämlichen Geraden)``, ``(Fig. 4)``, ``(III.)`` restored cleanly.
+  - ``nfache`` has italic ``n`` joined to roman ``fache`` (encoded as ``:math:`n`\ fache``).
+- **Cross-Page Continuity**: Ends mid-sentence at ``dann ferner AE und darauf``, continuing directly with ``GeF, u. s. w.,`` on Folio ``0018``.

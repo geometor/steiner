@@ -1,0 +1,11 @@
+Folio 0055 (p. 51) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``51`` (outer right).
+- **Signature**: ``4*`` (bottom right).
+- **1833 pagination**: Inline ``[70]`` inside case *c.*, method 2 (between ``hc_1 c,`` and ``idd_1``).
+- **Continuity**: Completes Erste Aufgabe from fol. ``0054`` (p. 50) and begins ``Anmerkung. 1)``, breaking cleanly between item ``1)`` and item ``2)`` on fol. ``0056`` (p. 52).
+- **Plate**: ``0055.g1`` (Fig. 19) sits in the right half beside lines 12–30 of case *c.* (1); placed right after case *c.* (before ``Anmerkung.``) so the continuous paragraph of *c.* (1 and 2) is not split.
+- **Scan details**:
+  - Opening parentheses ``(`` before ``§ 6, III.).``, ``a.),``, and ``§ 6, I.).`` are faint/dropped in the scan; restored cleanly.
+  - ``§ 6, I.).`` in *a.* has a faint closing parenthesis ``)``.

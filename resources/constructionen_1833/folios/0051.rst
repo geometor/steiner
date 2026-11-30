@@ -1,0 +1,38 @@
+:folio: 0051
+:page: 47
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_16
+:title: § 16 (Schluss) und B. § 17 (Anfang) — Gemeinschaftliche Potenz
+:language: de
+:kind: body
+:status: ok
+
+in irgend einem Punkte :math:`\mathfrak{q}` zusammen, nämlich im Punkte der gleichen Potenzen aller drei Kreise.« Und insbesondere:
+
+*b*) »Wenn drei Kreise in einer Ebene einander schneiden, so treffen sich die drei Secanten (oder Sehnen), welche sie, paarweise genommen, gemein haben, allemal in irgend einem Punkte :math:`\mathfrak{q}` (§ 15.).
+
+*c*) »Wenn drei Kreise in einer Ebene einander berühren, so treffen sich die in den Berührungspunkten an sie gelegten Tangenten in irgend einem Punkte :math:`\mathfrak{q}`.«
+
+Schneiden die drei Kreise einander in einem Punkte, so ist dieser offenbar zugleich der Punkt ihrer gleichen Potenzen :math:`\mathfrak{q}`.
+
+.. unit-break:: chapter_02/sec_17
+
+[64]
+
+B. Von der gemeinschaftlichen Potenz.
+-------------------------------------
+
+§ 17.
+~~~~~
+
+.. picture:: 0051.g1.svg
+   :alt: Figur 18 — Zwei Kreise M, M_1, Aehnlichkeitspunkt A und schneidende Gerade Ab_1 (§ 17)
+   :caption: Fig. 18 — Aehnlichkeitspunkt A und ähnlichliegende Schneidepunkte zweier Kreise (§ 17)
+
+.. collapse:: Archival Plate — Folio 0051, Fig. 18 (1895, S. 47)
+
+   .. picture:: 0051.g1.png
+      :alt: Archivalischer Scan von Fig. 18 (Ostwalds Klassiker Nr. 60, S. 47)
+
+I. Zieht man aus einem der beiden Aehnlichkeitspunkte zweier Kreise :math:`M`, :math:`M_1` (Fig. 18), etwa aus dem äusseren Aehnlichkeitspunkte :math:`A`, irgend eine die Kreise schneidende Gerade :math:`Ab_1`, so sind von den vier Schneidepunkten zwei und zwei, nämlich :math:`a` und :math:`a_1`, :math:`b` und :math:`b_1`, ähnlichliegende Punkte (§ 12, III.). Die zwei Schneidepunkte des einen Kreises

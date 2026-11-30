@@ -1,0 +1,30 @@
+:folio: 0022
+:page: 18
+:unit: chapter_01/sec_08
+:title: § 8. Constructionen mittelst eines Parallelogramms — S. 18
+:language: de
+:status: ok
+
+Es seien :math:`AB` und :math:`DC`, :math:`AD` und :math:`BC` (Fig. 7) die gegebenen Parallelen und mithin :math:`ABCD` das gegebene Parallelogramm, dessen Diagonalen :math:`AC, BD` sich in :math:`E` schneiden.
+
+.. picture:: 0022.g1.svg
+   :alt: Figur 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF
+   :caption: Fig. 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF
+
+.. collapse:: Archival Plate — Folio 0022, Fig. 7 (1895, S. 18)
+
+   .. picture:: 0022.g1.png
+      :alt: Archivalischer Scan von Fig. 7 (Ostwalds Klassiker Nr. 60, S. 18)
+
+Durch den Punkt :math:`E` lege man mit einem der zwei Paar Parallelen, etwa mit :math:`AD, BC`, eine dritte Parallele :math:`EF`, so befindet sich diese offenbar in der Mitte zwischen [23] jenen zweien, d. h. sie ist von beiden gleich weit entfernt, so dass also diese drei Parallelen jede andere Gerade (die nicht mit ihnen parallel ist) in drei solchen Punkten schneiden, wovon der eine in der Mitte zwischen den zwei übrigen liegt.
+
+Ist nun eine Gerade, etwa :math:`GK`, gegeben, so wird dieselbe von den drei Parallelen in den drei Punkten :math:`G, F, H` geschnitten, wovon der eine, :math:`F`, in der Mitte zwischen den zwei übrigen, :math:`G` und :math:`H`, liegt, und wodurch also der Forderung *a*): »durch jeden willkürlichen Punkt mit der Geraden :math:`GK` eine Parallele zu ziehen«, zufolge (§ 6, I.), genügt werden kann.
+
+Oder, anstatt die dritte Parallele :math:`EF` zu ziehen, kann man auch wie folgt verfahren. Durch die Punkte :math:`I, K`, in welchen die gegebene Gerade :math:`GK` die Parallelen :math:`AB, DC` schneidet, ziehe man die Geraden :math:`IE, KE`, welche diesen Parallelen in :math:`L, M` begegnen, so wird die Gerade :math:`LM` offenbar der :math:`IK` parallel sein, und sodann kann durch jeden beliebigen Punkt, zufolge (§ 6, III.), mit :math:`IK` eine Parallele gezogen werden.
+
+Die zweite Forderung (*b*) wird durch Hülfe der ersten und nach Anleitung von (§ 6, II.) erledigt.
+
+II. »Wenn in einer Ebene entweder:
+
+| *a*) drei Parallele, welche irgend eine vierte Gerade in gegebenem rationalen Verhältniss schneiden; oder
+| *b*) in zwei Parallelen irgend zwei Strecken,

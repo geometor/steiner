@@ -1,0 +1,34 @@
+:folio: 0039
+:page: 35
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_12
+:title: S. 35 (fol. 0039) — § 12 (Fortsetzung): III. Entsprechende Punkte und Durchmesser in beiden Systemen
+:language: de
+:kind: body
+:status: ok
+
+sodass die nach diesen Punkten gezogenen Radien beider Kreise paarweise parallel sind, z. B. bei einer durch :math:`A` gehenden Geraden, welche die Kreise :math:`M, M_1` etwa in :math:`\mathfrak{b}` und :math:`\mathfrak{c}`, :math:`\mathfrak{b}_1` und :math:`\mathfrak{c}_1` schneidet, müssen sowohl die Radien :math:`M\mathfrak{b}` und :math:`M_1\mathfrak{b}_1`, als :math:`M\mathfrak{c}` und :math:`M_1\mathfrak{c}_1` parallel sein.«
+
+III. Da für beide Aehnlichkeitssysteme das Verhältniss :math:`n : n_1`, durch welches die entsprechenden Punkte bestimmt sind (§ 11.), durch die Radien der Kreise gegeben ist (I., mithin für beide den nämlichen Werth hat, und da sowohl :math:`AM : AM_1`, als :math:`IM : IM_1` diesem Werthe gleich ist (I., :math:`a` und :math:`b`.), so sind folglich :math:`M` und :math:`M_1` in beiden Systemen zugleich entsprechende Punkte.
+
+Nimmt man irgend einen beliebigen Punkt :math:`\mathfrak{q}` an, und betrachtet ihn, in Bezug auf beide Aehnlichkeitssysteme, [47] als mit dem Kreise :math:`M` derselben Ebene :math:`E` angehörend (§ 11.), so werden ihm in der anderen Ebene :math:`E_1`, welcher der andere Kreis :math:`M_1` angehört, zwei verschiedene Punkte entsprechen, nämlich es entspricht ihm ein bestimmter Punkt :math:`\mathfrak{q}_1` in Bezug auf den Aehnlichkeitspunkt :math:`A`, und ein bestimmter Punkt :math:`\mathfrak{p}_1` vermöge des Aehnlichkeitspunktes :math:`I`, und es müssen diese zwei Punkte :math:`\mathfrak{q}_1, \mathfrak{p}_1` offenbar in einem und demselben Durchmesser des Kreises :math:`M_1` liegen und zwar gleich weit von dessen Mittelpunkt entfernt sein; d. h., es muss :math:`\mathfrak{q}_1 M_1 \mathfrak{p}_1` eine Gerade und :math:`\mathfrak{q}_1 M_1 = M_1 \mathfrak{p}_1` sein. Denn da :math:`M` und :math:`M_1` in in Bezug auf beide Aehnlichkeitspunkte entsprechende Punkte sind, und da ferner :math:`\mathfrak{q}` und :math:`\mathfrak{q}_1` in Bezug auf den Aehnlichkeitspunkt :math:`A`, und :math:`\mathfrak{q}` und :math:`\mathfrak{p}_1` in Bezug auf den Aehnlichkeitspunkt :math:`I` entsprechende Punkte sind, so ist demnach sowohl :math:`M_1\mathfrak{q}_1` als :math:`M_1\mathfrak{p}_1` parallel :math:`M\mathfrak{q}` § 11, I.), also :math:`\mathfrak{q}_1 M_1 \mathfrak{p}_1` eine Gerade, und es verhält sich
+
+.. math::
+
+   AM : AM_1 &= M\mathfrak{q} : M_1\mathfrak{q}_1, \text{ und} \\
+   IM : IM_1 &= M\mathfrak{q} : M_1\mathfrak{p}_1,
+
+mithin (I., :math:`c`.):
+
+.. math::
+
+   M\mathfrak{q} : M_1\mathfrak{q}_1 = M\mathfrak{q} : M_1\mathfrak{p}_1
+
+und folglich:
+
+.. math::
+
+   M_1\mathfrak{q}_1 = M_1\mathfrak{p}_1.
+
+Also: »Irgend einem Punkte, welchen man als zu dem einen Kreise gehörend ansieht, wie etwa dem Punkte :math:`\mathfrak{q}` als zu dem Kreise :math:`M` gehörend angesehen, entsprechen vermöge der zwei Aehnlichkeitspunkte :math:`A, I` in Bezug auf den anderen Kreis :math:`M_1` zwei solche

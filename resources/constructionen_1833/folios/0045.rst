@@ -1,0 +1,27 @@
+:folio: 0045
+:page: 41
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_12
+:title: S. 41 (fol. 0045) — § 12 (Schluss) und § 13: Aehnlichkeitspunkte dreier Kreise
+:language: de
+:kind: body
+:status: ok
+
+sollen zwei Gerade, welche in Bezug auf eines 54 der zwei Aehnlichkeitssysteme entsprechende Gerade sind, fortan in Rücksicht auf die Kreise 55 »ähnlich liegende Gerade« heissen. Endlich soll jeder Strahl, welcher durch einen der zwei Aehnlichkeitspunkte :math:`A` oder :math:`I` geht, in Rücksicht auf die Kreise »Aehnlichkeitsstrahl« (oder »Projectionsstrahl« genannt werden.
+
+.. unit-break:: chapter_02/sec_13
+
+§ 13.
+^^^^^
+
+.. picture:: 0045.g1.svg
+   :alt: Figur 16 — Drei Kreise M₁, M₂, M₃ mit sechs Aehnlichkeitspunkten A₁, A₂, A₃, I₁, I₂, I₃ und vier Aehnlichkeitsstrahlen
+   :caption: Fig. 16 — Aehnlichkeitspunkte und Aehnlichkeitsstrahlen dreier Kreise (§ 13)
+
+.. collapse:: Archival Plate — Folio 0045, Fig. 16 (1895, S. 41)
+
+   .. picture:: 0045.g1.png
+      :alt: Archivalischer Scan von Fig. 16 (Ostwalds Klassiker Nr. 60, S. 41)
+
+**I.** Betrachtet man in einer Ebene irgend drei Kreise, deren Mittelpunkte :math:`M_1, M_2, M_3` Fig. 16. nicht in einer Geraden liegen, so gehören zu je zwei derselben zwei Aehnlichkeitspunkte, ein äusserer und ein innerer § 12.); es seien :math:`A_3` und :math:`I_3`, :math:`A_2` und :math:`I_2`, :math:`A_1` und :math:`I_1` beziehlich die Aehnlichkeitspunkte der Kreispaare :math:`M_1` und :math:`M_2`, :math:`M_1` und :math:`M_3`, :math:`M_2` und :math:`M_3`. Von diesen sechs Aehnlichkeitspunkten liegen allemal viermal drei in einer Geraden, nämlich die drei äusseren liegen in einer Geraden, und jeder äussere liegt den beiden ihm nicht zugehörigen inneren in einer Geraden; d. h., es ist sowohl :math:`A_3 A_2 A_1` als :math:`A_3 I_2 I_1` als :math:`A_2 I_1 I_3` als :math:`A_1 I_2 I_3` eine Gerade. Denn zieht [56] man z. B. die Gerade :math:`A_3 A_2`, so ist sie, vermöge der Punkte :math:`A_3, A_2`, eine äussere Aehnlichkeitslinie sowohl zu den Kreisen :math:`M_1` und :math:`M_2`, als :math:`M_1` und :math:`M_3`, mithin muss sie auch eine äussere Aehnlichkeits-

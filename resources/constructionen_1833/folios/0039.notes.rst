@@ -1,0 +1,8 @@
+Folio 0039 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        35``; bottom signature ``3*``; inline 1833 pagination marker ``[47]``.
+* **Typographic observations**:
+  * In paragraph 2 (``III.``), ``(I.,`` has a dropped closing parenthesis before the comma.
+  * In paragraph 3, ``in in`` (line-break dittography across lines 22–23) and the dropped opening parenthesis in ``§ 11, I.)`` are preserved verbatim.
+* **Continuity**: Continues mid-sentence from folio ``0038`` (S. 34) at ``sodass die nach diesen Punkten``; ends mid-sentence at ``zwei solche``, continuing onto folio ``0040`` (S. 36).

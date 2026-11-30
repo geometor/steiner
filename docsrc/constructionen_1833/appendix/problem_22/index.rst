@@ -30,6 +30,12 @@ Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible Cente
 2. Mark external and internal similitude stakes :math:`A` (meeting :g:`a_1 a <0082.g1:a>`) and :math:`I` (meeting :g:`a_1 b <0082.g1:b>`) along the line of centers :g:`M_1 M <0082.g1:/ M M1 />`.
 3. For any diameter :math:`cd` traced by the chain around :g:`M <0082.g1:M>`, the sightlines :math:`Ac \cap Id` and :math:`Ad \cap Ic` give exact target points :g:`c_1, d_1 <0082.g1:c1>` on the blocked circle! (Pp. 79–80 extend the method even if three circumcircle points :math:`a_1, d_1, e_1` replace :math:`M_1, a_1`.)
 
+.. folio:: 0083
+   :page: 79
+
+.. folio:: 0084
+   :page: 80
+
 .. toctree::
    :hidden:
 

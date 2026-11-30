@@ -1,22 +1,25 @@
+:type: de
 :layout: book
 :canonical_id: Prob. 5
-:breadcrumb_title: Prob. 5 (DE)
 :order: 6
 :folio: 0059
+:breadcrumb_title: Prob. 5 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Fünfte Aufgabe (§ 18, [76]): Winkel halbieren und vervielfachen
 
-.. folio:: 0059
-   :page: 55
-
 Fünfte Aufgabe (§ 18, [76]): Winkel halbieren und vervielfachen
 ===============================================================
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Ostwald's Klassiker Nr. 60, 1895)
+.. folio:: 0059
+   :page: p. 55
 
-« *Einen gegebenen Winkel a) zu hälften, oder b) beliebig oft zu vervielfachen.* »
+Fünfte Aufgabe.
+^^^^^^^^^^^^^^^
 
-Man übertrage den Winkel nach der Vierten Aufgabe als Zentriwinkel :math:`aMc` an den Mittelpunkt :math:`M` des festen Hülfskreises (zwischen den Durchmessern :math:`ab` und :math:`cd`).
+»Einen gegebenen Winkel a) zu hälften, oder b) beliebig oft zu vervielfachen.« [76] Fall a. Es sei :math:`AmC` (Fig. 21) der gegebene Winkel. — Ziehe die Durchmesser :math:`ab`, :math:`cd` den Schenkeln :math:`mA`, :math:`mC` des Winkels parallel, sodass Winkel :math:`aMc = AmC` ist; ziehe sofort die Sehne :math:`ad` (oder :math:`cb`) und durch den Scheitel des gegebenen Winkels die Gerade :math:`mn` mit :math:`ad` (oder :math:`cb`) parallel, so wird :math:`mn` den Winkel :math:`AmC` hälften.
 
-Um diesen Winkel zu **halbieren**, zieht man die Sehne :math:`ad`: da im gleichschenkligen Dreieck :math:`aMd` der zur Sehne :math:`ad` parallele Halbmesser (oder die Senkrechte auf :math:`ac`) durch :math:`M` die Mitte des Bogens trifft, liefert eine durch :math:`M` gezogene Parallele zu :math:`ad` unmittelbar die genaue **Winkelhalbierende**! Durch wiederholtes symmetrisches Antragen entsteht jedes beliebige Vielfache des Winkels.
+.. folio:: 0060
+   :page: p. 56
+
+Fall b. Dieser Fall kann durch Hülfe der dritten Aufgabe nach Anleitung von § 9. erledigt werden. Hier liesse er sich übrigens noch auf andere Weise bewerkstelligen, dessen ich mich aber enthebe, weil er mir nicht als sehr wesentlich erscheint.

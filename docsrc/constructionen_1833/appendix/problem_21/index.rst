@@ -21,6 +21,9 @@ Dual of Problem 20, executed symmetrically by projecting onto tangent systems of
 
 **Remark (*Anmerkung*, p. 77)**: *As will have been observed, from Problem 2 onward the preceding problems are paired two by two according to the so-called Law of Duality—namely: 2 & 3, 4 & 5, …, 20 & 21.*
 
+.. folio:: 0081
+   :page: 77
+
 .. toctree::
    :hidden:
 

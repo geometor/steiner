@@ -38,6 +38,12 @@ First Problem (§ 18, [68]–[71]): Drawing a Parallel Through Any Given Point
 **Case b: When the given line** :g:`ef <0055.g1:/ e f />` **does not pass through** :math:`M`.
   As illustrated in Fig. 19, draw any diameter :g:`ab <0055.g1:/ a b />` meeting :g:`ef <0055.g1:/ e f />` at :g:`g <0055.g1:g>`, pick any point :g:`c <0055.g1:c>` on :math:`\Omega`, and construct the symmetrical chords :g:`cd <0055.g1:/ c d />` and :g:`c_1 d_1 <0055.g1:/ c1 d1 />` via the intersections through :g:`M <0055.g1:M>`, transferring the given direction to a parallel diameter through :math:`M`, which reduces the construction through any external point to Case a along :g:`hi <0055.g1:/ h i />`.
 
+.. folio:: 0055
+   :page: 51
+
+.. folio:: 0056
+   :page: 52
+
 .. toctree::
    :hidden:
 

@@ -35,6 +35,12 @@ Let :g:`g_1 h_1 <0062.g1:/ g1 h1 />` be the given line, and :g:`(M_1, a_1) <0062
 3. Line :g:`gh <0062.g1:/ g h />` intersects the drawn circumference of :math:`\Omega` in two visible points :g:`g <0062.g1:g>` and :g:`h <0062.g1:h>`.
 4. Draw straightedge rays :g:`Ag <0062.g1:/ A g1 />` and :g:`Ah <0062.g1:/ A h1 />`: their intersections with the given line are the exact intersection points :g:`g_1 <0062.g1:g1>` and :g:`h_1 <0062.g1:h1>` of the un-drawn circle with the line!
 
+.. folio:: 0063
+   :page: 59
+
+.. folio:: 0064
+   :page: 60
+
 .. toctree::
    :hidden:
 

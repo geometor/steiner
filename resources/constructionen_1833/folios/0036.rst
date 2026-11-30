@@ -1,0 +1,38 @@
+:folio: 0036
+:page: 32
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_11
+:title: S. 32 (fol. 0036) — § 11 (Schluss) und § 12: Aehnlichkeitspunkte zweier Kreise
+:language: de
+:kind: body
+:status: ok
+
+wie bei der vorstehenden Betrachtung geschehen ist,
+oder
+
+:math:`\beta)` je zwei entsprechende Punkte auf entgegengesetzten Seiten vom Aehnlichkeitspunkte annehmen, in welchem Falle dieser fortan durch :math:`I` bezeichnet werden wird.
+
+Diese beiden Fälle werden in der Folge dadurch unterschieden, dass man beim ersten Falle sagt, das Beziehungssystem habe einen »äusseren« und beim zweiten Falle, es habe einen »inneren« Aehnlichkeitspunkt.
+
+Je zwei ähnliche Figuren, geradlinige oder krummlinige, lassen sich sowohl so legen, dass sie einen äusseren, als so, dass sie einen innern Aehnlichkeitspunkt haben. Es giebt auch eine gewisse Klasse von Figuren, die beiden Forderungen zugleich genügen können, d. h. die sich in solche Lage bringen lassen, dass sie zugleich einen äusseren und einen inneren Aehnlichkeitspunkt haben. Wird von zwei Figuren in einer Ebene gesagt, sie seien ähnlich und ähnlichliegend, so haben sie allemal einen Aehnlichkeitspunkt V. u. VI.).
+
+.. unit-break:: chapter_02/sec_12
+
+§ 12.
+^^^^^
+
+I. Aus den vorstehenden allgemeinen Gesetzen über den Aehnlichkeitspunkt folgen für den Kreis insbesondere nachstehende Eigenschaften.
+
+[43] »Sind in einer Ebene irgend zwei Kreise gegeben, gleichviel welche gegenseitige Lage sie haben mögen, so haben sie allemal zugleich einen äusseren und einen inneren Aehnlichkeitspunkt.
+
+.. picture:: 0036.g1.svg
+   :alt: Figur 14 — Zwei Kreise M, M₁ mit äusserem (A) und innerem (I) Aehnlichkeitspunkt auf der Axe MM₁
+   :caption: Fig. 14 — Aehnlichkeitspunkte A und I zweier Kreise M, M₁ (§ 12)
+
+.. collapse:: Archival Plate — Folio 0036, Fig. 14 (1895, S. 32)
+
+   .. picture:: 0036.g1.png
+      :alt: Archivalischer Scan von Fig. 14 (Ostwalds Klassiker Nr. 60, S. 32)
+
+Es seien :math:`M, M_1` (Fig. 14 die Mittelpunkte der Kreise und etwa :math:`\mathfrak{ab}, \mathfrak{a}_1\mathfrak{b}_1` irgend zwei parallele Durchmesser derselben, so werden, wenn man durch die Mittelpunkte die Gerade :math:`MM_1` zieht, die fortan »Axe heissen soll, die auf einerlei Seite der Axe liegenden Endpunkte der Durchmesser mit dem äusseren, und die auf entgegengesetzten Seiten derselben liegenden Endpunkte mit dem inneren Aehnlichkeitspunkt in

@@ -25,8 +25,8 @@ The question of minimal geometric instruments has a distinguished lineage:
 
 The present work provides the first systematic, elementary, and complete realization of Poncelet's theorem, organized into three chapters and an appendix on conic sections, relying on propositions developed in part within the first volume of Steiner's *Systematische Entwickelung* (:cite:`steiner-1832`).
 
-.. picture:: /_static/figures/fig_mascheroni_steiner_duality.svg
-   :alt: Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry
+.. folio:: 0010
+   :page: 6
 
 .. toctree::
    :hidden:

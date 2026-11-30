@@ -1,0 +1,8 @@
+Folio 0034 — Notes
+==================
+
+* **Printed page & running head**: ``30        Jacob Steiner.``; inline 1833 pagination markers ``[39]`` and ``[40]``.
+* **Typographic observations**:
+  * In sentence I, ``[40]`` prints with a faint/broken closing bracket ``[40 `` in the scan; transcribed as ``[40]``.
+  * In line 3 of the sentence after I (``allen Punkten ... zweiten Geraden;``), the semicolon after ``Geraden`` could faintly resemble a colon in the ink impression; transcribed as ``;`` matching the clause structure.
+* **Continuity**: Continues mid-sentence from folio ``0033`` (S. 29) at ``dass sich die Strecken``; ends mid-sentence at ``so sind ihre anderen Endpunkte,``, continuing onto folio ``0035`` (S. 31).

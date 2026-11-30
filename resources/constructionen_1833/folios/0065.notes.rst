@@ -1,0 +1,10 @@
+Folio 0065 (p. 61) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``61`` (outer right).
+- **1833 pagination**: Inline ``[84]`` in ``Anmerkung. 1.`` (closing bracket ``]`` faint/dropped in scan).
+- **Continuity**: Continues ``Achte Aufgabe, Erster Fall`` from fol. ``0064`` (p. 60), includes ``Fig. 18. Wiederholung.``, and breaks mid-sentence inside ``Anmerkung. 1.`` onto fol. ``0066`` (p. 62).
+- **Plate**: ``0065.g1`` (``Fig. 18. Wiederholung.``) sits visually mid-sentence between ``in Bezug auf`` and ``den Aehnlichkeitspunkt A``; placed immediately after the paragraph ending ``\mathfrak{r}, \mathfrak{s}.`` so neither the cross-folio paragraph nor the sentence itself is split.
+- **Scan details**:
+  - ``(§ 12, III.):``, ``(§ 17, I.);``, ``(§ 17, II.)`` print with faint/dropped parentheses in the scan; restored cleanly.
+  - In ``ad und b_1 c_1 ..., bd und a_1 c_1``, the thin ascenders of ``d`` in ``ad`` and ``bd`` are faint/broken in the halftone scan (appearing like ``ac``, ``bc``), verified as ``ad``, ``bd`` by the preceding ``d und c_1`` and § 17 II.

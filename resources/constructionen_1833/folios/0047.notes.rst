@@ -1,0 +1,8 @@
+Folio 0047 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        43``; inline 1833 pagination markers ``[58]`` and marginal/bold ``59`` (printed without brackets above ``III. Von der Potenz bei Kreisen.``, with a small ink fleck at its upper right).
+* **Typographic observations**:
+  * In the opening line, ``oder inneren I_3)`` lacks its opening parenthesis; in ``4.``, ``(§ 12, I., 7.,`` lacks its closing parenthesis before the comma, and ``A_1 A_3 A_2]`` lacks its opening bracket before ``A_2``; all preserved verbatim.
+* **Unit break**: Inserts ``.. unit-break:: chapter_02/sec_14`` mid-page before ``59`` / ``III. Von der Potenz bei Kreisen.``.
+* **Continuity**: Continues mid-sentence from folio ``0046`` (S. 42) at ``berührt werden,``; ends mid-sentence at ``desjenigen Punktes N``, continuing onto folio ``0048`` (S. 44) at ``gefunden werden,``.

@@ -1,0 +1,49 @@
+:folio: 0021
+:page: 17
+:unit: chapter_01/sec_08
+:title: § 7–§ 8. Zwei Paar Parallele oder rational getheilte Strecken — S. 17
+:language: de
+:status: ok
+
+findet man weiter zwei Strecken, die sich verhalten wie :math:`c : b - c`, u. s. w. f., was nothwendiger Weise zuletzt, da :math:`a, b, c, \dots` ganze Zahlen sind, die der Reihe nach immer kleiner werden, zu zwei Strecken führen muss, die sich verhalten wie :math:`1 : 1`.
+
+Wird :math:`DE` oder :math:`b + x = z` gesetzt, so hat man, wenn statt :math:`x` der obige Werth gesetzt wird:
+
+.. math::
+
+   a : z = a : b + \frac{b(a + b)}{a - b}
+
+oder
+
+.. math::
+
+   2. \qquad a : z = a - b : 2b,
+
+das heisst: durch die nämlichen Constructionen gelangt man zu zwei Strecken :math:`BD, DE`, welche sich verhalten, wie die Differenz der gegebenen Zahlen :math:`a - b` zu der doppelten kleineren Zahl :math:`2b`, wodurch man, in gewissen Fällen, sich etwas schneller dem verlangten Verhältniss :math:`1 : 1` nähern kann.
+
+Ist zum Beispiel
+
+.. math::
+
+   \alpha \qquad a = 2, \text{ und } b = 1,
+
+[22] so ist :math:`x = 3` und mithin :math:`C` in der Mitte zwischen :math:`B` und :math:`E`; und wenn
+
+.. math::
+
+   \beta) \qquad a = 3, \text{ und } b = 1,
+
+so ist :math:`x = 2` und mithin :math:`D` in der Mitte zwischen :math:`B` und :math:`E`. Jeder dieser zwei Fälle erfordert also nur eine einzige Hülfsconstruction.
+
+.. unit-break:: chapter_01/sec_08
+
+B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind.
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+§ 8.
+~~~~
+
+I. »Wenn in einer Ebene irgend zwei Paar parallele Gerade, also irgend ein Parallelogramm gegeben ist, so soll man (mittelst des Lineals allein)
+
+| *a*) nach allen Richtungen parallele Gerade ziehen, d. h. mit irgend einer gegebenen Geraden durch irgend einen gegebenen Punkt eine Parallele ziehen, und
+| *b*) jede beliebige gegebene Strecke nach irgend einem gegebenen Verhältniss vervielfachen oder theilen.«

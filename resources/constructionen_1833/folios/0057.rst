@@ -1,0 +1,31 @@
+:folio: 0057
+:page: 53
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_03
+:title: Dritte Aufgabe (Fortsetzung) — Auf eine Gerade eine Senkrechte zu ziehen
+:language: de
+:kind: body
+:status: ok
+
+und durch den Mittelpunkt :math:`M` eine Gerade, so ist diese der verlangte Durchmesser; ebenso schneiden sich die Geraden :math:`ad_1`, :math:`bc_1` auf dem gesuchten Durchmesser.
+
+[72] b. Wenn die gegebene Gerade den Hülfskreis schneidet, wie etwa :math:`cd`. — Ziehe die Durchmesser :math:`cc_1`, :math:`dd_1` und sodann die Sehnen :math:`cd_1`, :math:`dc_1`, so werden diese letzteren zu der gegebenen Geraden :math:`cd` rechtwinklig und mithin unter sich parallel sein; daher wird der Aufgabe genügt, wenn man durch den jedesmaligen gegebenen Punkt mit jenen Sehnen eine Parallele zieht (§ 6, III.).
+
+c\. Wenn die gegebene Gerade den Hülfskreis nicht schneidet, wie etwa :math:`ef`. — Ziehe irgend eine Sehne der gegebenen Geraden :math:`ef` parallel (1. Aufg.), es sei etwa :math:`dc_1` eine solche Sehne, sodann ziehe die Durchmesser :math:`dd_1`, :math:`c_1 c`, und dann weiter die Sehnen :math:`cd`, :math:`d_1 c_1`, so sind diese zu der Sehne :math:`dc_1`, und mithin auch zu der gegebenen Geraden :math:`ef`, senkrecht, also parallel, und daher wird der Aufgabe genügt, wenn man sofort durch den gegebenen Punkt mit den Sehnen :math:`cd`, :math:`d_1 c_1` eine Parallele zieht (§ 6, III.).
+
+Der gegebene Punkt kann, wie leicht zu sehen, in allen drei Fällen (a.), (b.), (c.) liegen wo man will, in der gegebenen Geraden selbst, oder ausserhalb derselben.
+
+B. Mittelst harmonischer Eigenschaften.
+****************************************
+
+.. picture:: 0057.g1.svg
+   :alt: Figur 20 — Hülfskreis M und Construction einer Senkrechten mittelst harmonischer Eigenschaften (Dritte Aufgabe)
+   :caption: Fig. 20 — Senkrechte auf eine Gerade mittelst harmonischer Eigenschaften (Dritte Aufgabe)
+
+.. collapse:: Archival Plate — Folio 0057, Fig. 20 (1895, S. 53)
+
+   .. picture:: 0057.g1.png
+      :alt: Archivalischer Scan von Fig. 20 (Ostwalds Klassiker Nr. 60, S. 53)
+
+a\. Wenn die gegebene Gerade Durchmesser des Hülfskreises ist, wie etwa :math:`ab` (Fig. 20). — :math:`\alpha`. Der gegebene Punkt liege ausserhalb des Hülfskreises, wie etwa :math:`p`. Ziehe durch den Punkt :math:`p` und durch die Endpunkte des Durchmessers :math:`ab` die Geraden :math:`pa`, :math:`pb`, die den Kreis zum zweiten Mal in :math:`c`, :math:`d` schneiden, und ziehe die Geraden [73] :math:`ad`, :math:`cb`, die sich in irgend einem Punkte :math:`p_1` schneiden, so wird die Gerade :math:`pp_1` die verlangte sein. Denn da :math:`acb` und :math:`adb` rechte Winkel sind, so sind :math:`p_1 c` und :math:`pd`, in Hinsicht des

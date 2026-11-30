@@ -1,0 +1,8 @@
+Folio 0028 — Notes
+==================
+
+* **Printed page & running head**: ``24        Jacob Steiner.``; inline 1833 pagination marker ``31`` (printed without brackets between ``harmonisch`` and ``sind``).
+* **Typographic observations**:
+  * Fraktur descenders on ``\mathfrak{p}, \mathfrak{q}`` and ``\mathfrak{cqb} = \mathfrak{cqd} = \mathfrak{cpb}`` are lightly inked in the 300-DPI scan and verified against the chord-tangent proof and Fig. 12.
+  * Angle labels ``\gamma = \delta`` and ``\alpha = \beta`` are set in Greek lowercase.
+* **Continuity**: Continues mid-sentence from folio ``0027`` (S. 23) at ``ist auch Bogen ec = fc.``; ends mid-sentence inside the quoted theorem at ``senkrecht steht,``, continuing onto folio ``0029`` (S. 25).

@@ -1,0 +1,11 @@
+Folio 0061 (p. 57) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``57`` (outer right).
+- **1833 pagination**: Inline ``[78]`` in paragraph 2 between ``die`` and ``Aehnlichkeitspunkte``.
+- **Continuity**: Completes ``Sechste Aufgabe.`` from fol. ``0060`` (p. 56).
+- **Printed footnote**: ``*)`` at the bottom of p. 57 (``.. [*] Um die Punkte...``), giving two alternative constructions for finding :math:`A_1`, :math:`I_1`.
+- **Scan details**:
+  - Paragraph 1, line 6: ``I_2 I_1 [A]`` prints a faint bracket/vertical mark before ``A`` (preserved as ``[A]``); ``(§ 13, I., 4.)`` prints with dropped ``(`` and broken ``)``.
+  - Paragraph 3: ``(§ 12, III.).`` prints with faint/dropped parentheses.
+  - Footnote: ``(2. Aufg.)`` prints with faint/dropped closing ``)``; restored cleanly.

@@ -34,6 +34,12 @@ The entire reduction rests upon solving eight fundamental auxiliary problems (*F
 
 Once these eight problems are mastered, any composite construction involving line–line, line–circle, or circle–circle intersections reduces strictly to line–line intersections drawn with the straightedge alone!
 
+.. folio:: 0008
+   :page: 4
+
+.. folio:: 0009
+   :page: 5
+
 .. toctree::
    :hidden:
 

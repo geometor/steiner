@@ -34,6 +34,12 @@ Let :math:`a > b` be coprime integers. Constructing the fourth harmonic point :g
 
 Iterating this Euclidean subtraction step (:math:`a, b \to a-b, b \to \dots`) strictly decreases the integer terms until two equal adjacent segments in the ratio :math:`1 : 1` are obtained—reducing the construction immediately to **§ 6, I**!
 
+.. folio:: 0020
+   :page: 16
+
+.. folio:: 0021
+   :page: 17
+
 .. toctree::
    :hidden:
 

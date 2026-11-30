@@ -1,0 +1,29 @@
+:folio: 0025
+:page: 21
+:unit: chapter_01/sec_09
+:title: § 9. Constructionen mit einem gegebenen Quadrat — S. 21
+:language: de
+:status: ok
+
+»Wenn in einer Ebene irgend ein Quadrat gegeben ist, so soll man:
+
+| *a*) auf irgend eine gegebene Gerade, aus irgend einem gegebenen Punkt, einen Perpendikel fällen;
+| *b*) irgend einen gegebenen rechten Winkel hälften;
+| *c*) irgend einen gegebenen Winkel beliebig oft vervielfachen.«
+
+Es sei :math:`ABCD` (Fig. 11) das gegebene Quadrat, [27] und :math:`E` der Durchschnittspunkt seiner Diagonalen :math:`AC, BD`, also sein Mittelpunkt.
+
+.. picture:: 0025.g1.svg
+   :alt: Figur 11 — Quadrat ABCD mit Mittelpunkt E zur Construction von Senkrechten und Winkelhalbierung
+   :caption: Fig. 11 — Quadrat ABCD mit Mittelpunkt E zur Construction von Senkrechten und Winkelhalbierung
+
+.. collapse:: Archival Plate — Folio 0025, Fig. 11 (1895, S. 21)
+
+   .. picture:: 0025.g1.png
+      :alt: Archivalischer Scan von Fig. 11 (Ostwalds Klassiker Nr. 60, S. 21)
+
+Zieht man durch den Mittelpunkt eine beliebige Gerade :math:`GF`, so ist es leicht, diejenige Gerade :math:`IK` zu finden, welche im Mittelpunkt :math:`E` auf ihr senkrecht steht. Nämlich man zieht aus :math:`F` die Gerade :math:`FH` parallel der Seite :math:`BC` oder :math:`AD` (§ 6, III.), und sodann aus dem Punkt :math:`H`, in welchem sie die Seite :math:`AB` trifft, die Gerade :math:`HI` parallel der Diagonale :math:`AEC` (§ 6, I.), so wird die Gerade :math:`IEK` zu :math:`FEG` senkrecht sein. Denn zufolge dieser Construction ist, wie leicht zu sehen, :math:`FC = HB = BI`, und ferner ist :math:`BE = CE` und Winkel :math:`EBI = ECF`, folglich die Dreiecke :math:`EBI` und :math:`ECF` einander gleich, daher Winkel :math:`BEI = CEF` und folglich Winkel :math:`BEC = IEF =` einem Rechten.
+
+Da aus der Gleichheit der Dreiecke :math:`BEI` und :math:`CEF` ferner folgt, dass :math:`EI = EF`, mithin das Dreieck :math:`IEF` ein gleichschenkliges, so dass also die Gerade :math:`EL`, welche dessen Winkel an der Spitze :math:`E` hälftet, auf der Grundlinie :math:`IF` senkrecht steht: so lässt sich dieser Winkel leicht hälften. Denn zu diesem Endzweck ziehe man :math:`EN` parallel :math:`IF` und :math:`GK`, und ziehe, nach der eben gezeigten Weise, :math:`MEL` rechtwinklig auf :math:`EN`, so wird :math:`EL` den rechten Winkel :math:`IEF` hälften.
+
+Wird nun verlangt, es soll auf eine beliebige gegebene Gerade :math:`gf`, aus irgend einem gegebenen Punkte :math:`i`, ein

@@ -1,0 +1,11 @@
+Folio 0014 (Page 10) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_05`` (§ 5 continued).
+- **Running Header**: ``10`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[12]`` inline in ``gemeinschaftlichen [12] Schenkel`` (closing bracket ``]`` faintly inked).
+- **Diplomatic & Typography Observations**:
+  - In ``II.``, ``krenzen`` in ``in B krenzen`` shows a broken/chipped ``u`` resembling ``n`` in the scan; transcribed contextually as ``kreuzen``.
+  - Faint/broken parentheses in ``(Fig. 2)``, ``(§ 3, IV.)``, ``(ab) = (bc)``, ``(ac)``, ``(II.)`` restored cleanly.
+  - Ellipsis ``......`` (6 printed dots) in ``a_1, b_1, c_1, ...`` rendered as ``\dots`` in math mode.
+- **Cross-Page Continuity**: Ends mid-sentence at ``von je zwei der letzteren``, continuing directly with ``kreuzweise durch ein Paar Gerade`` on Folio ``0015``.

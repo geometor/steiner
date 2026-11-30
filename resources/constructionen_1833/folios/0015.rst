@@ -1,0 +1,29 @@
+:folio: 0015
+:page: 11
+:unit: chapter_01/sec_06
+:title: § 5–§ 6. Unzugänglicher Schnittpunkt & Constructionen mit Parallelen — S. 11
+:language: de
+:status: ok
+
+kreuzweise durch ein Paar Gerade, wie etwa :math:`AC` und :math:`HI`, :math:`AL` und :math:`HM`, so liegen alle Punkte, wie :math:`B, K`, in welchen sich diese Geradenpaare kreuzen, in einer bestimmten Geraden :math:`b`, welche durch den Durchschnittspunkt :math:`F` der zwei erstgenannten [13] Geraden :math:`a, c` geht, und welche zu diesen und zu der Geraden :math:`FG` oder :math:`d` die vierte, der letztern zugeordnete, harmonische Gerade ist.«
+
+Die Richtigkeit dieses Satzes folgt, wie man leicht sehen wird, aus (II.) oder (§ 4).
+
+VI. »Durch einen gegebenen Punkt mittelst des Lineals eine Gerade zu ziehen, welche mit zwei gegebenen Geraden nach einem und demselben Punkte gerichtet ist, wenn nämlich dieser Punkt, wegen Hindernisse, unzugänglich ist.«
+
+Es sei etwa :math:`B` (Fig. 2) der gegebene Punkt und :math:`AM, HL` die gegebenen Geraden, welche aber nicht bis zu dem Punkte :math:`F`, nach welchem sie gerichtet sind, sollen verlängert werden können. Man ziehe die Geraden :math:`AB, HB`, welche die gegebenen Geraden in :math:`C, I` schneiden, und ziehe ferner die Geraden :math:`AH, IC`, die sich in :math:`G` kreuzen; durch diesen Punkt :math:`G` lege man eine beliebige Gerade :math:`GM` (die nicht durch :math:`B` zu gehen braucht), welche die gegebenen in :math:`M, L` schneidet, und ziehe sofort :math:`AL, HM`, die sich in :math:`K` kreuzen: so wird die Gerade :math:`KB` der Aufgabe genügen. Das Verfahren bleibt sich gleich, der Punkt :math:`B` mag zu den gegebenen Geraden :math:`AM, HL` eine Lage haben, welche man will, wie z. B. die Lage von :math:`G`; ebenso können diese Geraden gegen einander eine Lage haben, welche man will, z. B. parallel sein.
+
+Die Richtigkeit dieser Auflösung beruht, wie man bemerken wird, auf dem vorhergehenden [14] Satze (V.). (Vergl. Abhäng. geom. Gestalten, Thl. I. S. 77.)
+
+.. unit-break:: chapter_01/sec_06
+
+II. Constructionen mittelst des Lineals unter gewissen Voraussetzungen.
+------------------------------------------------------------------------
+
+A. Wenn Parallele, oder rational getheilte Strecken gegeben sind.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+§ 6.
+^^^^
+
+In Ansehung der obigen Aufgabe (§ 5, I.) findet ein wichtiger besonderer Fall statt, der näher betrachtet werden muss.

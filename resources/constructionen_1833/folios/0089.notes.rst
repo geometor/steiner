@@ -1,0 +1,8 @@
+Folio 0089 (S. 85) — Diplomatic & Editorial Notes
+==================================================
+
+- **Running Header & Page Number**: None (unnumbered ``Inhalt.`` leaf corresponding to S. 85 per ``structure_map.json``).
+- **Signature**: None.
+- **Unit Continuity**: Final content leaf of ``appendix/editorial_notes`` (``kind: index`` in ``structure_map.json``), followed by blank verso ``0090.png``.
+- **Worn / Faded Ink Restoration**: A pale blotch/bright area in the lower right portion of the scan obscures parts of the ``Drittes Kapitel`` entry (``irgend/ein fester Kreis``, restored as ``ein fester Kreis`` from Folio ``0054`` / S. 50), the ``Anhang`` subtitle (``Aufgaben, nebst Andeutung``, ``und eines festen Kreises``, restored from Folio ``0070`` / S. 66), and the printer colophon (``Breitkopf`` partially faded and ``in`` washed out between ``Härtel`` and ``Leipzig.``).
+- **Typography**: Chapter headings in boldface (``Erstes Kapitel``, ``Zweites Kapitel``, ``Drittes Kapitel``, ``Anhang``, ``Anmerkungen``), ``Seite`` column header at top right, horizontal ornamental divider rule above colophon represented by ``----``.

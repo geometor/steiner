@@ -1,0 +1,8 @@
+Folio 0033 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.!        29`` (running head carries an ink smudge/exclamation-like mark after ``Constructionen``); inline 1833 pagination marker ``[38]``.
+* **Plate**: ``0033.g1`` (Fig. 13) embedded between paragraph 2 and paragraph 3 where it stands visually on the page.
+* **Typographic observations**:
+  * In the final paragraph, ``mit denjenigen Geraden \mathfrak{a}_1\mathfrak{b}_1, welche ... geht`` preserves the 1895 printed text verbatim.
+* **Continuity**: Continues mid-sentence from folio ``0032`` (S. 28) at ``betrachten, also als c``; ends mid-sentence at ``parallel ist, und``, continuing onto folio ``0034`` (S. 30).

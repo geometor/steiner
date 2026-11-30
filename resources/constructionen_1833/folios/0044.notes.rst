@@ -1,0 +1,10 @@
+Folio 0044 — Notes
+==================
+
+* **Printed page & running head**: ``40        Jacob Steiner.`` (the ``4`` in ``40`` is slightly clipped on the left margin); inline 1833 pagination marker ``53`` (printed without brackets).
+* **Layout**: The top two lines continue the main text from folio ``0043``, separated by a horizontal divider rule (``----``) from the concluding section (``III``–``V``) of footnote ``*)``.
+* **Typographic observations**:
+  * In paragraph 1 of the footnote continuation, ``(oder deren Verlängerung`` has a faint opening parenthesis and dropped closing parenthesis, ``Aehnlichkeitspunktes A —`` omits the period after ``A``, and ``innerer, Aehnlichkeitspunkt`` carries a comma after ``innerer``; all preserved verbatim.
+  * In ``IV.``, the radii ``\frac{1}{3}, \frac{1}{2}, 1`` print with a very faint/washed-out ``3`` in ``\frac{1}{3}`` and a broken middle stroke in ``1`` in the 300-DPI binarized scan; the values are confirmed by the preceding order ``I, M_1, A`` and the following center-distance ratio ``2 : 3 : 6``.
+  * In ``V.``, the French titles/names (*Développement ...*, *Annales ...*, *Feuerbach*, *Dove*) are italicized, followed by Ostwald's endnote superscript ``4`` (encoded as ``\ :sup:`4```). ``II, 4`` lacks periods after ``II`` and ``4`` (preserved verbatim).
+* **Continuity**: Main text continues from folio ``0043`` (S. 39) at ``Rücksicht auf die zwei Kreise`` and ends at ``Ebenso`` (continuing onto folio ``0045``, S. 41); footnote ``*)`` concludes at the bottom of this page (``abgeleitet.``).

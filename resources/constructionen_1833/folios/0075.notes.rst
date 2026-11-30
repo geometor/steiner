@@ -1,0 +1,10 @@
+Folio 0075 (S. 71 / 1833 [98]–[99]) — Diplomatic & Editorial Notes
+===================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   71`` (omitted from ``0075.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Completes ``appendix/problem_06``; ``.. unit-break:: appendix/problem_07`` inserted before ``[99] Aufgabe 7.`` (which continues mid-word onto ``0076``: ``Tangenten- / paare``).
+- **1833 Page Milestones**: Inline ``[98]`` preserved verbatim; ``[99]`` printed in the left margin beside ``Aufgabe 7.``.
+- **Footnote**: Author's footnote marked ``*)`` after ``gemein haben`` normalized to RST ``[*]_`` / ``.. [*]``; French title, ``Brianchon``, and ``Abhäng. geom. Gestalten`` italicized as printed.
+- **Faint Print**: Slightly faint closing parenthesis in ``(Aufg. 4. II.)`` and ``(dort A)``.
+- **Notation**: Preserves italic Latin (:math:`A, B, C, D`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{r}, \mathfrak{r}_1, \mathfrak{s}, \mathfrak{s}_1`), and Greek (:math:`\alpha, \beta`).

@@ -1,0 +1,11 @@
+Folio 0013 (Page 9) — Diplomatic Notes
+======================================
+
+- **Unit**: ``chapter_01/sec_04`` (completion of § 4) followed by ``.. unit-break:: chapter_01/sec_05`` before ``§ 5.``.
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``9`` (right).
+- **Original 1833 Pagination**: ``[10]`` inline in ``harmonische Punkt [10] ist`` (closing bracket ``]`` faintly inked); ``[11]`` inline in ``die Geraden [11] AG, AD, AF`` (brackets faintly inked).
+- **Diplomatic & Typography Observations**:
+  - ``Punkte.«2``: editorial superscript note ``2`` encoded as ``\ :sup:`2```.
+  - Parentheses around ``(§ 3)``, ``(§ 4)``, and ``(Fig. 2)`` have faint/broken strokes in the 1895 impression and are restored cleanly.
+  - Subscripts ``a_1, c_1, d_1, b_1`` preserved in ``:math:`` notation.
+- **Cross-Page Continuity**: Ends with ``Oder:``, continuing directly into ``b)`` on Folio ``0014``.

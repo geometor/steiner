@@ -1,0 +1,9 @@
+Folio 0083 (S. 79 / 1833 [109]–[110]) — Diplomatic & Editorial Notes
+=====================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   79`` (omitted from ``0083.rst``).
+- **Signature**: None.
+- **Unit Continuity**: Continues ``appendix/problem_22`` mid-word from ``0082`` (``an- / nimmt``) and mid-sentence onto ``0084`` (``wenn nur / dieselben``).
+- **1833 Page Milestones**: Inline ``[109]`` and ``[110]`` preserved verbatim.
+- **Faint Print**: Faint opening parenthesis in ``(von a_1 bis d_1)`` on last line.
+- **Notation**: Preserves italic Latin (:math:`A, I, M, M_1, R, a, b, c, d, e, a_1, c_1, d_1, e_1, m, n`).

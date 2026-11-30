@@ -1,0 +1,29 @@
+:folio: 0062
+:page: 58
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_07
+:title: Siebente Aufgabe — Durchschnittspunkte einer Geraden und eines Kreises
+:language: de
+:kind: body
+:status: ok
+
+Siebente Aufgabe.
+^^^^^^^^^^^^^^^^^
+
+»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines [79] der Grösse und Lage nach gegebenen Kreises (welcher aber nicht gezeichnet vorliegt) zu finden.«
+
+Es sei :math:`G_1` (Fig. 23) die gegebene Gerade, :math:`M_1` der Mittelpunkt und etwa :math:`M_1 a_1` der Radius des gegebenen Kreises.
+
+.. picture:: 0062.g1.svg
+   :alt: Figur 23 — Hülfskreis M und gegebener Kreis M_1 mit Gerade G_1 (Siebente Aufgabe)
+   :caption: Fig. 23 — Durchschnittspunkte einer Geraden G_1 und eines gegebenen Kreises M_1 (Siebente Aufgabe)
+
+.. collapse:: Archival Plate — Folio 0062, Fig. 23 (1895, S. 58)
+
+   .. picture:: 0062.g1.png
+      :alt: Archivalischer Scan von Fig. 23 (Ostwalds Klassiker Nr. 60, S. 58)
+
+Die vorgelegte Aufgabe kann dadurch gelöst werden, dass man die Aehnlichkeitspunkte :math:`A`, :math:`I` der zwei Kreise :math:`M`, :math:`M_1` construirt, und sodann diejenige Gerade :math:`G` sucht, welche zu dem Hülfskreise :math:`M`, in Ansehung des einen oder anderen Aehnlichkeitspunktes, ähnliche Lage hat wie die gegebene Gerade :math:`G_1` zu dem Kreise :math:`M_1`; denn alsdann müssen die Durchschnittspunkte :math:`g`, :math:`h` der ersteren (:math:`G` und :math:`M`) den Durchschnittspunkten :math:`g_1`, :math:`h_1` der letzteren (:math:`G_1` und :math:`M_1`) entsprechen, oder mit ihnen ähnlichliegende Punkte sein, sodass diese (:math:`g_1`, :math:`h_1`) mittelst jener (:math:`g`, :math:`h`) sofort gefunden werden. Dieses alles geschieht aber wie folgt.
+
+Man ziehe den Durchmesser :math:`ab` mit dem gegebenen Radius :math:`M_1 a_1` parallel, ziehe ferner die Axe :math:`MM_1` nebst den Geraden :math:`a_1 a`, :math:`a_1 b`, welche die Axe in den Aehnlichkeitspunkten :math:`A`, :math:`I` schneiden (§ 12, I.). Man verlängere den Radius :math:`a_1 M_1`, bis er die gegebene Gerade :math:`G_1` in :math:`c_1` trifft, und ziehe sodann den Strahl :math:`Ac_1`, der dem Durchmesser :math:`ab` in :math:`c` begegnet, so sind :math:`c` und :math:`c_1` zwei ähnlichliegende Punkte, in Bezug auf den äusseren Aehnlichkeitspunkt :math:`A`, weil :math:`aM`, :math:`a_1 M_1` ähnlichliegende Gerade sind (§ 11). Nun ziehe man ferner im Hülfskreise einen beliebigen Durchmesser [80] :math:`de`, lege die Geraden :math:`Ae`, :math:`dI`, die sich in :math:`e_1` schneiden, oder

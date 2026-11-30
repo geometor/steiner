@@ -1,0 +1,11 @@
+Folio 0064 (p. 60) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``60`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[82]`` in ``Anmerkung. 3.`` and ``[83]`` at the start of the last paragraph (square brackets faint/dropped in scan).
+- **Continuity**: Completes ``Siebente Aufgabe.`` (``Anmerkung. 3–4``) from fol. ``0063`` (p. 59), opens ``Achte Aufgabe.`` (``.. unit-break:: chapter_03/problem_08``), and breaks mid-sentence at the bottom onto fol. ``0065`` (p. 61).
+- **Notation**: Intersection points printed as Fraktur ``\mathfrak{r}``, ``\mathfrak{s}``.
+- **Scan details**:
+  - ``4\.`` escaped in RST; ``(8. Aufgabe)`` prints without closing ``)`` in scan.
+  - ``Achte Aufgabe.``: opening ``»`` before ``Die``, parentheses around ``(Fig. 18)``, and closing ``)`` of ``(§ 17)`` are faint/dropped in scan; restored cleanly.
+  - Bottom line: the ascender of ``d`` in ``in d`` is faint/broken in the scan (appearing like ``c``), verified as ``d`` by fol. ``0065`` lines 5 and 21–22 (``als d und c_1``, ``mittelst des Strahls Ac den Punkt d``).

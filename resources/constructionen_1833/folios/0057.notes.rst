@@ -1,0 +1,11 @@
+Folio 0057 (p. 53) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``53`` (outer right).
+- **1833 pagination**: Inline ``[72]`` at the start of ``A. b.`` and ``[73]`` in ``B. a. α.`` (closing bracket ``]`` faint in scan).
+- **Continuity**: Completes ``Dritte Aufgabe, A.`` from fol. ``0056`` (p. 52), opens ``B. Mittelst harmonischer Eigenschaften.``, includes Fig. 20, and breaks mid-sentence onto fol. ``0058`` (p. 54).
+- **Plate**: ``0057.g1`` (Fig. 20) sits in the right half beside ``B. a. α.``; placed immediately under ``B. Mittelst harmonischer Eigenschaften.`` so the opening paragraph of ``a.`` remains intact for cross-folio merging onto fol. ``0058``.
+- **Scan details**:
+  - ``A. b.``: ``(§ 6, III.).`` prints with dropped ``(`` and broken ``)`` in scan.
+  - ``A. c.``: ``c.`` escaped as ``c\.`` in RST; ``(1. Aufg.)`` prints with dropped opening ``(`` in scan.
+  - Paragraph 4: ``(c.)`` prints with faint/dropped closing ``)`` before ``liegen``.

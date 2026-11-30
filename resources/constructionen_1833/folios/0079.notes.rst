@@ -1,0 +1,9 @@
+Folio 0079 (S. 75 / 1833 [104]) — Diplomatic & Editorial Notes
+===============================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   75`` (omitted from ``0079.rst``).
+- **Signature**: None.
+- **Unit Boundaries**: Completes ``appendix/problem_16``; ``.. unit-break:: appendix/problem_17`` inserted before ``[104] Aufgabe 17.`` (which concludes with a transitional sentence introducing Aufgaben 18–21 on ``0080``).
+- **1833 Page Milestone**: Printed as ``104]`` in left margin beside ``Aufgabe 17.`` with missing/faint opening bracket ``[``; regularized to ``[104]``.
+- **Faint Print**: Slightly faint opening parenthesis in ``(welche nämlich ...`` and closing parenthesis in ``(16. und 17.)``.
+- **Notation**: Preserves italic Latin (:math:`A, A_1, I, K, K_1, a, b, c, a_1, b_1, c_1`), Fraktur capitals (:math:`\mathfrak{P}, \mathfrak{R}, \mathfrak{S}`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{a}_1, \mathfrak{b}, \mathfrak{b}_1, \mathfrak{c}, \mathfrak{c}_1, \mathfrak{r}, \mathfrak{s}`), and Greek (:math:`\alpha, \beta, \gamma`).

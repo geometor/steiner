@@ -1,0 +1,9 @@
+Folio 0068 (p. 64) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``64`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[87]`` (line 4) and ``[88]`` (line 25); square brackets faint/dropped in scan.
+- **Continuity**: Continues ``§ 19. Schlussbemerkung.`` from fol. ``0067`` (p. 63) and breaks mid-sentence at the bottom onto fol. ``0069`` (p. 65).
+- **Scan details / printer error**:
+  - Line 13: ``des Zirkels und des Linels,`` prints ``Linels`` (1895 printer error for ``Lineals``; preserved verbatim).
+  - Lines 21–23: opening guillemet ``»`` before ``einem`` and opening parenthesis ``(`` before ``oder auch`` are faint/dropped in the scan; restored cleanly.

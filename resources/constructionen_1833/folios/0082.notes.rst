@@ -1,0 +1,9 @@
+Folio 0082 (S. 78 / 1833 [108]) — Diplomatic & Editorial Notes
+===============================================================
+
+- **Running Header & Page Number**: ``78   Jacob Steiner.`` (omitted from ``0082.rst``).
+- **Signature**: None.
+- **Unit Boundary**: ``.. unit-break:: appendix/problem_22`` inserted before ``[108] Aufgabe 22.``; continues mid-word onto ``0083`` (``Hülfskreises an- / nimmt``).
+- **1833 Page Milestone**: ``[108]`` printed in the left margin beside ``Aufgabe 22.``.
+- **Graphics**: ``0082.g1`` (labeled ``Fig. 25.`` in the 1895 scan, registered in ``0082.json``) embedded with calibrated ``0082.g1.svg`` and collapsible archival crop ``0082.g1.png``. Note that many construction lines of ``Fig. 25.`` are extremely faint/dashed in the scan while the vertex labels (:math:`A, B, M, M_1, R, S, a, b, c, d, d_1, e_1, c_1, a_1, m, n`) remain legible.
+- **Print Variants & Dittography**: Faint opening ``»`` before ``Wenn`` and faint parentheses around ``(Fig. 25)``; line-break dittography ``Gerade ab / ab, welche`` at lines 27–28 preserved verbatim in ``0082.rst`` (compositor repetition of ``ab`` across the line break).

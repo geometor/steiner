@@ -1,0 +1,11 @@
+Folio 0022 (Page 18) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_08`` (§ 8 continued).
+- **Running Header**: ``18`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[23]`` inline in ``zwischen [23] jenen zweien`` (closing bracket ``]`` faintly inked).
+- **Plates on Folio**: ``0022.g1`` (Fig. 7, parallelogram :math:`ABCD`, diagonal intersection :math:`E`, parallel :math:`EF`, and transversal :math:`GK`).
+- **Diplomatic & Typography Observations**:
+  - Faint/broken parentheses in ``(Fig. 7)``, ``(die nicht mit ihnen parallel ist)``, ``(b)``, ``(§ 6, II.)`` restored cleanly.
+  - Note: the closing reference in paragraph 5 reads ``(§ 6, II.)`` in the print (covering both bisection and § 6, IV. division/multiplication).
+- **Cross-Page Continuity**: Ends mid-sentence inside item ``b)`` at ``irgend zwei Strecken,``, continuing directly with ``welche ein gegebenes rationales`` on Folio ``0023``.

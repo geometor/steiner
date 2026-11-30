@@ -1,0 +1,9 @@
+Folio 0052 (p. 48) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``48`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[65]`` in paragraph 2 between ``eingeschrieben`` and ``ist`` (left bracket ``[`` faint/clipped in scan).
+- **Continuity**: Continues § 17 I mid-sentence (``lassen sich aber...``) from fol. ``0051`` (p. 47) and ends at a colon introducing the enunciation on fol. ``0053`` (p. 49).
+- **Scan details**:
+  - Paragraph 2, line 3: scan prints ``parallel § 11, I. und § 12, III.),`` with dropped opening parenthesis ``(``; restored as ``(§ 11, I. und § 12, III.),``.
+  - Multiplication dots in the displayed equations are printed as baseline points (transcribed as ``\cdot``).

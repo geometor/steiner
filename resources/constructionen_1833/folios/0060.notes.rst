@@ -1,0 +1,9 @@
+Folio 0060 (p. 56) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``56`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[76]`` at the start of ``Fall a.`` (``]`` faint/dropped) and ``[77]`` in ``Sechste Aufgabe.`` (brackets faint/dropped in scan).
+- **Continuity**: Completes ``Fünfte Aufgabe.`` (``Fall a.``, ``Fall b.``) from fol. ``0059`` (p. 55), opens ``Sechste Aufgabe.`` (``.. unit-break:: chapter_03/problem_06``), includes Fig. 22, and breaks mid-sentence onto fol. ``0061`` (p. 57).
+- **Plate**: ``0060.g1`` (Fig. 22) sits in the left half beside lines 2–13 of the solution paragraph; placed immediately after the enunciation so the continuous paragraph ending with ``A und I`` remains intact for cross-folio merging onto fol. ``0061``.
+- **Scan details**:
+  - ``Fall a.``: ``(Fig. 21`` and ``(oder cb`` print without closing parentheses in the scan; restored cleanly.

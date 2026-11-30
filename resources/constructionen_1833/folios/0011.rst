@@ -1,0 +1,16 @@
+:folio: 0011
+:page: 7
+:unit: chapter_01/sec_03
+:title: § 3. Harmonische Strahlen und Punkte — S. 7
+:language: de
+:status: ok
+
+das heisst: die Strecke :math:`\mathfrak{ad}` wird so in drei Abschnitte getheilt, dass sich der erste :math:`\mathfrak{ab}` zum zweiten :math:`\mathfrak{bc}`, wie die Ganze :math:`\mathfrak{ad}` zum dritten :math:`\mathfrak{cd}` verhält.
+
+Vermöge dieser Eigenschaft werden die vier Punkte :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` »vier harmonische Punkte« [7] genannt, und zwar heissen :math:`\mathfrak{a}` und :math:`\mathfrak{c}`, so wie :math:`\mathfrak{b}` und :math:`\mathfrak{d}` »zugeordnete harmonische Punkte«. Ebenso werden die vier Strahlen :math:`a, b, c, d` »vier harmonische Strahlen« und sowohl :math:`a` und :math:`c`, als :math:`b` und :math:`d` »zugeordnete harmonische Strahlen« genannt.
+
+II. Werden die Strahlen :math:`a, b, c, d` fest und unbegrenzt angenommen, so theilen sie nicht allein jede Transversale, welche durch den Punkt :math:`\mathfrak{b}` geht, harmonisch, sondern es wird offenbar jede beliebige Transversale von ihnen in vier harmonischen Punkten geschnitten; denn in welchem Punkte eine solche Transversale auch dem Strahle :math:`b` begegnen mag, so kann man immer durch denselben eine Gerade sich denken, die der :math:`AC` parallel ist, und sodann den vorstehenden Beweis anwenden. Ist insbesondere die Transversale mit einem der vier harmonischen Strahlen :math:`a, b, c, d` parallel, wie zum Beispiel :math:`AC` mit :math:`d`, so liegt der Punkt :math:`\mathfrak{b}`, in welchem sie den, dem Parallelstrahl :math:`d` zugeordneten, harmonischen Strahl :math:`b` schneidet, in der Mitte zwischen den zwei Punkten :math:`\mathfrak{a}` und :math:`\mathfrak{c}`, in welchen sie von den zwei übrigen Strahlen :math:`a` und :math:`c` geschnitten wird; und umgekehrt: findet das Letztere statt, so ist die Transversale mit jenem Strahle parallel.
+
+Werden andererseits die vier harmonischen Punkte :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` als fest angenommen, so folgt ähnlicher Weise, dass jede vier Strahlen :math:`a, b, c, d`, welche von irgend einem beliebigen Punkte :math:`B` aus durch dieselben gehen, vier harmonische Strahlen sind.
+
+III. Es ist leicht zu sehen, dass, wenn drei [8] Strahlen (die durch einen Punkt gehen) gegeben sind, wovon zwei als zugeordnet angenommen werden, alsdann nur ein einziger bestimmter Strahl möglich ist, welcher zu dem dritten Strahle zugeordneter harmonischer Strahl ist. Denn sind z. B. die drei Strahlen :math:`a, c, d` gegeben, und sollen etwa :math:`a` und :math:`c` zugeordnet sein, so denke man sich irgend eine Gerade :math:`AC` parallel dem dritten Strahle :math:`d`, so muss der vierte, dem :math:`d` zugeordnete Strahl :math:`b` durch die Mitte :math:`\mathfrak{b}` der Geraden :math:`AC` gehen, und ist also genau bestimmt. Oder durch irgend einen Punkt des dritten Strahls, wie etwa durch den Punkt :math:`\mathfrak{b}` des

@@ -1,0 +1,9 @@
+Folio 0035 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        31``; inline 1833 pagination markers ``[41]`` and ``[42]``.
+* **Typographic observations**:
+  * In sentence V, ``so dass`` is printed as two words (whereas sentence VI prints ``sodass`` as one word).
+  * Sentence VII begins lowercase (``»irgend einem Kreise ...``) following the introductory ``dass:``.
+  * The enumerated case ``\alpha)`` is indented on the printed page.
+* **Continuity**: Continues mid-sentence from folio ``0034`` (S. 30) at ``\mathfrak{e} und \mathfrak{e}_1``; ends mid-sentence at ``vom Aehnlichkeitspunkt A annehmen,``, continuing onto folio ``0036`` (S. 32).

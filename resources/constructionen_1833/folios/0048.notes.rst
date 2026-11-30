@@ -1,0 +1,10 @@
+Folio 0048 (p. 44) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``44`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[60]`` printed in § 14 between ``die Gerade`` and ``MM_1``.
+- **Continuity**: Continues § 14 mid-sentence (``gefunden werden, ...``) from fol. ``0047`` (p. 43), includes Fig. 17, then opens ``§ 15.`` (``.. unit-break:: chapter_02/sec_15``) before breaking mid-sentence onto fol. ``0049`` (p. 45).
+- **Plate**: ``0048.g1`` (Fig. 17) sits in the upper left margin beside lines 3–13 of § 14 and depicts the straight line through :math:`M`, :math:`Q`, :math:`M_1` with point :math:`N` above :math:`Q`. Placed after ``ist.`` to preserve cross-folio paragraph merging at the top.
+- **Scan printer error emended**:
+  - In the first displayed equation of the second paragraph (``NM^2 - QM^2 = NM_1^2 - QM_1^2 = NQ^2,``), the scan prints ``QM_2`` (subscript ``2``) instead of ``QM^2`` (superscript ``2``); emended to ``QM^2`` in agreement with the following line ``QM^2 - QM_1^2 = u^2.``
+- **Orthography**: Preserves 1895 edition spellings (``Grösse``, ``sodass``, ``theilt``, ``Loth``, ``Verhältniss``, ``grösser``).

@@ -1,0 +1,9 @@
+Folio 0073 (S. 69 / 1833 [95]–[96]) — Diplomatic & Editorial Notes
+===================================================================
+
+- **Running Header & Page Number**: ``Die geometrischen Constructionen.   69`` (omitted from ``0073.rst``).
+- **Signature**: None.
+- **Unit Boundary**: Continues ``appendix/problem_03`` from ``0072``; ``.. unit-break:: appendix/problem_04`` inserted before ``Aufgabe 4.`` (which continues mid-sentence onto ``0074``: ``oder kein / Kegelschnitt``).
+- **1833 Page Milestones**: Inline ``[95]`` and ``[96]`` preserved verbatim.
+- **Faint Print**: Slightly faint parentheses in ``(siehe Aufg. 1.)`` and ``(in der sich zwei vereinigt haben)``.
+- **Notation**: Preserves italic Latin (:math:`A, A_1, B, M`), Fraktur capitals (:math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}, \mathfrak{D}`), Fraktur lowercase (:math:`\mathfrak{a}, \mathfrak{a}_1, \mathfrak{b}, \mathfrak{b}_1, \mathfrak{c}, \mathfrak{c}_1, \mathfrak{p}, \mathfrak{q}, \mathfrak{r}, \mathfrak{s}`), and Greek (:math:`\alpha, \beta, \gamma`).

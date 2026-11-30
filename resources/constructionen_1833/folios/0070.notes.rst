@@ -1,0 +1,8 @@
+Folio 0070 (S. 66 / 1833 [91]) — Diplomatic & Editorial Notes
+==============================================================
+
+- **Running Header & Page Number**: ``66   Jacob Steiner.`` (omitted from ``0070.rst``).
+- **Signature**: None.
+- **Unit Boundary**: Top 11 lines complete ``chapter_03/sec_19`` (continuing ``von der / gegenwärtigen Methode`` from ``0069``); ``.. unit-break:: appendix/sec_20`` inserted before the centered rule and ``Anhang.`` / ``§ 20.`` heading.
+- **1833 Page Milestone**: Inline ``[91]`` preserved verbatim.
+- **Typography**: Centered divider rule represented by RST transition ``----``; mathematical symbol :math:`M` italicized in print; em-dash ``—`` at end of first paragraph of § 20 preserved verbatim; ``unnöthig`` (with faint ``h`` in scan) preserved verbatim.

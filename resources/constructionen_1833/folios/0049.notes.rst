@@ -1,0 +1,10 @@
+Folio 0049 (p. 45) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``Die geometrischen Constructionen.`` (center), ``45`` (outer right).
+- **1833 pagination**: Inline ``[61]`` at the start of paragraph 3; ``[62]`` at the end of the bottom line (right bracket clipped in scan).
+- **Continuity**: Continues § 15 mid-sentence from fol. ``0048`` (p. 44) and breaks mid-sentence at ``[62]`` onto fol. ``0050`` (p. 46).
+- **Scan details**:
+  - In *b)*, the closing guillemet ``«`` after ``gleich.`` is faint/worn in the scan; restored by symmetry with *a)* and *c)*.
+  - In the penultimate paragraph, the closing parenthesis of ``(*b*)`` is faint/broken at the bottom edge.
+  - At the bottom right, ``[62]`` has a faint/clipped closing bracket ``]``.

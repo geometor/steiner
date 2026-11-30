@@ -21,6 +21,7 @@ the Swiss synthetic geometer whose 1833 treatise proved that every Euclidean con
 2. **Digital Scriptorium Codex Discipline (`codex`)**:
    - **Multimodal Scan Vision Over OCR**: Always inspect 300 DPI archival page scans directly via `view_file`; never rely on `pdftotext`, `pypdf`, or embedded OCR text layers for transcription, formulas, or geometric labels.
    - **Strict Content / Code Separation**: Keep `docsrc/constructionen_1833/` (`:layout: book`) dedicated to faithful source transcription, translations, scholarly apparatus, and calibrated `.euclid-graphic` SVGs—never embed executable `py_file` scripts inside historical treatise tracks.
+   - **Auditable Folio Pipeline**: Visually vetted per-folio transcriptions (`resources/constructionen_1833/folios/<NNNN>.{rst,notes.rst,json}`), canonical `structure_map.json` (94 scans = 84 content + 10 non-content), and `resources/folio_reviews.json` compile deterministically into the 51 German `de.rst` leaves and GitHub provenance tables via `src/geometor/steiner/assemble.py`.
    - **Git Hygiene**: Never commit `.pdf` files or raw raster scan directories (`resources/**/scans/*.png`) to git.
 
 ---

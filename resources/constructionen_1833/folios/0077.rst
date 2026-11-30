@@ -1,0 +1,69 @@
+:folio: 0077
+:page: 73
+:book: Die geometrischen Constructionen (1833/1895)
+:section: appendix
+:unit: appendix/problem_10
+:title: Anhang: Aufgaben 10 bis 14
+:language: de
+:kind: body
+:status: ok
+
+.. unit-break:: appendix/problem_10
+
+Aufgabe 10.
+-----------
+
+»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem
+
+   a) drei Punkte und zwei Tangenten, oder
+   b) drei Tangenten und zwei Punkte
+
+gegeben sind, zu finden.«
+
+.. unit-break:: appendix/problem_11
+
+[101] Aufgabe 11.
+-----------------
+
+»Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem
+
+   a) drei Tangenten und zwei Punkte, oder
+   b) drei Punkte und zwei Tangenten
+
+gegeben sind, zu finden.«
+
+.. unit-break:: appendix/problem_12
+
+Aufgabe 12.
+-----------
+
+»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch
+
+   a) vier Punkte und die Tangente in einem derselben, oder
+   b) vier Tangenten und den Berührungspunkt einer derselben
+
+gegebenen Kegelschnitts zu finden.«
+
+.. unit-break:: appendix/problem_13
+
+Aufgabe 13.
+-----------
+
+»Diejenigen Geraden, welche durch einen gegebenen Punkt gehen, und einen durch
+
+   a) vier Tangenten und den Berührungspunkt einer derselben, oder
+   b) vier Punkte und die Tangente in einem derselben
+
+gegebenen Kegelschnitt berühren, zu finden.«
+
+.. unit-break:: appendix/problem_14
+
+Aufgabe 14.
+-----------
+
+»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch
+
+   a) drei Punkte und die Tangenten in zwei derselben, oder
+   b) [102] drei Tangenten und die Berührungspunkte von zwei derselben
+
+gegebenen Kegelschnitts zu finden.«

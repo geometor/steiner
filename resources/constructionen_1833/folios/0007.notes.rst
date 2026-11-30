@@ -1,0 +1,11 @@
+Folio 0007 (Page 3) — Diplomatic Notes
+======================================
+
+- **Unit**: ``overview/sec_01`` (beginning of *Einleitende Uebersicht*, § 1).
+- **Printed Header / Signature**: No running header or printed page number at top of opening text page (p. 3); bottom-right gathering signature ``1*``.
+- **Original 1833 Pagination**: ``[1]`` at top left next to the title; ``[2]`` inline before ``Und zwar wird dieser Zweck``.
+- **Footnotes**: Star footnote ``*)`` on ``gezeigt*)`` referencing *Mascheroni's* »Gebrauch des Zirkels« (trans. *Carette*, German trans. *Grüson*, Berlin 1825).
+- **Type & Ink Observations**:
+  - Line 9 of body (``gerader Linien``): the initial ``g`` of ``gerader`` is severely under-inked / nearly invisible in the scan, restored contextually as ``gerader``.
+  - ``Einleitende Uebersicht.`` retains historical ``Ue`` ligature-equivalent spelling; ``Vermuthung``, ``Hülfe``, ``Hülfskreis``, ``gesammten``, ``Constructionen``, ``in's`` preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Hauptconstructionen:``, continuing directly into ``a)`` on Folio ``0008``.

@@ -1,0 +1,32 @@
+:folio: 0046
+:page: 42
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_02
+:unit: chapter_02/sec_13
+:title: S. 42 (fol. 0046) — § 13 (Fortsetzung): Die vier Aehnlichkeitsstrahlen dreier Kreise (1–3)
+:language: de
+:kind: body
+:status: ok
+
+linie der Kreise :math:`M_2` und :math:`M_3` sein, und als solche durch ihren äusseren Aehnlichkeitspunkt :math:`A_1` gehen. Oder, um sich hiervon augenscheinlicher zu überzeugen, denke man sich aus den Mittelpunkten :math:`M_1, M_2, M_3` der Kreise, nach irgend einer beliebigen Richtung, bis an die Gerade :math:`A_3 A_2` Parallele :math:`M_1 N_1, M_2 N_2, M_3 N_3` gezogen, so verhalten sich diese, vermöge der Aehnlichkeitspunkte :math:`A_3` und :math:`A_2`, wie die Radien der Kreise; also, wenn diese Radien durch :math:`R_1, R_2, R_3` vorgestellt werden, so verhält sich:
+
+.. math::
+
+   M_1 N_1 : M_2 N_2 &= R_1 : R_2 \text{ (vermöge } A_3\text{)} \\
+   M_1 N_1 : M_3 N_3 &= R_1 : R_3 \text{ (vermöge } A_2\text{)},
+
+daher verhält sich auch
+
+.. math::
+
+   M_2 N_2 : M_3 N_3 = R_2 : R_3,
+
+woraus denn folgt (§ 11, IV., dass die Gerade :math:`N_2 N_3` oder :math:`A_3 A_2` durch den Aehnlichkeitspunkt :math:`A_1` der Kreise :math:`M_2, M_3` geht.
+
+Aehnlicherweise folgen die übrigen drei Fälle. Also:
+
+1. »Von den sechs Aehnlichkeitspunkten, welche zu drei beliebigen, in einer Ebene liegenden Kreisen, paarweise genommen, gehören, liegen viermal drei in einer Geraden, nämlich es liegen die drei äusseren und jeder äussere liegt mit den beiden, ihm nicht zugehörigen inneren, in einer Geraden«; oder mit [57] anderen Worten: »die drei Kreise haben vier gemeinschaftliche Aehnlichkeitsstrahlen, einen äusseren und drei innere«.
+
+2. Wenn die drei Kreise insbesondere alle ausser einander liegen, so schneiden sich ihre gemeinschaftlichen Tangenten in ihren sechs Aehnlichkeitspunkten (§ 12, I., 1., sodass also der vorstehende Satz sich auf die Durchschnittspunkte der sechs Paar Tangenten, welche die Kreise, paarweise genommen, gemein haben, übertragen lässt.
+
+3. Wenn insbesondere der eine Kreis, etwa :math:`M_3`, die beiden übrigen berührt, so sind die zwei Berührungspunkte zugleich entweder (§ 12, I., 2. u. 4., *a* die Aehnlichkeitspunkte :math:`A_1` und :math:`A_2`, oder :math:`I_1` und :math:`I_2`, oder *b*) die Aehnlichkeitspunkte :math:`A_1` und :math:`I_2`, oder :math:`A_2` und :math:`I_1`, je nachdem er sie nämlich *a*) gleichartig, oder *b*) ungleichartig berührt (d. h. in Rücksicht auf äusserlich und innerlich berühren); daher kann man auch sagen 1.): »Wenn irgend zwei Kreise :math:`M_1, M_2` von einem beliebigen dritten Kreise :math:`M_3`

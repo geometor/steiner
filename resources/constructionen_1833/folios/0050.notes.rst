@@ -1,0 +1,11 @@
+Folio 0050 (p. 46) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``46`` (outer left), ``Jacob Steiner.`` (center).
+- **1833 pagination**: Inline ``[63]`` inside paragraph 2 of § 16 (between ``innerhalb`` and ``der Kreise``).
+- **Continuity**: Completes § 15 from fol. ``0049`` (p. 45), opens ``§ 16.`` (``.. unit-break:: chapter_02/sec_16``), and breaks mid-sentence inside *a)* onto fol. ``0051`` (p. 47).
+- **Notation**: The radical center is printed as Fraktur lowercase ``q`` (transcribed as ``\mathfrak{q}``).
+- **Scan details / printer quirks**:
+  - Line 5: scan prints ``(§ 2.`` with no closing parenthesis ``)``; transcribed as ``(§ 2.)``.
+  - Paragraph 2 of § 16, line 4: subscript ``3`` on the first ``N_3 Q_3`` at the right margin (``etwa die Linien N_3 Q``) is clipped/missing in the scan; restored as ``N_3 Q_3`` in accordance with the surrounding text.
+  - Bottom item *a)*: closing parenthesis after ``a`` is faint/worn in the scan.

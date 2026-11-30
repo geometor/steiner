@@ -1,0 +1,34 @@
+:folio: 0056
+:page: 52
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_01
+:title: Erste Aufgabe (Anmerkung Schluss), Zweite Aufgabe und Dritte Aufgabe (Anfang)
+:language: de
+:kind: body
+:status: ok
+
+2\) Sollten mit mehreren gegebenen Geraden durch gegebene Punkte Parallele gezogen werden, so würde man am zweckmässigsten verfahren, wenn man irgend einen Durchmesser :math:`ab`, und sofort zwei gleichweit von ihm abstehende und mit ihm parallele Sehnen :math:`cd`, :math:`c_1 d_1` zöge, weil alsdann diese drei Parallelen offenbar in jeder Geraden (mit welcher sie nicht etwa zufällig parallel wären) drei Punkte, wie etwa :math:`e`, :math:`g` und :math:`f`, bestimmten, wovon der eine, :math:`g`, in der Mitte zwischen den zwei übrigen läge.
+
+.. unit-break:: chapter_03/problem_02
+
+Zweite Aufgabe.
+^^^^^^^^^^^^^^^
+
+»Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
+
+Man ziehe mit der gegebenen Geraden irgend eine Parallele (erste Aufgabe), so kann sofort die vorgelegte Aufgabe, nach Anleitung von (§ 6, IV.), gelöst werden.
+
+.. unit-break:: chapter_03/problem_03
+
+Dritte Aufgabe.
+^^^^^^^^^^^^^^^
+
+»Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen.«
+
+A. Mittelst Paralleler.
+***********************
+
+a\. Wenn die gegebene Gerade irgend ein Durchmesser des Hülfskreises ist, wie etwa :math:`ab` (Fig. 19). — Man ziehe irgend eine mit dem gegebenen Durchmesser :math:`ab` parallele Sehne :math:`cd` (§ 6, I.), ziehe sodann den Durchmesser :math:`dMd_1`, und ferner die Sehne :math:`cd_1`, so wird diese zu dem gegebenen Durchmesser :math:`ab` rechtwinklig sein und von ihm im Punkte :math:`k` gehälftet werden; man hat daher sofort nur nöthig, durch den gegebenen Punkt mit der Sehne :math:`ckd_1` eine Parallele zu ziehen (§ 6, I.), um der Aufgabe zu genügen.
+
+Um insbesondere denjenigen Durchmesser zu finden, welcher auf dem gegebenen :math:`ab` senkrecht steht, denke man sich die Geraden :math:`ac`, :math:`bd` gezogen (nachdem man zuvor :math:`cd` mit :math:`ab` parallel gelegt hat), lege durch ihren Durchschnittspunkt

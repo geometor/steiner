@@ -1,0 +1,14 @@
+:folio: 0069
+:page: 65
+:signature: 5
+:book: Die geometrischen Constructionen (1833/1895)
+:section: chapter_03
+:unit: chapter_03/sec_19
+:title: § 19. Schlussbemerkung (Fortsetzung)
+:language: de
+:kind: body
+:status: ok
+
+andere, vorher betrachtete, zurückführen lassen, ist der richtigen Beurtheilung dessen, was ihre vollständige Lösung erheischt, sehr hinderlich. So geschieht es denn auch, dass auf diese Weise häufig Constructionen angegeben werden, die, wenn man in die Nothwendigkeit versetzt wäre, alles, was sie einschliessen, wirklich und genau auszuführen, bald aufgegeben würden, indem man dadurch sich gewiss bald überzeugen müsste, dass es eine ganz andere Sache sei, die Constructionen in der That, d. h. mit den Instrumenten in der Hand, oder, um mich des Ausdruckes zu bedienen, bloss mittelst der Zunge auszuführen\ [*]_. Es lässt sich gar leicht sagen: ich [89] thue das, und dann das, und dann jenes; allein die Schwierigkeit, und man kann in gewissen Fällen sagen, die Unmöglichkeit, Constructionen, welche in einem hohen Grade zusammengesetzt sind, wirklich zu vollenden, verlangt, dass man bei einer vorgelegten Aufgabe genau erwäge, welches von den verschiedenen Verfahren bei der gänzlichen Ausführung das einfachste, oder welches unter besonderen Umständen das zweckmässigste sei, und wie viel von dem, was die Zunge etwas leichtfertig ausführt, zu umgehen sei, wenn es darauf ankommt, alle überflüssige Mühe zu sparen, oder die grösste Genauigkeit zu erreichen, oder den Plan (das Papier), worauf gezeichnet wird, möglichst zu schonen, u. s. w. Es käme also, mit einem Worte, darauf an: »zu untersuchen, auf welche Weise jede geometrische Aufgabe, theoretisch oder praktisch, am einfachsten, genauesten oder sichersten construirt werden könne, und zwar 1) welches im Allgemeinen, 2) welches bei beschränkten Hülfsmitteln, und 3) welches bei obwaltenden Hindernissen das zweckmässigste Verfahren sei«. Diese Untersuchung würde also auch sowohl die *Mascheroni*'sche als die gegenwärtige Constructions-Methode umfassen, und es würde alsdann eine Vergleichung aller Methoden mit [90] einander eine richtige Kenntniss der Sache gewähren, und gewiss nicht ohne Interesse für die Wissenschaft selbst sein. Dass die vorhergehenden Aufgaben etwas lang scheinen mögen, darf deshalb nicht von der
+
+.. [*] Ich brauche hierbei z. B. nur an die frühere Construction desjenigen Kreises, welcher drei gegebene Kreise berühren soll, zu erinnern. Und dass selbst beim gewöhnlichen Schulunterrichte, bei viel einfacheren Aufgaben, ähnliche Beispiele vorkommen, davon wird sich jeder aufmerksame Lehrer leicht überzeugen können.\ :sup:`5`

@@ -1,0 +1,12 @@
+Folio 0025 (Page 21) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_09`` (§ 9 continued).
+- **Running Header**: ``Die geometrischen Constructionen.`` (center) — ``21`` (right).
+- **Original 1833 Pagination**: ``[27]`` at end of line ``gegebenes Quadrat, [27]`` (closing bracket ``]`` faintly inked).
+- **Plates on Folio**: ``0025.g1`` (Fig. 11, square :math:`ABCD` with center :math:`E`, auxiliary lines :math:`G, F, H, I, K, L, M, N`, and external line :math:`g f` with point :math:`i` / :math:`e`).
+- **Diplomatic & Typography Observations**:
+  - In ``Winkel BEC == IEF = einem Rechten.``, the first equals sign is printed as a doubled ``==`` glyph in the 1895 edition; normalized to ``=`` in the transcription.
+  - Faint/uninked parentheses on ``a)``, ``(Fig. 11)`` restored cleanly.
+  - Items ``a)``, ``b)``, ``c)`` formatted as a line block to avoid docutils ordinal-list warnings.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Punkte i, ein``, continuing directly with ``Perpendikel gefället werden (a),`` on Folio ``0026``.

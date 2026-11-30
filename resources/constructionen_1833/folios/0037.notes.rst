@@ -1,0 +1,8 @@
+Folio 0037 — Notes
+==================
+
+* **Printed page & running head**: ``Die geometrischen Constructionen.        33``; bottom signature ``Ostwald's Klassiker. 60.    3``; inline 1833 pagination marker ``44]`` (printed with dropped opening bracket).
+* **Typographic observations**:
+  * In the quotation after ``44]``, ``Durchmeser`` is printed with a single ``s`` (preserved verbatim).
+  * In ``Da M_1\mathfrak{a}_1 ...``, the reference to equations ``a)`` and ``b)`` is printed ``(in (a) und b))``, preserved verbatim.
+* **Continuity**: Continues mid-sentence from folio ``0036`` (S. 32) at ``Geraden liegen;``; ends mid-sentence at ``äusseren gemeinschaftlichen Tangenten``, continuing onto folio ``0038`` (S. 34).

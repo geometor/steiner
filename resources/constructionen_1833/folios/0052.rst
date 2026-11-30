@@ -1,0 +1,42 @@
+:folio: 0052
+:page: 48
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_02
+:unit: chapter_02/sec_17
+:title: § 17 (Fortsetzung) — Gemeinschaftliche Potenz zweier Kreise
+:language: de
+:kind: body
+:status: ok
+
+lassen sich aber mit denen des anderen noch in einer anderen Ordnung paarweise gruppiren, nämlich :math:`a` und :math:`b_1`, :math:`b` und :math:`a_1`; jedes dieser zwei Paare soll vorläufig unähnlichliegende Punkte heissen. Zieht man nun ferner durch denselben Aehnlichkeitspunkt :math:`A` irgend eine zweite, die Kreise schneidende, Gerade :math:`Ad_1`, so liegen in ihr ebenfalls zwei Paar unähnlichliegende Punkte, nämlich :math:`c` und :math:`d_1`, :math:`d` und :math:`c_1`, und es kann leicht gezeigt werden, dass jedes dieser Punktenpaare mit jedem Paar unähnlichliegenden Punkten der ersten Geraden in irgend einem Kreise liegt, also dass sowohl die vier Punkte :math:`a`, :math:`b_1` und :math:`c`, :math:`d_1`, als :math:`a`, :math:`b_1` und :math:`d`, :math:`c_1`, als :math:`b`, :math:`a_1` und :math:`c`, :math:`d_1`, als :math:`b`, :math:`a_1` und :math:`d`, :math:`c_1`, in irgend einem Kreise liegen; nämlich wie folgt.
+
+Man ziehe z. B. die Sehnen :math:`ac`, :math:`bd`, :math:`a_1 c_1`, so sind :math:`ac` und :math:`a_1 c_1`, als entsprechende oder ähnlichliegende Gerade, parallel (§ 11, I. und § 12, III.), daher müssen die Winkel der zwei Vierecke :math:`abdc` und :math:`a_1 b d c_1` paarweise gleich sein, und daher muss, da das erstere einem Kreise :math:`M` eingeschrieben [65] ist, auch das andere einem Kreise eingeschrieben sein, d. h., die vier Punkte :math:`a_1`, :math:`b`, :math:`d`, :math:`c_1` müssen in irgend einem und demselben Kreise liegen. Ebenso folgt, da die Sehnen :math:`bc` und :math:`b_1 c_1` als ähnlichliegende Gerade parallel sind, dass das Viereck :math:`adc_1 b_1` einem Kreise eingeschrieben ist; u. s. w.
+
+Da die vier Punkte :math:`b`, :math:`d`, :math:`a_1`, :math:`c_1` in einem Kreise liegen, so ist in Rücksicht auf die Secanten :math:`Ab`, :math:`Ac_1`, zufolge eines bekannten Satzes (der Potenz des Punktes :math:`A` in Bezug auf den Kreis :math:`ba_1 dc_1`, siehe die vorerwähnte Abhandl. § 15.):
+
+.. math::
+
+   Ab \cdot Aa_1 = Ad \cdot Ac_1;
+
+ebenso folgt, da :math:`a`, :math:`d`, :math:`c_1`, :math:`b_1` in einem Kreise liegen, dass
+
+.. math::
+
+   Aa \cdot Ab_1 = Ad \cdot Ac_1;
+
+und aus ähnlichen Gründen folgt, dass:
+
+.. math::
+
+   \begin{aligned}
+   Aa \cdot Ab_1 &= Ac \cdot Ad_1 \text{ und} \\
+   Ab \cdot Aa_1 &= Ac \cdot Ad_1;
+   \end{aligned}
+
+und folglich zusammengefasst:
+
+.. math::
+
+   Aa \cdot Ab_1 = Ab \cdot Aa_1 = Ac \cdot Ad_1 = Ad \cdot Ac_1.
+
+Da diese Gleichungen immer stattfinden, welche Richtung die schneidenden Geraden :math:`Ab_1`, :math:`Ad_1` haben mögen, also immer stattfinden, währenddem man z. B. den Strahl :math:`Ab_1` um den festen Aehnlichkeitspunkt :math:`A` herumbewegt, und da Aehnliches in Bezug auf den inneren Aehnlichkeitspunkt :math:`I` stattfindet, so hat man also den folgenden Satz:

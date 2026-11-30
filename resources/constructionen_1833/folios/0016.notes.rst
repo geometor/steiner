@@ -1,0 +1,11 @@
+Folio 0016 (Page 12) — Diplomatic Notes
+=======================================
+
+- **Unit**: ``chapter_01/sec_06`` (§ 6 continued).
+- **Running Header**: ``12`` (left) — ``Jacob Steiner.`` (center).
+- **Original 1833 Pagination**: ``[15]`` at the beginning of ``[15] Hierauf gründen sich die Auflösungen folgender Aufgaben.``.
+- **Plates on Folio**: ``0016.g1`` (Fig. 3, triangle :math:`GAF` with parallel :math:`HI`, diagonals :math:`FH, GI` crossing at :math:`C`, and median :math:`ACD` bisecting :math:`GF` at :math:`D`).
+- **Diplomatic & Typography Observations**:
+  - Faint/uninked parentheses in ``(Fig. 3)``, ``(mittelst des Lineals allein)``, and closing ``)`` after ``schnitten)`` restored cleanly.
+  - Note comma after ``Durchschnitt C, der FH und AD,``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``diese Durchschnittspunkte verbinde``, continuing directly with ``man mit jenen Endpunkten`` on Folio ``0017``.

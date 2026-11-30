@@ -1,0 +1,28 @@
+:folio: 0066
+:page: 62
+:book: Die geometrischen Constructionen (1833)
+:section: chapter_03
+:unit: chapter_03/problem_08
+:title: Achte Aufgabe (Fortsetzung) — Anmerkung 2 und Zweiter Fall
+:language: de
+:kind: body
+:status: ok
+
+:math:`M`, :math:`M_1`. Die Gründe, auf welchen die Richtigkeit dieses Verfahrens beruht, sind leicht aufzufinden (2. Kapit.).
+
+2\. Wenn die gefundene Gerade :math:`\mathfrak{rs}` den Kreis :math:`M` nur berührt, oder ihn gar nicht trifft, so zeigt dies an, dass auch der Kreis :math:`M_1` ihn berührt, oder ihn gar nicht trifft.
+
+Zweiter Fall. Wenn die zwei Kreise bloss der Grösse und Lage nach gegeben sind. Es seien z. B. :math:`M_1`, :math:`M_2` (Fig. 24) die Mittelpunkte, und etwa :math:`M_1 a_1`, :math:`M_2 c_2` die Radien der zwei gegebenen Kreise.
+
+Dieser Fall kann unter andern dadurch gelöst werden, dass man die gemeinschaftliche Secante der beiden gegebenen Kreise construirt, und sodann die gegenseitigen Durchschnittspunkte dieser Secante und eines der beiden Kreise sucht. Dieses kann z. B. wie folgt geschehen.
+
+.. picture:: 0066.g1.svg
+   :alt: Figur 24 — Hülfskreis M und zwei gegebene Kreise M_1, M_2 (Achte Aufgabe, Zweiter Fall)
+   :caption: Fig. 24 — Durchschnittspunkte zweier bloss der Grösse und Lage nach gegebenen Kreise M_1, M_2 (Achte Aufgabe)
+
+.. collapse:: Archival Plate — Folio 0066, Fig. 24 (1895, S. 62)
+
+   .. picture:: 0066.g1.png
+      :alt: Archivalischer Scan von Fig. 24 (Ostwalds Klassiker Nr. 60, S. 62)
+
+Man ziehe im Hülfskreise :math:`M` die Durchmesser :math:`ab`, :math:`cd` den gegebenen Radien :math:`M_1 a_1`, :math:`M_2 c_2` parallel, und suche sofort die Aehnlichkeitspunkte :math:`A_2` und :math:`I_2`, :math:`A_1` und :math:`I_1` der Kreispaare :math:`M` und :math:`M_1`, :math:`M` und :math:`M_2`. Hierauf construire man, durch Hülfe der Aehnlichkeitspunkte :math:`A_2` und :math:`I_2`, den mit :math:`cd` und also auch mit :math:`c_2 M_2`, parallelen Durchmesser [85] :math:`c_1 d_1` des Kreises :math:`M_1` (§ 12, III.), und bestimme gleicherweise den zweiten Endpunkt :math:`d_2` des Durchmessers :math:`c_2 M_2`. Sodann ziehe man die Geraden :math:`c_2 c_1`, :math:`d_1 d_2`, welche den Radius :math:`a_1 M_1` in :math:`e_1`, :math:`f_1` schneiden, und ziehe ferner die Strahlen :math:`A_2 e_1`, :math:`A_2 f_1`, welche dem Durchmesser :math:`aMb` in :math:`e`, :math:`f` begegnen, und wo :math:`e` und :math:`e_1`, :math:`f` und :math:`f_1` ähnlichliegende Punkte zu den Kreisen
