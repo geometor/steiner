@@ -1,0 +1,76 @@
+geometor.steiner.assemble
+=========================
+
+.. py:module:: geometor.steiner.assemble
+
+.. autoapi-nested-parse::
+
+   Auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.
+
+   Compiles the visually verified 1895 Ostwald's Klassiker Nr. 60 German folio
+   transcriptions under ``resources/constructionen_1833/folios/`` into the 51 Book
+   Codex ``de.rst`` leaves (and ``title-de.rst`` provenance) under
+   ``docsrc/constructionen_1833/``, synchronizes all 26 paired archival plates
+   (``.g*.png`` + ``.g*.svg``), synchronizes English/German folio milestones, and
+   injects live GitHub scholar-audit provenance tables into every leaf's
+   ``notes.rst``.
+
+   Usage::
+
+       python -m geometor.steiner.assemble --check
+       python -m geometor.steiner.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.steiner.assemble.EDITION_SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.steiner.assemble.default_repo_root
+   geometor.steiner.assemble.collect_edition_folios
+   geometor.steiner.assemble.inject_provenance_into_notes
+   geometor.steiner.assemble.assemble_edition
+   geometor.steiner.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'constructionen_1833'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/steiner`` repository.
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load all transcribed content folios and group them by canonical relative unit ID.
+
+
+.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+
+   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Audit and compile all 51 German leaves of *Die geometrischen Constructionen*.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for the GEOMETOR Steiner auditable folio assembler.
+
+

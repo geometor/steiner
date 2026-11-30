@@ -30,6 +30,9 @@ Such a quadrilateral possesses three diagonals :g:`AC <0012.g1:/ A C />`, :g:`GF
 
 *Theorem (§ 4)*: **In every complete quadrilateral, each of the three diagonals is cut harmonically by the other two**—that is, the points in which one diagonal meets the remaining two diagonals are harmonic conjugates with respect to the pair of vertices it joins (for example, :math:`A, B, C, D` are harmonic, and :math:`B, D` are conjugate harmonic points).
 
+.. folio:: 0013
+   :page: 9
+
 .. toctree::
    :hidden:
 

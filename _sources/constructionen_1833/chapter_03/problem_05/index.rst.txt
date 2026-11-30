@@ -21,6 +21,9 @@ Draw diameters :math:`ab, cd` of the fixed circle :math:`\Omega` parallel to the
 
 To **bisect** :math:`\angle aMc`, draw chord :math:`ac` (or :math:`ad` for the supplementary angle). In the isosceles triangle :math:`\triangle aMc`, the diameter through :math:`M` parallel to the third side :math:`ad` (or perpendicular to :math:`ac` by Problem 3) bisects :math:`\angle aMc` directly by straightedge alone! Iterating reflections across diameters multiplies the angle by any integer :math:`n`.
 
+.. folio:: 0060
+   :page: 56
+
 .. toctree::
    :hidden:
 

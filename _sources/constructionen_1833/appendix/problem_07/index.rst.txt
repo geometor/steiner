@@ -19,6 +19,9 @@ Appendix Problem 7: Tangents at Given Points Given Three Tangents and Two Points
 
 Dually (pp. 71–72 / ``[99]``–``[100]``), join the two points :math:`\mathfrak{a}, \alpha` and construct the double pairs :math:`\mathfrak{r}, \mathfrak{s}` and :math:`\mathfrak{r}_1, \mathfrak{s}_1` induced by opposite tangent pairs :math:`(B, C)` and :math:`(B, D)` across :math:`\mathfrak{a}\alpha`. Crossing rays from triangle vertices :math:`\mathfrak{D}, \mathfrak{C}` locate centers :math:`u, x, y, z`, yielding **four** pairs of tangents tangent to four conics.
 
+.. folio:: 0076
+   :page: 72
+
 .. toctree::
    :hidden:
 

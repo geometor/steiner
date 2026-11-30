@@ -56,7 +56,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/steiner/changelog.html",
-      "description": "Initialize geometor.steiner (codex archetype): the Swiss synthetic geometer whose 1833 treatise proved that every Euclidean construction can be performed with a straightedge alone given a single fixed circle and its center.",
+      "description": "added: Complete auditable archival folio layer in resources/constructionen_1833/ classifying all 94 300-DPI scans (84 content + 10 non-content) via structure_map.json, with page-by-page visually verified <NNNN>.rst diplomatic…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "changelog"
@@ -78,10 +78,10 @@
     "constructionen_1833/appendix/editorial_notes/de": {
       "id": "constructionen_1833/appendix/editorial_notes/de",
       "docname": "constructionen_1833/appendix/editorial_notes/de",
-      "type": "section",
+      "type": "de",
       "title": "Anmerkungen des Herausgebers (A. J. von Oettingen, 1895)",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/editorial_notes/de.html",
-      "description": "Anmerkungen zu Jacob Steiner’s Geometrischen Constructionen (herausgegeben von A. J. von Oettingen, Leipzig 1895, S. 81–84 / Folios 0085–0088), nebst Inhalt (S. 85, Folio 0089).",
+      "description": "Jacob Steiner war geboren am 18. März 1796 zu Utzenstorf, auf halbem Wege von Burgdorf nach Solothurn gelegen, wo seine Eltern ein kleines Bauerngütchen besassen, an dessen Bearbeitung bis zum vollendeten 14. Lebensjahre der kräftig…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anmerkungen des Herausgebers (A. J. von Oettingen, 1895)"
@@ -133,10 +133,10 @@
     "constructionen_1833/appendix/problem_01/de": {
       "id": "constructionen_1833/appendix/problem_01/de",
       "docname": "constructionen_1833/appendix/problem_01/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 1: Dreieck einem Dreiecke um- und einem zweiten eingeschrieben",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_01/de.html",
-      "description": "« Wenn in einer Ebene zwei beliebige Dreiecke gegeben sind, so soll man ein drittes finden, welches zugleich dem ersten um- und dem zweiten eingeschrieben ist. »",
+      "description": "»Wenn in einer Ebene zwei beliebige Dreiecke gegeben sind, so soll man ein drittes finden, welches zugleich dem ersten um- und dem zweiten eingeschrieben ist.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 1: Dreieck einem Dreiecke um- und einem zweiten eingeschrieben"
@@ -177,10 +177,10 @@
     "constructionen_1833/appendix/problem_02/de": {
       "id": "constructionen_1833/appendix/problem_02/de",
       "docname": "constructionen_1833/appendix/problem_02/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_02/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines bloss durch a) fünf Punkte, oder b) fünf Tangenten gegebenen (also nicht gezeichnet vorliegenden) Kegelschnitts zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines bloss durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte"
@@ -221,10 +221,10 @@
     "constructionen_1833/appendix/problem_03/de": {
       "id": "constructionen_1833/appendix/problem_03/de",
       "docname": "constructionen_1833/appendix/problem_03/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 3: Tangenten aus einem Punkte an einen Kegelschnitt",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_03/de.html",
-      "description": "« Diejenigen Geraden zu finden, welche durch einen gegebenen Punkt gehen, und einen nur durch a) fünf Tangenten, oder b) fünf Punkte gegebenen Kegelschnitt berühren. »",
+      "description": "»Diejenigen Geraden zu finden, welche durch einen gegebenen Punkt gehen, und einen nur durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 3: Tangenten aus einem Punkte an einen Kegelschnitt"
@@ -265,10 +265,10 @@
     "constructionen_1833/appendix/problem_04/de": {
       "id": "constructionen_1833/appendix/problem_04/de",
       "docname": "constructionen_1833/appendix/problem_04/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_04/de.html",
-      "description": "« Wenn von einem Kegelschnitte vier Punkte und eine Tangente gegeben sind, so soll man den Punkt finden, in welchem die letztere vom Kegelschnitte berührt wird. »",
+      "description": "»Wenn von einem Kegelschnitte vier Punkte und eine Tangente gegeben sind, so soll man den Punkt finden, in welchem die letztere vom Kegelschnitte berührt wird.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente"
@@ -309,10 +309,10 @@
     "constructionen_1833/appendix/problem_05/de": {
       "id": "constructionen_1833/appendix/problem_05/de",
       "docname": "constructionen_1833/appendix/problem_05/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_05/de.html",
-      "description": "« Wenn von einem Kegelschnitte vier Tangenten und ein Punkt gegeben sind, so soll man die Tangente finden, welche den Kegelschnitt in diesem Punkte berührt. »",
+      "description": "»Wenn von einem Kegelschnitte vier Tangenten und ein Punkt gegeben sind, so soll man die Tangente finden, welche den Kegelschnitt in diesem Punkte berührt.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten"
@@ -353,10 +353,10 @@
     "constructionen_1833/appendix/problem_06/de": {
       "id": "constructionen_1833/appendix/problem_06/de",
       "docname": "constructionen_1833/appendix/problem_06/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 6: Berührungspunkte aus drei Punkten und zwei Tangenten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_06/de.html",
-      "description": "« Wenn drei Punkte und zwei Tangenten eines Kegelschnittes gegeben sind, so soll man die Punkte finden, in welchen derselbe die Tangenten berührt. »",
+      "description": "»Wenn drei Punkte und zwei Tangenten eines Kegelschnittes gegeben sind, so soll man die Punkte finden, in welchen derselbe die Tangenten berührt.« Man bezeichne die gegebenen Tangenten durch B, C, und irgend zwei der drei gegebenen Punkte…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 6: Berührungspunkte aus drei Punkten und zwei Tangenten"
@@ -397,10 +397,10 @@
     "constructionen_1833/appendix/problem_07/de": {
       "id": "constructionen_1833/appendix/problem_07/de",
       "docname": "constructionen_1833/appendix/problem_07/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 7: Tangenten aus drei Tangenten und zwei Punkten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_07/de.html",
-      "description": "« Wenn drei Tangenten und zwei Punkte eines Kegelschnittes gegeben sind, so soll man die Tangenten in diesen beiden Punkten finden. »",
+      "description": "»Wenn drei Tangenten und zwei Punkte eines Kegelschnittes gegeben sind, so soll man die Tangenten finden, welche denselben in jenen Punkten berühren.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 7: Tangenten aus drei Tangenten und zwei Punkten"
@@ -441,10 +441,10 @@
     "constructionen_1833/appendix/problem_08/de": {
       "id": "constructionen_1833/appendix/problem_08/de",
       "docname": "constructionen_1833/appendix/problem_08/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_08/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem a) vier Punkte und eine Tangente, oder b) vier Tangenten und ein Punkt gegeben sind, zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente"
@@ -485,10 +485,10 @@
     "constructionen_1833/appendix/problem_09/de": {
       "id": "constructionen_1833/appendix/problem_09/de",
       "docname": "constructionen_1833/appendix/problem_09/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 9: Tangenten an Kegelschnitt aus 4 Tangenten und 1 Punkt",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_09/de.html",
-      "description": "« Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem a) vier Tangenten und ein Punkt, oder b) vier Punkte und eine Tangente gegeben sind, zu finden. »",
+      "description": "»Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 9: Tangenten an Kegelschnitt aus 4 Tangenten und 1 Punkt"
@@ -529,10 +529,10 @@
     "constructionen_1833/appendix/problem_10/de": {
       "id": "constructionen_1833/appendix/problem_10/de",
       "docname": "constructionen_1833/appendix/problem_10/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 10: Geradenschnitt aus 3 Punkten und 2 Tangenten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_10/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem a) drei Punkte und zwei Tangenten, oder b) drei Tangenten und zwei Punkte gegeben sind, zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 10: Geradenschnitt aus 3 Punkten und 2 Tangenten"
@@ -573,10 +573,10 @@
     "constructionen_1833/appendix/problem_11/de": {
       "id": "constructionen_1833/appendix/problem_11/de",
       "docname": "constructionen_1833/appendix/problem_11/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 11: Tangenten aus 3 Tangenten und 2 Punkten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_11/de.html",
-      "description": "« Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem a) drei Tangenten und zwei Punkte, oder b) drei Punkte und zwei Tangenten gegeben sind, zu finden. »",
+      "description": "»Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 11: Tangenten aus 3 Tangenten und 2 Punkten"
@@ -617,10 +617,10 @@
     "constructionen_1833/appendix/problem_12/de": {
       "id": "constructionen_1833/appendix/problem_12/de",
       "docname": "constructionen_1833/appendix/problem_12/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_12/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch a) vier Punkte und die Tangente in einem derselben, oder b) vier Tangenten und den Berührungspunkt einer derselben gegebenen Kegelschnitts zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente"
@@ -661,10 +661,10 @@
     "constructionen_1833/appendix/problem_13/de": {
       "id": "constructionen_1833/appendix/problem_13/de",
       "docname": "constructionen_1833/appendix/problem_13/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_13/de.html",
-      "description": "« Diejenigen Geraden, welche durch einen gegebenen Punkt gehen, und einen durch a) vier Tangenten und den Berührungspunkt einer derselben, oder b) vier Punkte und die Tangente in einem derselben gegebenen Kegelschnitt berühren, zu finden. »",
+      "description": "»Diejenigen Geraden, welche durch einen gegebenen Punkt gehen, und einen durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt"
@@ -705,10 +705,10 @@
     "constructionen_1833/appendix/problem_14/de": {
       "id": "constructionen_1833/appendix/problem_14/de",
       "docname": "constructionen_1833/appendix/problem_14/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_14/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch a) drei Punkte und die Tangenten in zwei derselben, oder b) drei Tangenten und die Berührungspunkte von zwei derselben gegebenen Kegelschnitts zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten"
@@ -749,10 +749,10 @@
     "constructionen_1833/appendix/problem_15/de": {
       "id": "constructionen_1833/appendix/problem_15/de",
       "docname": "constructionen_1833/appendix/problem_15/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_15/de.html",
-      "description": "« Diejenigen Geraden, welche durch einen gegebenen Punkt gehen und einen durch a) drei Tangenten und die Berührungspunkte von zwei derselben, oder b) drei Punkte und die Tangenten in zwei derselben gegebenen Kegelschnitt berühren, zu…",
+      "description": "»Diejenigen Geraden, welche durch einen gegebenen Punkt gehen und einen durch",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten"
@@ -793,10 +793,10 @@
     "constructionen_1833/appendix/problem_16/de": {
       "id": "constructionen_1833/appendix/problem_16/de",
       "docname": "constructionen_1833/appendix/problem_16/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 16: Gemeinschaftliche Punkte und Tangenten zweier Kegelschnitte (2 gemeinsame Punkte)",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_16/de.html",
-      "description": "« Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier…",
+      "description": "»Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 16: Gemeinschaftliche Punkte und Tangenten zweier Kegelschnitte (2 gemeinsame Punkte)"
@@ -837,10 +837,10 @@
     "constructionen_1833/appendix/problem_17/de": {
       "id": "constructionen_1833/appendix/problem_17/de",
       "docname": "constructionen_1833/appendix/problem_17/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 17: Gemeinschaftliche Tangenten und Punkte (2 gemeinsame Tangenten)",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_17/de.html",
-      "description": "« Wenn von zwei Kegelschnitten K, K_1 zwei gemeinschaftliche Tangenten A, A_1 und ausserdem von jedem insbesondere irgend drei Tangenten gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Tangenten, sowie ihre vier…",
+      "description": "»Wenn von zwei Kegelschnitten K, K_1 zwei gemeinschaftliche Tangenten A, A_1 und ausserdem von jedem insbesondere irgend drei Tangenten, etwa a, b, c und a_1, b_1, c_1, gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 17: Gemeinschaftliche Tangenten und Punkte (2 gemeinsame Tangenten)"
@@ -881,10 +881,10 @@
     "constructionen_1833/appendix/problem_18/de": {
       "id": "constructionen_1833/appendix/problem_18/de",
       "docname": "constructionen_1833/appendix/problem_18/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 18: Zwei Kegelschnitte aus 2 gemeinsamen Punkten und je 3 Tangenten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_18/de.html",
-      "description": "« Wenn von zwei Kegelschnitten zwei gemeinschaftliche Punkte und nebstdein von jedem insbesondere irgend drei Tangenten gegeben sind, so soll man ihre übrigen gemeinschaftlichen Punkte, sowie ihre gemeinschaftlichen Tangenten finden. »",
+      "description": "»Wenn von zwei Kegelschnitten zwei [105] gemeinschaftliche Punkte und nebstdem von jedem insbesondere irgend drei Tangenten gegeben sind, so soll man ihre übrigen gemeinschaftlichen Punkte, sowie ihre gemeinschaftlichen Tangenten finden.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 18: Zwei Kegelschnitte aus 2 gemeinsamen Punkten und je 3 Tangenten"
@@ -925,10 +925,10 @@
     "constructionen_1833/appendix/problem_19/de": {
       "id": "constructionen_1833/appendix/problem_19/de",
       "docname": "constructionen_1833/appendix/problem_19/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_19/de.html",
-      "description": "« Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdein von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden. »",
+      "description": "»Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten"
@@ -969,10 +969,10 @@
     "constructionen_1833/appendix/problem_20/de": {
       "id": "constructionen_1833/appendix/problem_20/de",
       "docname": "constructionen_1833/appendix/problem_20/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_20/de.html",
-      "description": "« In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein n-Eck zu beschreiben, welches zugleich irgend einem gegebenen n-Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung…",
+      "description": "»In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein nEck zu beschreiben, welches zugleich irgend einem gegebenen nEck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)"
@@ -1013,10 +1013,10 @@
     "constructionen_1833/appendix/problem_21/de": {
       "id": "constructionen_1833/appendix/problem_21/de",
       "docname": "constructionen_1833/appendix/problem_21/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 21: Einem Kegelschnitte ein n-Eck umzuschreiben (Ecken auf n Geraden)",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_21/de.html",
-      "description": "« Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein n-Eck zu beschreiben, welches zugleich irgend einem gegebenen n-Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in n beliebigen gegebenen Geraden…",
+      "description": "»Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein nEck zu beschreiben, welches zugleich irgend einem gegebenen nSeit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in n beliebigen gegebenen Geraden…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Anhang Aufgabe 21: Einem Kegelschnitte ein n-Eck umzuschreiben (Ecken auf n Geraden)"
@@ -1057,14 +1057,14 @@
     "constructionen_1833/appendix/problem_22/de": {
       "id": "constructionen_1833/appendix/problem_22/de",
       "docname": "constructionen_1833/appendix/problem_22/de",
-      "type": "section",
+      "type": "de",
       "title": "Anhang Aufgabe 22: Punkte eines Kreises im Felde bei unzugänglichem Mittelpunkte",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_22/de.html",
-      "description": "« Auf dem Felde seien der Mittelpunkt M_1 und ein Punkt a_1 in der Peripherie eines Kreises gegeben, es liege aber ein solches Hinderniss RS dazwischen, dass man nicht über dasselbe hinwegmessen kann; man soll nun allein mittelst Stäbe…",
+      "description": "»Wenn irgend ein Punkt a_1 (Fig. 25) eines Kreises und dessen Mittelpunkt M_1 gegeben sind, wovon der letztere jedoch als unzugänglich vorausgesetzt wird, so soll man beliebig viele andere Punkte des Kreises finden.« Wenn z. B. der Punkt…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/appendix/problem_22/0082.g1.svg",
-      "image_alt": "Figur 25 — Absteckung eines Kreises M₁ auf dem Felde über ein Hinderniss RS mittelst Hülfskreis M (§ 20, Aufgabe 22)"
+      "image_alt": "Figur — Anhang Aufgabe 22 (Folio 0082)"
     },
     "constructionen_1833/appendix/problem_22/index": {
       "id": "constructionen_1833/appendix/problem_22/index",
@@ -1105,10 +1105,10 @@
     "constructionen_1833/appendix/sec_20/de": {
       "id": "constructionen_1833/appendix/sec_20/de",
       "docname": "constructionen_1833/appendix/sec_20/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte",
       "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/sec_20/de.html",
-      "description": "Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte (§ 20, S. 66 / [90]–[92]).",
+      "description": "Um zu zeigen, wie einfach sich manche anscheinend schwierige Aufgaben, bloss mittelst des Lineals, lösen lassen, wenn in der Ebene irgend ein fester Kreis M gegeben ist, füge ich hier noch einige zweckmässige Beispiele bei. Die Gründe…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte"
@@ -1146,6 +1146,20 @@
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 20: Summary — Core Self-Corresponding Points Lemma"
     },
+    "constructionen_1833/appendix/summary": {
+      "id": "constructionen_1833/appendix/summary",
+      "docname": "constructionen_1833/appendix/summary",
+      "type": "summary",
+      "title": "Summary — Appendix: Conic Problems, Surveying & Annotations (§ 20)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/appendix/summary.html",
+      "description": "The Appendix (folios 0070–0089, pp. 66–85 / [90]–[110]) demonstrates the reach of the straightedge-plus-fixed-circle calculus across 22 problems—ranging from Castillon–Poncelet inscribed polygons and dual conic determinations (Problems…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Summary — Appendix: Conic Problems, Surveying & Annotations (§ 20)",
+      "labels": [
+        "constructionen_1833-appendix-summary"
+      ]
+    },
     "constructionen_1833/chapter_01/index": {
       "id": "constructionen_1833/chapter_01/index",
       "docname": "constructionen_1833/chapter_01/index",
@@ -1156,7 +1170,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_03/0010.g1.svg",
-      "image_alt": "Figur 1 — Harmonische Strahlen und Transversale (§ 3)",
+      "image_alt": "Figur 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd",
       "labels": [
         "steiner-02-en",
         "steiner-02-de",
@@ -1167,14 +1181,14 @@
     "constructionen_1833/chapter_01/sec_03/de": {
       "id": "constructionen_1833/chapter_01/sec_03/de",
       "docname": "constructionen_1833/chapter_01/sec_03/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 3. Harmonische Strahlen und harmonische Punkte",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_03/de.html",
-      "description": "Es sei ABC (Fig. 1) ein beliebiges Dreieck: aus der Spitze B gehe der Strahl b durch die Mitte b und der Strahl d parallel der Grundlinie AC. Zieht man durch die Mitte b der Grundlinie irgend eine Gerade, oder Transversale ad, so wird…",
+      "description": "Es sei ABC (Fig. 1) ein beliebiges Dreieck; aus der Spitze B gehe der Strahl b durch die Mitte \\mathfrak{b} und der Strahl d parallel der Grundlinie AC. Zieht man durch die Mitte \\mathfrak{b} der Grundlinie irgend eine Gerade, oder…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_03/0010.g1.svg",
-      "image_alt": "Figur 1 — Harmonische Strahlen und Transversale (§ 3)",
+      "image_alt": "Figur 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd",
       "labels": [
         "steiner-de-s03"
       ]
@@ -1221,14 +1235,14 @@
     "constructionen_1833/chapter_01/sec_04/de": {
       "id": "constructionen_1833/chapter_01/sec_04/de",
       "docname": "constructionen_1833/chapter_01/sec_04/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 4. Das vollständige Vierseit und seine harmonischen Diagonalen",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_04/de.html",
-      "description": "Irgend vier Gerade a, c, a_1, c_1 (Fig. 2) in einer Ebene, die einander, im Allgemeinen, paarweise in sechs Punkten A, C, F, G, H, I schneiden, heissen ein vollständiges Vierseit. Ein solches Vierseit hat drei Diagonalen AC, GF, HI, die…",
+      "description": "Irgend vier Gerade a, c, a_1, c_1 (Fig. 2) in einer Ebene, die einander, im Allgemeinen, paarweise in sechs Punkten A, C, F, G, H, I schneiden, heissen »vollständiges Vierseit«. Ein solches Vierseit hat, wie man sieht, drei Diagonalen AC…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_04/0012.g1.svg",
-      "image_alt": "Figur 2 — Vollständiges Vierseit und harmonische Diagonalen (§ 4)"
+      "image_alt": "Figur 2 — Vollständiges Vierseit mit den drei Diagonalen AC, GF, HI"
     },
     "constructionen_1833/chapter_01/sec_04/index": {
       "id": "constructionen_1833/chapter_01/sec_04/index",
@@ -1269,10 +1283,10 @@
     "constructionen_1833/chapter_01/sec_05/de": {
       "id": "constructionen_1833/chapter_01/sec_05/de",
       "docname": "constructionen_1833/chapter_01/sec_05/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 5. Grundaufgaben mittelst des vollständigen Vierseits",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_05/de.html",
-      "description": "Von den zahlreichen Folgerungen und Anwendungen, die sich aus dem Satze in § 4 ziehen lassen, hebt Steiner sechs Grundaufgaben hervor:",
+      "description": "Von den zahlreichen Folgerungen und Anwendungen, die sich aus dem letzten Satze (§ 4) ziehen lassen, sollen hier nur einige und zwar zunächst folgende herausgehoben werden.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 5. Grundaufgaben mittelst des vollständigen Vierseits"
@@ -1313,14 +1327,14 @@
     "constructionen_1833/chapter_01/sec_06/de": {
       "id": "constructionen_1833/chapter_01/sec_06/de",
       "docname": "constructionen_1833/chapter_01/sec_06/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 6. Constructionen wenn Parallele oder halbirte Strecken gegeben sind",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_06/de.html",
-      "description": "II. Constructionen mittelst des Lineals unter gewissen Voraussetzungen — A. Wenn Parallele, oder rational getheilte Strecken gegeben sind.",
+      "description": "In Ansehung der obigen Aufgabe (§ 5, I.) findet ein wichtiger besonderer Fall statt, der näher betrachtet werden muss.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_06/0016.g1.svg",
-      "image_alt": "Figur 3 — Parallele durch Mittelpunkt und vollständiges Vierseit (§ 6)",
+      "image_alt": "Figur 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D",
       "labels": [
         "steiner-de-s06"
       ]
@@ -1367,14 +1381,14 @@
     "constructionen_1833/chapter_01/sec_07/de": {
       "id": "constructionen_1833/chapter_01/sec_07/de",
       "docname": "constructionen_1833/chapter_01/sec_07/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 7. Parallele durch rational getheilte Strecken",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_07/de.html",
-      "description": "Aufgabe (§ 7): Wenn in einer Geraden zwei neben einander liegende Strecken BD, DC gegeben sind, die irgend ein gegebenes rationales Verhältniss a : b zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen…",
+      "description": "»Wenn in einer Geraden zwei neben einander liegende Strecken BD, DC (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_07/0019.g2.svg",
-      "image_alt": "Figur 6 — Parallele aus rational getheilten Strecken BD, DC (§ 7)"
+      "image_alt": "Figur 6 — In rationalem Verhältniss getheilte Strecke BD, DC und Construction einer Parallelen"
     },
     "constructionen_1833/chapter_01/sec_07/index": {
       "id": "constructionen_1833/chapter_01/sec_07/index",
@@ -1415,14 +1429,14 @@
     "constructionen_1833/chapter_01/sec_08/de": {
       "id": "constructionen_1833/chapter_01/sec_08/de",
       "docname": "constructionen_1833/chapter_01/sec_08/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 8. Constructionen wenn ein Parallelogramm oder zwei Verhältnisse gegeben sind",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_08/de.html",
-      "description": "B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind.",
+      "description": "»Wenn in einer Ebene irgend zwei Paar parallele Gerade, also irgend ein Parallelogramm gegeben ist, so soll man (mittelst des Lineals allein)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_08/0022.g1.svg",
-      "image_alt": "Figur 7 — Parallelen in allen Richtungen aus Parallelogramm ABCD (§ 8, I)"
+      "image_alt": "Figur 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF"
     },
     "constructionen_1833/chapter_01/sec_08/index": {
       "id": "constructionen_1833/chapter_01/sec_08/index",
@@ -1463,14 +1477,14 @@
     "constructionen_1833/chapter_01/sec_09/de": {
       "id": "constructionen_1833/chapter_01/sec_09/de",
       "docname": "constructionen_1833/chapter_01/sec_09/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 9. Senkrechte und Winkel-Operationen bei gegebenem Quadrate",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_09/de.html",
-      "description": "C. Wenn ein Quadrat gegeben ist.",
+      "description": "Ausser den Aufgaben, welche vorhin durch Hülfe eines beliebigen Parallelogramms sich lösen liessen (§ 8, I.), können in dem besonderen Falle, wo das Parallelogramm ein Quadrat ist, unter andern noch folgende Aufgaben gelöst werden.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_09/0025.g1.svg",
-      "image_alt": "Figur 11 — Senkrechte und Winkelhalbierung mittelst eines Quadrates ABCD (§ 9)"
+      "image_alt": "Figur 11 — Quadrat ABCD mit Mittelpunkt E zur Construction von Senkrechten und Winkelhalbierung"
     },
     "constructionen_1833/chapter_01/sec_09/index": {
       "id": "constructionen_1833/chapter_01/sec_09/index",
@@ -1508,6 +1522,20 @@
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/sec_09/0025.g1.svg",
       "image_alt": "Figure 11 — Constructing perpendiculars and bisecting right angles from square ABCD (§ 9)"
     },
+    "constructionen_1833/chapter_01/summary": {
+      "id": "constructionen_1833/chapter_01/summary",
+      "docname": "constructionen_1833/chapter_01/summary",
+      "type": "summary",
+      "title": "Summary — Chapter I: Rectilinear Figures & Harmonic Pencils (§§ 3–9)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_01/summary.html",
+      "description": "Chapter I (folios 0010–0026, pp. 6–22 / [6]–[28], Figs. 1–11) builds the affine and projective straightedge toolkit prior to introducing any circle: harmonic ranges and complete quadrangles (§§ 3–5), drawing parallels and dividing…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Summary — Chapter I: Rectilinear Figures & Harmonic Pencils (§§ 3–9)",
+      "labels": [
+        "constructionen_1833-chapter_01-summary"
+      ]
+    },
     "constructionen_1833/chapter_02/index": {
       "id": "constructionen_1833/chapter_02/index",
       "docname": "constructionen_1833/chapter_02/index",
@@ -1518,7 +1546,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_10/0027.g1.svg",
-      "image_alt": "Figur 12 — Harmonische Eigenschaften, Pol und Polare am Kreise (§ 10)",
+      "image_alt": "Figur 12 — Kreis M mit harmonischen Punkten a, b, c, d und Strahlenbüschel aus B",
       "labels": [
         "steiner-03-en",
         "steiner-03-de",
@@ -1529,14 +1557,14 @@
     "constructionen_1833/chapter_02/sec_10/de": {
       "id": "constructionen_1833/chapter_02/sec_10/de",
       "docname": "constructionen_1833/chapter_02/sec_10/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 10. Harmonische Eigenschaften, Pol und Polare am Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_10/de.html",
-      "description": "Zweites Kapitel — I. Von harmonischen Eigenschaften des Kreises.",
+      "description": "Sind \\mathfrak{a}, \\mathfrak{b}, \\mathfrak{c}, \\mathfrak{d} Fig. 12 irgend vier harmonische Punkte, so sind jede vier Strahlen a, b, c, d, welche von irgend einem Punkte B aus durch dieselben gehen, ebenfalls harmonisch (§ 3). Werden die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_10/0027.g1.svg",
-      "image_alt": "Figur 12 — Harmonische Eigenschaften, Pol und Polare am Kreise (§ 10)",
+      "image_alt": "Figur 12 — Kreis M mit harmonischen Punkten a, b, c, d und Strahlenbüschel aus B",
       "labels": [
         "steiner-de-s07"
       ]
@@ -1577,20 +1605,20 @@
       "description": "Construction Method",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
-      "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_10/0027.g1.svg",
-      "image_alt": "Figure 12 — Harmonic properties, pole and polar on circle M (§ 10)"
+      "image": "https://geometor.github.io/steiner/_static/figures/pappus_steiner.svg",
+      "image_alt": "The Six Pappus Lines and Two Steiner Star Points (S+, S-)"
     },
     "constructionen_1833/chapter_02/sec_11/de": {
       "id": "constructionen_1833/chapter_02/sec_11/de",
       "docname": "constructionen_1833/chapter_02/sec_11/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 11. Vom Aehnlichkeitspunkt zweier Ebenen und Figuren",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_11/de.html",
-      "description": "Zieht man in einer Ebene durch irgend einen Punkt A nach allen Richtungen Strahlen und bezieht mittelst dieser Strahlen alle Punkte der Ebene derart aufeinander, dass jedem Punkte a ein Punkt a_1 im nämlichen Strahl unter dem beständigen…",
+      "description": "Zieht man in einer Ebene durch irgend einen Punkt A (Fig. 13) nach allen Richtungen Strahlen (Gerade A\\mathfrak{a}, A\\mathfrak{b}, A\\mathfrak{c}, ……) und bezieht mittelst dieser Strahlen alle Punkte der Ebene dergestalt aufeinander, dass…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_11/0033.g1.svg",
-      "image_alt": "Figur 13 — Aehnlichkeitspunkt zweier Ebenen E und E1 (§ 11)",
+      "image_alt": "Figur 13 — Strahlenbüschel aus dem Aehnlichkeitspunkt A und entsprechende Dreiecke abc, a₁b₁c₁",
       "labels": [
         "steiner-de-s11"
       ]
@@ -1637,14 +1665,14 @@
     "constructionen_1833/chapter_02/sec_12/de": {
       "id": "constructionen_1833/chapter_02/sec_12/de",
       "docname": "constructionen_1833/chapter_02/sec_12/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 12. Aeusserer und innerer Aehnlichkeitspunkt zweier Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_12/de.html",
-      "description": "Sind in einer Ebene irgend zwei Kreise M und M_1 gegeben, so haben sie allemal zugleich einen äusseren Aehnlichkeitspunkt A und einen inneren Aehnlichkeitspunkt I, welche die Zentrale MM_1 harmonisch im Verhältniss der Halbmesser theilen:",
+      "description": "Aus den vorstehenden allgemeinen Gesetzen über den Aehnlichkeitspunkt folgen für den Kreis insbesondere nachstehende Eigenschaften.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_12/0036.g1.svg",
-      "image_alt": "Figur 14 — Aeusserer und innerer Aehnlichkeitspunkt zweier Kreise (§ 12)"
+      "image_alt": "Figur 14 — Zwei Kreise M, M₁ mit äusserem (A) und innerem (I) Aehnlichkeitspunkt auf der Axe MM₁"
     },
     "constructionen_1833/chapter_02/sec_12/index": {
       "id": "constructionen_1833/chapter_02/sec_12/index",
@@ -1685,14 +1713,14 @@
     "constructionen_1833/chapter_02/sec_13/de": {
       "id": "constructionen_1833/chapter_02/sec_13/de",
       "docname": "constructionen_1833/chapter_02/sec_13/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 13. Die vier Aehnlichkeitsaxen dreier Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_13/de.html",
-      "description": "Betrachtet man in einer Ebene irgend drei Kreise, deren Mittelpunkte M_1, M_2, M_3 nicht in einer Geraden liegen, so gehören zu je zweien zwei Aehnlichkeitspunkte: A_3, I_3, A_2, I_2, A_1, I_1.",
+      "description": "I. Betrachtet man in einer Ebene irgend drei Kreise, deren Mittelpunkte M_1, M_2, M_3 Fig. 16. nicht in einer Geraden liegen, so gehören zu je zwei derselben zwei Aehnlichkeitspunkte, ein äusserer und ein innerer § 12.); es seien A_3 und…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_13/0045.g1.svg",
-      "image_alt": "Figur 16 — Vier Aehnlichkeitsaxen dreier Kreise (§ 13)"
+      "image_alt": "Figur 16 — Drei Kreise M₁, M₂, M₃ mit sechs Aehnlichkeitspunkten A₁, A₂, A₃, I₁, I₂, I₃ und vier Aehnlichkeitsstrahlen"
     },
     "constructionen_1833/chapter_02/sec_13/index": {
       "id": "constructionen_1833/chapter_02/sec_13/index",
@@ -1733,14 +1761,14 @@
     "constructionen_1833/chapter_02/sec_14/de": {
       "id": "constructionen_1833/chapter_02/sec_14/de",
       "docname": "constructionen_1833/chapter_02/sec_14/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 14. Vom Ort der Punkte gleicher Differenz der Abstandsquadrate",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_14/de.html",
-      "description": "III. Von der Potenz bei Kreisen — A. Vom Ort der gleichen Potenzen.",
+      "description": "Sind in einer Ebene irgend zwei feste Punkte M, M_1 (Fig. 17.) gegeben und es soll der Ort desjenigen Punktes N gefunden werden, für welchen der Unterschied der Quadrate seiner Abstände von den zwei festen Punkten eine gegebene Grösse…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_14/0048.g1.svg",
-      "image_alt": "Figur 17 — Geometrischer Ort NQ senkrecht auf MM1 (§ 14)",
+      "image_alt": "Figur 17 — Feste Punkte M, M_1, Theilungspunkt Q und Punkt N (§ 14)",
       "labels": [
         "steiner-de-s14"
       ]
@@ -1787,10 +1815,10 @@
     "constructionen_1833/chapter_02/sec_15/de": {
       "id": "constructionen_1833/chapter_02/sec_15/de",
       "docname": "constructionen_1833/chapter_02/sec_15/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 15. Potenz eines Punktes und Linie der gleichen Potenzen",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_15/de.html",
-      "description": "Denkt man sich um M, M_1 mit den Radien R, R_1 Kreise beschrieben, und setzt MN^2 - M_1 N^2 = R^2 - R_1^2, so ist die Ortslinie NQ \\perp MM_1 die Linie der gleichen Potenzen (oder Linie der gleichen Tangenten):",
+      "description": "Denkt man sich um die Punkte M, M_1 mit beliebigen Radien R, R_1 Kreise beschrieben, und verlangt den Ort des Punktes N für den besonderen Fall, wo die Differenz der Quadrate seiner Abstände von jenen Punkten gleich ist der Differenz der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 15. Potenz eines Punktes und Linie der gleichen Potenzen"
@@ -1831,10 +1859,10 @@
     "constructionen_1833/chapter_02/sec_16/de": {
       "id": "constructionen_1833/chapter_02/sec_16/de",
       "docname": "constructionen_1833/chapter_02/sec_16/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 16. Der Punkt der gleichen Potenzen dreier Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_16/de.html",
-      "description": "Betrachtet man in einer Ebene irgend drei Kreise M_1, M_2, M_3, deren Mittelpunkte nicht in einer Geraden liegen, so schneiden sich zwei ihrer Linien der gleichen Potenzen in einem Punkte q, welcher wegen gleicher Potenzen zu allen drei…",
+      "description": "Betrachtet man in einer Ebene irgend drei Kreise M_1, M_2, M_3, deren Mittelpunkte nicht in einer Geraden liegen, so haben je zwei derselben eine Linie der gleichen Potenzen; es seien N_3 Q_3, N_2 Q_2, N_1 Q_1 beziehlich die Linien der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 16. Der Punkt der gleichen Potenzen dreier Kreise"
@@ -1875,14 +1903,14 @@
     "constructionen_1833/chapter_02/sec_17/de": {
       "id": "constructionen_1833/chapter_02/sec_17/de",
       "docname": "constructionen_1833/chapter_02/sec_17/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 17. Von der gemeinschaftlichen Potenz und ihrer Construction",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_17/de.html",
-      "description": "B. Von der gemeinschaftlichen Potenz.",
+      "description": "Zieht man aus einem der beiden Aehnlichkeitspunkte zweier Kreise M, M_1 (Fig. 18), etwa aus dem äusseren Aehnlichkeitspunkte A, irgend eine die Kreise schneidende Gerade Ab_1, so sind von den vier Schneidepunkten zwei und zwei, nämlich a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_17/0051.g1.svg",
-      "image_alt": "Figur 18 — Gemeinschaftliche Potenz und Sekante rs am Aehnlichkeitspunkt A (§ 17)"
+      "image_alt": "Figur 18 — Zwei Kreise M, M_1, Aehnlichkeitspunkt A und schneidende Gerade Ab_1 (§ 17)"
     },
     "constructionen_1833/chapter_02/sec_17/index": {
       "id": "constructionen_1833/chapter_02/sec_17/index",
@@ -1920,6 +1948,20 @@
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/sec_17/0051.g1.svg",
       "image_alt": "Figure 18 — Common power and radical axis rs via center of similitude A (§ 17)"
     },
+    "constructionen_1833/chapter_02/summary": {
+      "id": "constructionen_1833/chapter_02/summary",
+      "docname": "constructionen_1833/chapter_02/summary",
+      "type": "summary",
+      "title": "Summary — Chapter II: Harmonic, Similitude & Power Properties of the Circle (§§ 10–17)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_02/summary.html",
+      "description": "Chapter II (folios 0027–0053, pp. 23–50 / [29]–[67], Figs. 12–18) develops the three pillars of Steiner’s synthetic circle theory needed to eliminate the compass: pole–polar harmonic involution (§ 10), centers and axes of similitude (§§…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Summary — Chapter II: Harmonic, Similitude & Power Properties of the Circle (§§ 10–17)",
+      "labels": [
+        "constructionen_1833-chapter_02-summary"
+      ]
+    },
     "constructionen_1833/chapter_03/index": {
       "id": "constructionen_1833/chapter_03/index",
       "docname": "constructionen_1833/chapter_03/index",
@@ -1930,19 +1972,19 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_01/0055.g1.svg",
-      "image_alt": "Figur 19 — Konstruktion der Parallelen mit dem Lineale allein am festen Hülfskreise M (§ 18, Aufgabe 1)"
+      "image_alt": "Figur 19 — Hülfskreis M und Construction einer Parallelen zu einer beliebigen Geraden ef (Erste Aufgabe)"
     },
     "constructionen_1833/chapter_03/problem_01/de": {
       "id": "constructionen_1833/chapter_03/problem_01/de",
       "docname": "constructionen_1833/chapter_03/problem_01/de",
-      "type": "section",
+      "type": "de",
       "title": "Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_01/de.html",
-      "description": "« Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen. »",
+      "description": "»Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_01/0055.g1.svg",
-      "image_alt": "Figur 19 — Konstruktion der Parallelen mit dem Lineale allein am festen Hülfskreise M (§ 18, Aufgabe 1)",
+      "image_alt": "Figur 19 — Hülfskreis M und Construction einer Parallelen zu einer beliebigen Geraden ef (Erste Aufgabe)",
       "labels": [
         "steiner-de-aufgabe-1"
       ]
@@ -1989,10 +2031,10 @@
     "constructionen_1833/chapter_03/problem_02/de": {
       "id": "constructionen_1833/chapter_03/problem_02/de",
       "docname": "constructionen_1833/chapter_03/problem_02/de",
-      "type": "section",
+      "type": "de",
       "title": "Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_02/de.html",
-      "description": "a) eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b) die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c) eine andere Strecke finden, welche zu der gegebenen irgend…",
+      "description": "»Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke",
@@ -2039,14 +2081,14 @@
     "constructionen_1833/chapter_03/problem_03/de": {
       "id": "constructionen_1833/chapter_03/problem_03/de",
       "docname": "constructionen_1833/chapter_03/problem_03/de",
-      "type": "section",
+      "type": "de",
       "title": "Dritte Aufgabe (§ 18, [71]–[75]): Senkrechte auf eine Gerade",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_03/de.html",
-      "description": "« Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen. »",
+      "description": "»Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_03/0057.g1.svg",
-      "image_alt": "Figur 20 — Konstruktion einer Senkrechten ar auf pq mittelst des festen Kreises M (§ 18, Dritte Aufgabe)",
+      "image_alt": "Figur 20 — Hülfskreis M und Construction einer Senkrechten mittelst harmonischer Eigenschaften (Dritte Aufgabe)",
       "labels": [
         "steiner-de-aufgabe-3"
       ]
@@ -2093,14 +2135,14 @@
     "constructionen_1833/chapter_03/problem_04/de": {
       "id": "constructionen_1833/chapter_03/problem_04/de",
       "docname": "constructionen_1833/chapter_03/problem_04/de",
-      "type": "section",
+      "type": "de",
       "title": "Vierte Aufgabe (§ 18, [75]): Einen gegebenen Winkel anzutragen",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_04/de.html",
-      "description": "« Durch einen gegebenen Punkt eine Gerade zu ziehen, die mit einer gegebenen Geraden einen Winkel einschliesst, welcher einem gegebenen Winkel gleich ist. »",
+      "description": "»Durch einen gegebenen Punkt eine Gerade zu ziehen, die mit einer gegebenen Geraden einen Winkel einschliesst, [75] welcher einem gegebenen Winkel gleich ist.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_04/0059.g1.svg",
-      "image_alt": "Figur 21 — Antragen und Halbieren eines Winkels AmC mittelst des festen Hülfskreises M (§ 18, Aufgaben 4–5)",
+      "image_alt": "Figur 21 — Hülfskreis M und Uebertragung des Winkels AmC an die Gerade EF (Vierte und Fünfte Aufgabe)",
       "labels": [
         "steiner-de-aufgabe-4-5"
       ]
@@ -2141,16 +2183,16 @@
       "description": "Mechanism: Parallel transport of both rays to center M via Problem 1, preserving central angles identically.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
-      "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_04/0059.g1.svg",
-      "image_alt": "Figure 21 — Copying and bisecting angle AmC using central diameters ab and cd of fixed circle M (§ 18, Problems 4–5)"
+      "image": "https://geometor.github.io/steiner/_static/figures/pappus_parallel_steiner.svg",
+      "image_alt": "Exact symbolic construction of Steiner parallel & angle transfer"
     },
     "constructionen_1833/chapter_03/problem_05/de": {
       "id": "constructionen_1833/chapter_03/problem_05/de",
       "docname": "constructionen_1833/chapter_03/problem_05/de",
-      "type": "section",
+      "type": "de",
       "title": "Fünfte Aufgabe (§ 18, [76]): Winkel halbieren und vervielfachen",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_05/de.html",
-      "description": "« Einen gegebenen Winkel a) zu hälften, oder b) beliebig oft zu vervielfachen. »",
+      "description": "»Einen gegebenen Winkel a) zu hälften, oder b) beliebig oft zu vervielfachen.« [76] Fall a. Es sei AmC (Fig. 21) der gegebene Winkel. — Ziehe die Durchmesser ab, cd den Schenkeln mA, mC des Winkels parallel, sodass Winkel aMc = AmC ist…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Fünfte Aufgabe (§ 18, [76]): Winkel halbieren und vervielfachen"
@@ -2191,14 +2233,14 @@
     "constructionen_1833/chapter_03/problem_06/de": {
       "id": "constructionen_1833/chapter_03/problem_06/de",
       "docname": "constructionen_1833/chapter_03/problem_06/de",
-      "type": "section",
+      "type": "de",
       "title": "Sechste Aufgabe (§ 18, [76]–[78]): Uebertragung einer gegebenen Strecke",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_06/de.html",
-      "description": "« An einen gegebenen Punkt eine Gerade zu legen, welche einer der Grösse und Lage nach gegebenen Geraden gleich ist. »",
+      "description": "»An einen gegebenen Punkt eine Gerade zu legen, welche einer der Grösse und Lage nach gegebenen Geraden gleich ist.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_06/0060.g1.svg",
-      "image_alt": "Figur 22 — Uebertragung einer Strecke M₁a₁ mittelst des Hülfskreises M und der Aehnlichkeitspunkte I₁, I₂ (§ 18, Sechste Aufgabe)",
+      "image_alt": "Figur 22 — Hülfskreis M und Uebertragung der Strecke M_1 a_1 an den Punkt M_2 (Sechste Aufgabe)",
       "labels": [
         "steiner-05-de",
         "steiner-de-aufgabe-6"
@@ -2253,14 +2295,14 @@
     "constructionen_1833/chapter_03/problem_07/de": {
       "id": "constructionen_1833/chapter_03/problem_07/de",
       "docname": "constructionen_1833/chapter_03/problem_07/de",
-      "type": "section",
+      "type": "de",
       "title": "Siebente Aufgabe (§ 18, [78]–[82]): Durchschnitt einer Geraden mit einem un-gezeichneten Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_07/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines der Grösse und Lage nach gegebenen Kreises (welcher aber nicht gezeichnet vorliegt) zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines [79] der Grösse und Lage nach gegebenen Kreises (welcher aber nicht gezeichnet vorliegt) zu finden.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_07/0062.g1.svg",
-      "image_alt": "Figur 23 — Durchschnitt einer Geraden g₁h₁ mit einem un-gezeichneten Kreise M₁ durch Homothetie auf M (§ 18, Siebente Aufgabe)",
+      "image_alt": "Figur 23 — Hülfskreis M und gegebener Kreis M_1 mit Gerade G_1 (Siebente Aufgabe)",
       "labels": [
         "steiner-de-aufgabe-7"
       ]
@@ -2307,14 +2349,14 @@
     "constructionen_1833/chapter_03/problem_08/de": {
       "id": "constructionen_1833/chapter_03/problem_08/de",
       "docname": "constructionen_1833/chapter_03/problem_08/de",
-      "type": "section",
+      "type": "de",
       "title": "Achte Aufgabe (§ 18, [82]–[85]): Durchschnitt zweier un-gezeichneten Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_08/de.html",
-      "description": "« Die gegenseitigen Durchschnittspunkte zweier gegebenen Kreise zu finden. »",
+      "description": "»Die gegenseitigen Durchschnittspunkte zweier gegebenen Kreise zu finden.«",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/problem_08/0065.g1.svg",
-      "image_alt": "Figur 18 (Wiederholung) — Linie der gleichen Potenzen rs mittelst gemeinschaftlicher Sekanten (§ 18, Achte Aufgabe)",
+      "image_alt": "Figur 18 (Wiederholung) — Zwei Kreise M, M_1 und gemeinschaftliche Secante rs (Achte Aufgabe)",
       "labels": [
         "steiner-de-aufgabe-8"
       ]
@@ -2361,10 +2403,10 @@
     "constructionen_1833/chapter_03/sec_18_intro/de": {
       "id": "constructionen_1833/chapter_03/sec_18_intro/de",
       "docname": "constructionen_1833/chapter_03/sec_18_intro/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 18. Lösung aller geometrischen Aufgaben mittelst des Lineals und Eines festen Hülfskreises",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/sec_18_intro/de.html",
-      "description": "Auflösung aller geometrischen Aufgaben mittelst des Lineals, wenn irgend ein fester Hülfskreis gegeben ist.",
+      "description": "Durch die in den beiden vorhergehenden Kapiteln enthaltenen Betrachtungen über Eigenschaften der Figuren sind wir nun in Stand gesetzt, dem eigentlichen Zwecke dieser Schrift, [68] nämlich der Forderung: »alle geometrischen Aufgaben nur…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 18. Lösung aller geometrischen Aufgaben mittelst des Lineals und Eines festen Hülfskreises",
@@ -2417,10 +2459,10 @@
     "constructionen_1833/chapter_03/sec_19/de": {
       "id": "constructionen_1833/chapter_03/sec_19/de",
       "docname": "constructionen_1833/chapter_03/sec_19/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 19. Schlussbemerkung: Warum der Mittelpunkt M unentbehrlich ist",
       "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/sec_19/de.html",
-      "description": "Schlussbemerkung (S. 63–65 / [86]–[89]):",
+      "description": "Dass nunmehr alle geometrischen Aufgaben, im engeren Sinne genommen, sich in der That durch Hülfe der vorhergehenden acht Aufgaben (§ 18) behandeln lassen, das heisst, dass ihre Auflösung in einer geringeren oder grösseren Zusammensetzung…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 19. Schlussbemerkung: Warum der Mittelpunkt M unentbehrlich ist",
@@ -2464,6 +2506,20 @@
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 19: Summary — Why Center M Cannot Be Reconstructed"
     },
+    "constructionen_1833/chapter_03/summary": {
+      "id": "constructionen_1833/chapter_03/summary",
+      "docname": "constructionen_1833/chapter_03/summary",
+      "type": "summary",
+      "title": "Summary — Chapter III: The Eight Fundamental Problems & Completeness (§§ 18–19)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/chapter_03/summary.html",
+      "description": "Chapter III (folios 0054–0069, pp. 50–65 / [68]–[89], Figs. 19–25) delivers the constructive proof of the Poncelet–Steiner theorem by executing eight sequential straightedge primitives using one fixed circle and its center M, followed in…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Summary — Chapter III: The Eight Fundamental Problems & Completeness (§§ 18–19)",
+      "labels": [
+        "constructionen_1833-chapter_03-summary"
+      ]
+    },
     "constructionen_1833/index": {
       "id": "constructionen_1833/index",
       "docname": "constructionen_1833/index",
@@ -2471,6 +2527,7 @@
       "title": "Geometrical Constructions",
       "url": "https://geometor.github.io/steiner/constructionen_1833/",
       "subtitle": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises (Berlin, 1833)",
+      "hero_kicker": "1833",
       "description": "The 1833 treatise demonstrating that every Euclidean construction can be performed using only a straightedge, given a single fixed circle and its center.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
@@ -2507,10 +2564,10 @@
     "constructionen_1833/overview/sec_01/de": {
       "id": "constructionen_1833/overview/sec_01/de",
       "docname": "constructionen_1833/overview/sec_01/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 1. Die Fundamental-Idee der Constructionen mit dem Lineal und einem festen Kreise",
       "url": "https://geometor.github.io/steiner/constructionen_1833/overview/sec_01/de.html",
-      "description": "Alle geometrischen Aufgaben der Elementar-Geometrie (welche sonst mittelst des Lineals und des Zirkels gelöst werden) lassen sich allein mittelst des Lineals lösen, sobald in der Ebene irgend ein fester Hülfskreis nebst seinem…",
+      "description": "von Jacob Steiner.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "§ 1. Die Fundamental-Idee der Constructionen mit dem Lineal und einem festen Kreise",
@@ -2557,10 +2614,10 @@
     "constructionen_1833/overview/sec_02/de": {
       "id": "constructionen_1833/overview/sec_02/de",
       "docname": "constructionen_1833/overview/sec_02/de",
-      "type": "section",
+      "type": "de",
       "title": "§ 2. Historischer Rückblick: Mascheroni, Poncelet, Lambert und Brianchon",
       "url": "https://geometor.github.io/steiner/constructionen_1833/overview/sec_02/de.html",
-      "description": "Schon Lorenzo Mascheroni hat in seiner Geometria del Compasso (Pavia 1797; deutsch von J. P. de Gruson, Berlin 1825, grueson-1825) bewiesen, dass alle geometrischen Aufgaben sich allein mittelst des Zirkels lösen lassen, ohne dass man des…",
+      "description": "Die Sätze und Eigenschaften der Figuren, auf welchen die Lösungen der vorgenannten Aufgaben (§ 1) beruhen, sind unter andern theils im ersten Theil der »Systematischen Entwickelung der Abhängigkeit geometrischer Gestalten von einander«…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image": "https://geometor.github.io/steiner/_static/figures/fig_mascheroni_steiner_duality.svg",
@@ -2608,6 +2665,35 @@
       "image": "https://geometor.github.io/steiner/_static/figures/fig_mascheroni_steiner_duality.svg",
       "image_alt": "Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry"
     },
+    "constructionen_1833/overview/summary": {
+      "id": "constructionen_1833/overview/summary",
+      "docname": "constructionen_1833/overview/summary",
+      "type": "summary",
+      "title": "Summary — Introductory Survey (§§ 1–2)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/overview/summary.html",
+      "description": "The Introductory Survey (folios 0007–0009, pp. 3–6 / [1]–[6]) frames Steiner’s minimal-instrument program: reducing every Euclidean compass-and-straightedge problem to eight elementary constructions executed with a straightedge alone once…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Summary — Introductory Survey (§§ 1–2)",
+      "labels": [
+        "constructionen_1833-overview-summary"
+      ]
+    },
+    "constructionen_1833/summary": {
+      "id": "constructionen_1833/summary",
+      "docname": "constructionen_1833/summary",
+      "type": "summary",
+      "title": "Summary — Geometrical Constructions (Steiner, 1833)",
+      "url": "https://geometor.github.io/steiner/constructionen_1833/summary.html",
+      "description": "Jakob Steiner’s 1833 Berlin treatise Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises (reissued in Ostwald’s Klassiker Nr. 60, ed. A. J. von Oettingen, Leipzig 1895) gives the first…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image": "https://geometor.github.io/steiner/_static/figures/fig_mascheroni_steiner_duality.svg",
+      "image_alt": "Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry",
+      "labels": [
+        "constructionen_1833-summary"
+      ]
+    },
     "constructionen_1833/title-de": {
       "id": "constructionen_1833/title-de",
       "docname": "constructionen_1833/title-de",
@@ -2618,8 +2704,7 @@
       "description": "„Alle geometrischen Aufgaben der Elementar-Geometrie lassen sich allein mittelst des Lineals lösen, sobald in der Ebene irgend ein fester Hülfskreis nebst seinem Mittelpunkte gezeichnet vorliegt.“ Jakob Steiner, Die geometrischen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
-      "image": "https://geometor.github.io/steiner/_static/figures/fig_mascheroni_steiner_duality.svg",
-      "image_alt": "Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
       "facets": {
         "author": "Jakob Steiner"
       },
@@ -2714,6 +2799,30 @@
         ]
       }
     },
+    "log/26.334-071000/index": {
+      "id": "log/26.334-071000/index",
+      "docname": "log/26.334-071000/index",
+      "type": "log",
+      "title": "Auditable Archival Folio Pipeline & 84-Folio German Compilation (v0.2.0)",
+      "url": "https://geometor.github.io/steiner/log/26.334-071000/",
+      "description": "Completed the auditable 4-layer archival folio pipeline for Jakob Steiner’s Die geometrischen Constructionen (1833; Ostwald’s Klassiker Nr. 60, 1895), visually transcribing all 84 content folios and compiling all 51 German de.rst leaves…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "Auditable Archival Folio Pipeline & 84-Folio German Compilation (v0.2.0)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.334-071000",
+        "tags": [
+          "folio-pipeline",
+          "steiner",
+          "codex",
+          "release"
+        ],
+        "categories": [
+          "curation"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -2746,6 +2855,17 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "geometor.steiner.app"
+    },
+    "modules/api/geometor/steiner/assemble/index": {
+      "id": "modules/api/geometor/steiner/assemble/index",
+      "docname": "modules/api/geometor/steiner/assemble/index",
+      "type": "article",
+      "title": "geometor.steiner.assemble",
+      "url": "https://geometor.github.io/steiner/modules/api/geometor/steiner/assemble/",
+      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
+      "image_alt": "geometor.steiner.assemble"
     },
     "modules/api/geometor/steiner/constructions/index": {
       "id": "modules/api/geometor/steiner/constructions/index",
@@ -3155,6 +3275,7 @@
     "cite-pappus-synagoge": "bibliography",
     "cite-grueson-1825": "bibliography",
     "connect": "connect",
+    "constructionen_1833-appendix-summary": "constructionen_1833/appendix/summary",
     "steiner-02-en": "constructionen_1833/chapter_01/index",
     "steiner-02-de": "constructionen_1833/chapter_01/index",
     "steiner-02-summary": "constructionen_1833/chapter_01/index",
@@ -3163,6 +3284,7 @@
     "steiner-en-s03": "constructionen_1833/chapter_01/sec_03/index",
     "steiner-de-s06": "constructionen_1833/chapter_01/sec_06/de",
     "steiner-en-s06": "constructionen_1833/chapter_01/sec_06/index",
+    "constructionen_1833-chapter_01-summary": "constructionen_1833/chapter_01/summary",
     "steiner-03-en": "constructionen_1833/chapter_02/index",
     "steiner-03-de": "constructionen_1833/chapter_02/index",
     "steiner-03-summary": "constructionen_1833/chapter_02/index",
@@ -3173,6 +3295,7 @@
     "steiner-en-s11": "constructionen_1833/chapter_02/sec_11/index",
     "steiner-de-s14": "constructionen_1833/chapter_02/sec_14/de",
     "steiner-en-s14": "constructionen_1833/chapter_02/sec_14/index",
+    "constructionen_1833-chapter_02-summary": "constructionen_1833/chapter_02/summary",
     "steiner-de-aufgabe-1": "constructionen_1833/chapter_03/problem_01/de",
     "steiner-en-aufgabe-1": "constructionen_1833/chapter_03/problem_01/index",
     "steiner-de-aufgabe-2": "constructionen_1833/chapter_03/problem_02/de",
@@ -3197,6 +3320,7 @@
     "steiner-04-summary": "constructionen_1833/chapter_03/sec_18_intro/summary",
     "steiner-de-schluss": "constructionen_1833/chapter_03/sec_19/de",
     "steiner-en-schluss": "constructionen_1833/chapter_03/sec_19/index",
+    "constructionen_1833-chapter_03-summary": "constructionen_1833/chapter_03/summary",
     "constructionen_1833-index": "constructionen_1833/index",
     "steiner-01-en": "constructionen_1833/overview/index",
     "steiner-01-de": "constructionen_1833/overview/index",
@@ -3206,6 +3330,8 @@
     "steiner-en-s01": "constructionen_1833/overview/sec_01/index",
     "steiner-de-s02": "constructionen_1833/overview/sec_02/de",
     "steiner-en-s02": "constructionen_1833/overview/sec_02/index",
+    "constructionen_1833-overview-summary": "constructionen_1833/overview/summary",
+    "constructionen_1833-summary": "constructionen_1833/summary",
     "constructionen_1833-title-de": "constructionen_1833/title-de",
     "glossary": "glossary",
     "term-fester-huelfskreis": "glossary",

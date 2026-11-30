@@ -37,6 +37,18 @@ Six fundamental laws follow (I–VI):
 * **III–IV.** Intersections correspond to intersections, and parallel lines correspond to parallel lines.
 * **V–VI.** Any polygon :g:`abc <0033.g1:< a b c >>` or circle corresponds to a similar and similarly situated polygon :g:`a_1 b_1 c_1 <0033.g1:< a1 b1 c1 >>` or circle. Two figures have an *external* center of similitude :math:`A` when corresponding points lie on the same side of the center, and an *internal* center :math:`I` when they lie on opposite sides.
 
+.. folio:: 0033
+   :page: 29
+
+.. folio:: 0034
+   :page: 30
+
+.. folio:: 0035
+   :page: 31
+
+.. folio:: 0036
+   :page: 32
+
 .. toctree::
    :hidden:
 

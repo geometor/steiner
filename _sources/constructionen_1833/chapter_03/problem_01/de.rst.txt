@@ -1,35 +1,47 @@
+:type: de
 :layout: book
 :canonical_id: Prob. 1
-:breadcrumb_title: Prob. 1 (DE)
 :order: 2
 :folio: 0054
+:breadcrumb_title: Prob. 1 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt
 
 .. _steiner-de-aufgabe-1:
 
-.. folio:: 0054
-   :page: 50
-
 Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt
 =======================================================================
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Ostwald's Klassiker Nr. 60, 1895)
+.. folio:: 0054
+   :page: p. 50
 
-« *Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen.* »
+Erste Aufgabe.
+^^^^^^^^^^^^^^
+
+»Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen
+
+*a.* Wenn die gegebene Gerade durch den Mittelpunkt des Hülfskreises geht, wie etwa :math:`aMb` (Fig. 19). — In diesem Falle [69] hat man in der Geraden unmittelbar drei Punkte, nämlich die zwei Punkte :math:`a` und :math:`b`, in welchen sie den Kreis schneidet, und den Mittelpunkt :math:`M` des letztern, wovon der eine, nämlich :math:`M`, in der Mitte zwischen den zwei übrigen liegt, sodass durch deren Hülfe sofort, nach (§ 6, I.), durch jeden beliebigen Punkt mit :math:`ab` eine Parallele gezogen werden kann.
+
+.. folio:: 0055
+   :page: p. 51
+
+*b.* Wenn die gegebene Gerade den Hülfskreis schneidet, aber nicht durch seinen Mittelpunkt geht, wie etwa :math:`cd`. — Ziehe aus den Schneidepunkten :math:`c`, :math:`d` durch den Mittelpunkt :math:`M` des Kreises die Durchmesser :math:`cMc_1`, :math:`dMd_1`, so bestimmen deren andere Endpunkte :math:`c_1`, :math:`d_1` eine Sehne :math:`c_1 d_1`, welche mit der gegebenen :math:`cd` parallel ist, und durch deren Hülfe also sofort der Aufgabe genügt werden kann (§ 6, III.).
+
+*c.* Wenn die gegebene Gerade beliebige Lage hat, wie etwa die Gerade :math:`ef`. — 1. Ziehe aus einem willkürlichen Punkte der gegebenen Geraden, etwa aus :math:`g`, den Durchmesser :math:`abg`, lege durch einen beliebigen Punkt :math:`c` der Kreislinie die Sehne :math:`cde` mit :math:`ab` parallel (*a.*), ziehe sofort die Durchmesser :math:`cMc_1`, :math:`dMd_1`, und durch ihre Endpunkte :math:`c_1`, :math:`d_1` die Gerade :math:`d_1 c_1 f`, so hat man in der gegebenen Geraden drei Punkte :math:`e`, :math:`g`, :math:`f`, wovon offenbar der eine, :math:`g`, gleich weit von den zwei übrigen entfernt ist, sodass man sofort durch jeden beliebigen Punkt mit dieser Geraden eine Parallele ziehen kann (§ 6, I.). — Oder 2. Ziehe aus zwei beliebigen Punkten :math:`h`, :math:`i` der gegebenen Geraden die Durchmesser :math:`hc_1 c`, [70] :math:`idd_1`, und durch deren Endpunkte die parallelen Sehnen :math:`cde`, :math:`d_1 c_1 f`, die der Geraden in den Punkten :math:`e`, :math:`f` begegnen; aus diesen Punkten ziehe ferner die Durchmesser :math:`eMe_1`, :math:`fMf_1`, welche jene Sehnen in :math:`e_1`, :math:`f_1` schneiden, so wird die Gerade :math:`e_1 f_1` der gegebenen Geraden :math:`ef` parallel sein, und man kann sofort durch jeden beliebigen Punkt mit der letzteren eine Parallele legen (§ 6, III.).
 
 .. picture:: 0055.g1.svg
-   :alt: Figur 19 — Konstruktion der Parallelen mit dem Lineale allein am festen Hülfskreise M (§ 18, Aufgabe 1)
-   :caption: Fig. 19 — Fester Kreis M, Durchmesser ab, gegebene Gerade ef, Hülfssehnen cd, c₁d₁ und Parallele hi (§ 18, Erste Aufgabe)
+   :alt: Figur 19 — Hülfskreis M und Construction einer Parallelen zu einer beliebigen Geraden ef (Erste Aufgabe)
+   :caption: Fig. 19 — Parallele zu einer gegebenen Geraden mittelst des Hülfskreises M (Erste Aufgabe)
 
 .. collapse:: Archival Plate — Folio 0055, Fig. 19 (1895, S. 51)
 
    .. picture:: 0055.g1.png
-      :alt: Archivalischer Scan von Fig. 19 aus Ostwalds Klassiker Nr. 60 (S. 51)
+      :alt: Archivalischer Scan von Fig. 19 (Ostwalds Klassiker Nr. 60, S. 51)
 
-**Fall a: Wenn die gegebene Gerade durch den Mittelpunkt** :math:`M` **geht.**
-  Die gegebene Gerade schneidet den festen Hülfskreis in den Endpunkten eines Durchmessers :g:`a, b <0055.g1:/ a b />`, dessen Mittelpunkt :g:`M <0055.g1:M>` bekannt ist. Nach der Construction im Ersten Kapitel (§ 6) liefert das :term:`vollständige Viereck <vollstaendiges-viereck>` sofort die gesuchte Parallele in genau **6 geraden Linien** (:math:`11R_1 + 6R_2, S = 17, E = 11`).
+Anmerkung. 1) Der dritte Fall (*c.*) ist allgemein, er umfasst auch die beiden vorhergehenden Fälle, sowie auch den besonderen Fall, wo die gegebene Gerade den Kreis berührt.
 
-**Fall b: Wenn die gegebene Gerade** :g:`ef <0055.g1:/ e f />` **nicht durch** :math:`M` **geht.**
-  Man zieht einen Durchmesser :g:`ab <0055.g1:/ a b />`, der die gegebene Gerade in :g:`g <0055.g1:g>` trifft (Fig. 19), legt durch die Gegenpunkte mittelst des Mittelpunktes :g:`M <0055.g1:M>` die symmetrischen Sehnen :g:`cd <0055.g1:/ c d />` und :g:`c_1 d_1 <0055.g1:/ c1 d1 />`, überträgt damit die Richtung von :g:`ef <0055.g1:/ e f />` auf einen parallelen Durchmesser durch :math:`M` und gewinnt die Parallele :g:`hi <0055.g1:/ h i />` nach Fall a.
+.. folio:: 0056
+   :page: p. 52
+
+2\) Sollten mit mehreren gegebenen Geraden durch gegebene Punkte Parallele gezogen werden, so würde man am zweckmässigsten verfahren, wenn man irgend einen Durchmesser :math:`ab`, und sofort zwei gleichweit von ihm abstehende und mit ihm parallele Sehnen :math:`cd`, :math:`c_1 d_1` zöge, weil alsdann diese drei Parallelen offenbar in jeder Geraden (mit welcher sie nicht etwa zufällig parallel wären) drei Punkte, wie etwa :math:`e`, :math:`g` und :math:`f`, bestimmten, wovon der eine, :math:`g`, in der Mitte zwischen den zwei übrigen läge.

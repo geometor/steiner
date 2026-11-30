@@ -36,6 +36,15 @@ II. Consequently, for any two secants through :g:`A <0051.g1:A>`, the four point
 
 This allows the radical axis of two circles to be constructed **with straightedge alone** from their centers of similitude and a few secant chords—without drawing any auxiliary circle!
 
+.. folio:: 0052
+   :page: 48
+
+.. folio:: 0053
+   :page: 49
+
+.. folio:: 0054
+   :page: 50
+
 .. toctree::
    :hidden:
 

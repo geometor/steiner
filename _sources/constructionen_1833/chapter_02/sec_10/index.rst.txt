@@ -40,8 +40,20 @@ Because the polar relation is purely harmonic, the straightedge alone constructs
 
 If :g:`P <0027.g1:P>` lies outside the circle, its polar :g:`pq <0027.g1:/ p q />` cuts the circumference in the exact points of contact :g:`p, q <0027.g1:p>` of the two tangents :g:`dp, dq <0027.g1:/ d p />` from :g:`P`—allowing tangents to any drawn circle to be constructed with a straightedge alone in :math:`16R_1 + 9R_2` (:math:`S = 25`, zero circles)!
 
-.. picture:: /_static/figures/pappus_steiner.svg
-   :alt: The Six Pappus Lines and Two Steiner Star Points (S+, S-)
+.. folio:: 0028
+   :page: 24
+
+.. folio:: 0029
+   :page: 25
+
+.. folio:: 0030
+   :page: 26
+
+.. folio:: 0031
+   :page: 27
+
+.. folio:: 0032
+   :page: 28
 
 .. toctree::
    :hidden:

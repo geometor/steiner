@@ -14,3 +14,6 @@ Fourth Problem: Summary — Angle Copy via Central Diameters
 
 * **Mechanism**: Parallel transport of both rays to center :math:`M` via Problem 1, preserving central angles identically.
 * **Geometrographic Cost**: :math:`14R_1 + 8R_2` (:math:`S = 22, E = 14, N_C = 0`).
+
+.. picture:: /_static/figures/pappus_parallel_steiner.svg
+   :alt: Exact symbolic construction of Steiner parallel & angle transfer

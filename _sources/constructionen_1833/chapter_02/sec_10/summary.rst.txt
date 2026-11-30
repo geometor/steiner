@@ -32,3 +32,6 @@
      - Polar intersection points with circle
      - :math:`16R_1 + 9R_2`
      - :math:`S = 25, E = 16`
+
+.. picture:: /_static/figures/pappus_steiner.svg
+   :alt: The Six Pappus Lines and Two Steiner Star Points (S+, S-)

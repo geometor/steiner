@@ -1,26 +1,33 @@
+:type: de
 :layout: book
 :canonical_id: § 2
-:breadcrumb_title: § 2 (DE)
 :order: 2
 :folio: 0009
+:breadcrumb_title: § 2 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 2. Historischer Rückblick: Mascheroni, Poncelet, Lambert und Brianchon
 
 .. _steiner-de-s02:
 
-.. folio:: 0009
-   :page: 5
-
 § 2. Historischer Rückblick: Mascheroni, Poncelet, Lambert und Brianchon
 ========================================================================
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Ostwald's Klassiker Nr. 60, 1895)
+.. folio:: 0009
+   :page: p. 5
 
-Schon :person:`Lorenzo Mascheroni <mascheroni>` hat in seiner *Geometria del Compasso* (Pavia 1797; deutsch von :person:`J. P. de Gruson <grueson>`, Berlin 1825, :cite:`grueson-1825`) bewiesen, dass alle geometrischen Aufgaben sich allein mittelst des Zirkels lösen lassen, ohne dass man des Lineals bedürfe.
+§ 2.
+----
 
-Umgekehrt hat :person:`Jean-Victor Poncelet <poncelet>` in seinem *Traité des propriétés projectives des figures* (Paris 1822, Nr. 353 ff., :cite:`poncelet-1822`) die Bemerkung gemacht, dass, wenn in der Zeichenebene ein Kreis nebst seinem Mittelpunkte ein für allemal gezeichnet vorliegt, alle geometrischen Aufgaben allein mit dem Lineale gelöst werden können.
+Die Sätze und Eigenschaften der Figuren, auf welchen die Lösungen der vorgenannten Aufgaben (§ 1) beruhen, sind unter andern theils im ersten Theil der »Systematischen Entwickelung der Abhängigkeit geometrischer Gestalten von einander« und theils in der Abhandlung »Einige geometrische Betrachtungen« Journal für Mathematik, Bd. I. S. 161 enthalten, so dass also, mit Beziehung auf dieselben, die vorgelegten Aufgaben auf einem Raume von wenig Seiten erledigt werden könnten. Allein da das gegenwärtige Werkchen leicht in Vieler Hände [5] kommen kann, welche jene Schriften nicht besitzen, so hielt ich es für zweckmässig, jene Sätze und Eigenschaften hier kurz zu wiederholen, wobei ich mich bemühte, sie so elementar als möglich darzustellen. Diesem gemäss besteht die gegenwärtige Arbeit aus drei Kapiteln, die folgenden Inhalts sind:
 
-Auch :person:`Johann Heinrich Lambert <lambert>` in seiner *Freien Perspective* (Zürich 1759, :cite:`lambert-1759`) und :person:`Charles Julien Brianchon <brianchon>` in den *Applications de la théorie des transversales* (Paris 1817, :cite:`brianchon-1817`) haben bereits einzelne Konstruktionen allein mit dem Lineale ausgeführt.
+Erstes Kapitel. Einige Eigenschaften geradliniger Figuren, in Rücksicht auf Transversalen, harmonische Strahlen und Punkte; Constructionen mittelst des Lineals allein, unter bestimmten Voraussetzungen, d. h., wenn entweder parallele oder in gegebenem Verhältniss getheilte Gerade gegeben sind, so lassen sich andere der Grösse und Lage nach gegebene Gerade beliebig vervielfachen und theilen, und andere Parallele ziehen, so wie auch rechte Winkel hälften und beliebige gegebene Winkel vervielfachen).
 
-Die vorliegende Schrift liefert die vollständige, systematische und elementare Ausführung dieses Gegenstandes für den Unterricht an höheren Bildungsanstalten und zur praktischen Benutzung, in drei Kapiteln nebst einem Anhange über Kegelschnitte.
+.. folio:: 0010
+   :page: p. 6
+
+Zweites Kapitel. Vom Kreise. I. Harmonische Eigenschaften des Kreises. II. Von den Aehnlichkeitspunkten (oder Projectionspunkten) zweier und mehrerer Kreise. III. Von der Potenz bei Kreisen: A. Ort der gleichen Potenzen; B. gemeinschaftliche Potenz, in Beziehung auf die Aehnlichkeitspunkte.
+
+Drittes Kapitel. Lösung aller geometrischen Aufgaben mittelst des Lineals, wenn irgend ein fester Hülfskreis gegeben ist, enthaltend die obigen acht Aufgaben (§ 1, a bis h). Schlussbemerkung.
+
+Ausserdem werden in einem Anhange noch einige [6] wesentliche Aufgaben über Kegelschnitte aufgestellt, welche als zweckmässige Beispiele der Anwendung der gegenwärtigen Methode dienen sollen.
