@@ -1,0 +1,20 @@
+:type: reference
+:author: Georg Mohr
+:year: 1672
+:edition_year: 1928
+:citation_key: mohr_1672
+:description: Georg Mohr (1672) — Euclides Danicus, Bestaende udi Too Deele Parts I–II, 36 pp. (republished with German translation by J. Hjelmslev, Copenhagen: Høst & Søn, 1928). Jacob van Velsen, Amsterdam. Earliest…
+
+.. _cite-mohr-1672:
+
+Euclides Danicus, Bestaende udi Too Deele
+=========================================
+
+**Georg Mohr** (1672) — *Euclides Danicus, Bestaende udi Too Deele*
+   Parts I–II, 36 pp. (republished with German translation by J. Hjelmslev, Copenhagen: Høst & Søn, 1928). Jacob van Velsen, Amsterdam.
+
+   Earliest demonstration of compass-only constructibility, anticipating Mascheroni by 125 years.
+
+.. citation-formats::
+
+.. backlinks::

@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Jakob Steiner, Lorenzo Mascheroni, Jean-Victor Poncelet, and cited geometers
-      * :doc:`Bibliography <bibliography>` — Primary 1833 Dümmler and 1895 Ostwald's Klassiker editions
+      * :doc:`Bibliography </bibliography/index>` — Primary 1833 Dümmler and 1895 Ostwald's Klassiker editions
       * :doc:`Glossary <glossary>` — Bilingual German/English terms of harmonic conjugates, similitude, and polarity
 
    .. container:: home-col
@@ -71,7 +71,7 @@ Reference & Project
 
    constructionen_1833/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
