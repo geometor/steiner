@@ -11,7 +11,8 @@
         485,
         492
       ],
-      "unit": "chapter_01/sec_03"
+      "unit": "chapter_01/sec_03",
+      "publish_png": false
     }
   ]
 }

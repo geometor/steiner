@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 10
 :order: 11
 :folio: 0077
+:folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
-
-.. folio:: 0077
-   :page: 73
 
 Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
 ====================================================================

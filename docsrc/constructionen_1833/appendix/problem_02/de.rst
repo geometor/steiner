@@ -3,6 +3,7 @@
 :canonical_id: Prob. 2
 :order: 3
 :folio: 0072
+:folios: 0072
 :breadcrumb_title: Prob. 2 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte
 ===============================================================
-
-.. folio:: 0072
-   :page: p. 68
 
 Aufgabe 2.
 ----------

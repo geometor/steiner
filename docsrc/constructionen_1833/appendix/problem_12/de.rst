@@ -3,6 +3,7 @@
 :canonical_id: Prob. 12
 :order: 13
 :folio: 0077
+:folios: 0077
 :breadcrumb_title: Prob. 12 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente
 ========================================================================
-
-.. folio:: 0077
-   :page: p. 73
 
 Aufgabe 12.
 -----------

@@ -3,14 +3,12 @@
 :breadcrumb_title: § 6
 :order: 4
 :folio: 0015
+:folios: 0015, 0016, 0017, 0018, 0019
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 6: Constructions with Given Parallels or Bisected Segments
 
 .. _steiner-en-s06:
-
-.. folio:: 0015
-   :page: 11
 
 § 6: Constructions with Given Parallels or Bisected Segments
 ============================================================
@@ -27,9 +25,6 @@ When, in Task I (§ 5), the three collinear points :g:`G, D, F <0016.g1:G>` sati
 
 .. collapse:: Archival Plate — Folio 0016, Fig. 3 (1895, p. 12)
 
-   .. picture:: 0016.g1.png
-      :alt: Archival scan of Fig. 3 from Ostwald's Klassiker Nr. 60 (p. 12)
-
 From this single observation follow four fundamental affine constructions:
 
 * **I. Parallel from a Bisected Segment**: Given :g:`G, D, F <0016.g1:D>` with :eq:`GD = DF <0016.g1:/ F D / = 0016.g1:/ D G />`, draw :g:`GH, FH <0016.g1:/ F H />`, pick :g:`A <0016.g1:A>` on :g:`GH`, draw :g:`AD <0016.g1:/ A D />` and :g:`AF <0016.g1:/ A F />`; through :g:`C = FH \cap AD <0016.g1:C>` draw :g:`GCI <0016.g1:/ G I />` meeting :g:`AF` at :g:`I <0016.g1:I>`. Then :g:`HI <0016.g1:/ I H />` is parallel to :g:`GF <0016.g1:/ F G />`.
@@ -43,29 +38,11 @@ From this single observation follow four fundamental affine constructions:
 
 .. collapse:: Archival Plate — Folio 0017, Fig. 4 (1895, p. 13)
 
-   .. picture:: 0017.g1.png
-      :alt: Archival scan of Fig. 4 from Ostwald's Klassiker Nr. 60 (p. 13)
-
 .. picture:: 0019.g1.svg
    :alt: Figure 5 — Harmonic subdivision 1/2, 1/3, 1/4, 1/5 of CB (§ 6, IV)
    :caption: Fig. 5 — Harmonic subdivision producing 1/2, 1/3, 1/4, 1/5 of segment CB (§ 6, IV)
 
 .. collapse:: Archival Plate — Folio 0019, Fig. 5 (1895, p. 15)
-
-   .. picture:: 0019.g1.png
-      :alt: Archival scan of Fig. 5 from Ostwald's Klassiker Nr. 60 (p. 15)
-
-.. folio:: 0016
-   :page: 12
-
-.. folio:: 0017
-   :page: 13
-
-.. folio:: 0018
-   :page: 14
-
-.. folio:: 0019
-   :page: 15
 
 .. toctree::
    :hidden:

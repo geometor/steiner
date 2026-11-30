@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.1 (2026-11-30)
+------------------
+
+- **changed**: Adopted ``photon-platform/publish`` ``v0.9.0``–``v0.10.0`` across all 26 geometric construction diagram manifests and ``src/geometor/steiner/assemble.py``: replaced all 26 routine diagram PNGs in ``docsrc/constructionen_1833/`` with calibrated ``.euclid-graphic`` ``.g*.svg`` vectors (preserving original archival crops untouched in ``resources/``), removed inline ``.. folio::`` body milestones for unbroken reading prose, and moved all source-folio links into ``:folios:`` frontmatter for the bottom navigation bar.
+
 0.2.0 (2026-11-30)
 ------------------
 

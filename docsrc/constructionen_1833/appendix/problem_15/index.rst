@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 15
 :order: 16
 :folio: 0078
+:folios: 0078
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 15: Tangents from Point to Conic from 3 Tangents + 2 Contact Points
-
-.. folio:: 0078
-   :page: 74
 
 Appendix Problem 15: Tangents from Point to Conic from 3 Tangents + 2 Contact Points
 ====================================================================================

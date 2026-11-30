@@ -3,14 +3,12 @@
 :breadcrumb_title: Prob. 8
 :order: 9
 :folio: 0064
+:folios: 0064, 0065, 0066, 0067
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Eighth Problem (§ 18, [82]–[85]): Intersecting Two Un-Drawn Circles
 
 .. _steiner-en-aufgabe-8:
-
-.. folio:: 0064
-   :page: 60
 
 Eighth Problem (§ 18, [82]–[85]): Intersecting Two Un-Drawn Circles
 ===================================================================
@@ -25,17 +23,11 @@ Eighth Problem (§ 18, [82]–[85]): Intersecting Two Un-Drawn Circles
 
 .. collapse:: Archival Plate — Folio 0065, Fig. 18 Repeat (1895, p. 61)
 
-   .. picture:: 0065.g1.png
-      :alt: Archival scan of Fig. 18 Repeat from Ostwald's Klassiker Nr. 60 (p. 61)
-
 .. picture:: 0066.g1.svg
    :alt: Figure 24 — Radical axis rs of two un-drawn circles M₁ and M₂ via fixed circle M (§ 18, Problem 8)
    :caption: Fig. 24 — Fixed circle M mediating between virtual circles (M₁, a₁) and (M₂, c₂) to yield radical axis rs (§ 18, Problem 8)
 
 .. collapse:: Archival Plate — Folio 0066, Fig. 24 (1895, p. 62)
-
-   .. picture:: 0066.g1.png
-      :alt: Archival scan of Fig. 24 from Ostwald's Klassiker Nr. 60 (p. 62)
 
 Neither circle is drawn on the paper; each is specified solely by its center and a radius segment, :g:`(M_1, a_1) <0066.g1:( M1 a1 )>` and :g:`(M_2, c_2) <0066.g1:( M2 c2 )>`.
 
@@ -44,15 +36,6 @@ Neither circle is drawn on the paper; each is specified solely by its center and
 3. But this is precisely the **Seventh Problem**!
 
 This concludes the constructive proof that **every Euclidean ruler-and-compass construction can be executed with the straightedge alone given a single fixed circle and its center** :math:`M`.
-
-.. folio:: 0065
-   :page: 61
-
-.. folio:: 0066
-   :page: 62
-
-.. folio:: 0067
-   :page: 63
 
 .. toctree::
    :hidden:

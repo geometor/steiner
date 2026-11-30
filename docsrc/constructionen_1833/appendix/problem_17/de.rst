@@ -3,6 +3,7 @@
 :canonical_id: Prob. 17
 :order: 18
 :folio: 0079
+:folios: 0079
 :breadcrumb_title: Prob. 17 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 17: Gemeinschaftliche Tangenten und Punkte (2 gemeinsame Tangenten)
 ==================================================================================
-
-.. folio:: 0079
-   :page: p. 75
 
 [104] Aufgabe 17.
 -----------------

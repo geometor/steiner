@@ -3,6 +3,7 @@
 :canonical_id: Prob. 4
 :order: 5
 :folio: 0073
+:folios: 0073, 0074
 :breadcrumb_title: Prob. 4 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,18 +12,12 @@
 Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente
 =====================================================================
 
-.. folio:: 0073
-   :page: p. 69
-
 Aufgabe 4.
 ----------
 
 »Wenn von einem Kegelschnitte vier Punkte und eine Tangente gegeben sind, so soll man den Punkt finden, in welchem die letztere vom Kegelschnitte berührt wird.«
 
 I. Es heisse die gegebene Gerade :math:`A`, und die vier gegebenen Punkte :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}, \mathfrak{D}`. Man ziehe durch diese Punkte drei Paar Gerade, nämlich :math:`\mathfrak{AB}` und :math:`\mathfrak{CD}`, :math:`\mathfrak{AC}` und :math:`\mathfrak{BD}`, :math:`\mathfrak{AD}` und :math:`\mathfrak{BC}`, nenne die Punkte, in welchen sie der Geraden :math:`A` begegnen, beziehlich :math:`\mathfrak{a}` und :math:`\alpha`, :math:`\mathfrak{b}` und :math:`\beta`, :math:`\mathfrak{c}` und :math:`\gamma`, und suche sofort, auf dieselbe Weise, wie bei den vorhergehenden Aufgaben, in der Geraden :math:`A` die Punkte :math:`\mathfrak{r}` und :math:`\mathfrak{s}`, so wird jeder von diesen der vorgelegten Aufgabe genügen, sodass es also im Allgemeinen zwei Kegelschnitte giebt, von denen jeder [96] durch die vier gegebenen Punkte geht und die gegebene Gerade berührt. Die Merkmale, woran man erkennt, ob die Aufgabe in der That zwei, oder nur eine, oder gar keine Auflösung zulässt (d. h., ob 2, oder nur 1, oder kein
-
-.. folio:: 0074
-   :page: p. 70
 
 Kegelschnitt möglich sei), sind die nämlichen wie bei den vorhergehenden Aufgaben.
 

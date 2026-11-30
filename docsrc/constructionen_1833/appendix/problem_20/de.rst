@@ -3,6 +3,7 @@
 :canonical_id: Prob. 20
 :order: 21
 :folio: 0080
+:folios: 0080
 :breadcrumb_title: Prob. 20 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)
 =====================================================================================
-
-.. folio:: 0080
-   :page: p. 76
 
 Aufgabe 20.
 -----------

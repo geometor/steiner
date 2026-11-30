@@ -3,14 +3,12 @@
 :breadcrumb_title: Prob. 3
 :order: 4
 :folio: 0056
+:folios: 0056, 0057, 0058, 0059
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
 
 .. _steiner-en-aufgabe-3:
-
-.. folio:: 0056
-   :page: 52
 
 Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
 ============================================================================
@@ -25,9 +23,6 @@ Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
 
 .. collapse:: Archival Plate — Folio 0057, Fig. 20 (1895, p. 53)
 
-   .. picture:: 0057.g1.png
-      :alt: Archival scan of Fig. 20 from Ostwald's Klassiker Nr. 60 (p. 53)
-
 **Solution A (Via** :term:`Thales' Theorem <satz-des-thales>`):
   Draw diameter :g:`ab <0057.g1:/ a b />` of fixed circle :g:`M <0057.g1:M>` parallel to the given line :g:`pq <0057.g1:/ p q />` (or take :g:`ab <0057.g1:/ a b />` perpendicular to :g:`pq <0057.g1:/ p q />` as in Fig. 20 via a chord pair :g:`ad <0057.g1:/ a d />` and :g:`bd <0057.g1:/ b d />`). For any point :g:`c <0057.g1:c>` on the circumference of :math:`\Omega`, Thales' theorem guarantees :math:`\angle acb = 90^\circ`. Drawing through the given point a line parallel to the right-angle leg (by Problem 1) yields the required perpendicular.
 
@@ -37,15 +32,6 @@ Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
   .. math::
 
      \mathrm{Op.}_{\text{Perpendicular}} : 10R_1 + 5R_2, \qquad S = 15, \quad E = 10, \quad N_{\text{circles}} = 0.
-
-.. folio:: 0057
-   :page: 53
-
-.. folio:: 0058
-   :page: 54
-
-.. folio:: 0059
-   :page: 55
 
 .. toctree::
    :hidden:

@@ -11,7 +11,8 @@
         890,
         630
       ],
-      "unit": "appendix/problem_22"
+      "unit": "appendix/problem_22",
+      "publish_png": false
     }
   ]
 }

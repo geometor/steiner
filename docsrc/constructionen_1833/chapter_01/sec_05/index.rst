@@ -3,12 +3,10 @@
 :breadcrumb_title: § 5
 :order: 3
 :folio: 0013
+:folios: 0013, 0014, 0015
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 5: Straightedge Construction of the Fourth Harmonic Point
-
-.. folio:: 0013
-   :page: 9
 
 § 5: Straightedge Construction of the Fourth Harmonic Point
 ===========================================================
@@ -25,12 +23,6 @@ II. **Fourth Harmonic Ray**: *Given three concurrent rays* :math:`a, b, c`, *to 
 III–IV. **Right Angles and Angle Bisectors**: *Given a right angle and one ray, to double the angle (construct the harmonic ray perpendicular to the arm); conversely, given three rays making two equal angles, to find the perpendicular harmonic fourth ray.*
 
 V–VI. **Collinear Line Through an Inaccessible Intersection**: *Through a given point* :math:`B`, *to draw with the straightedge alone a line concurrent with two given lines whose intersection point* :math:`F` *is inaccessible due to obstacles.* (Compare *Abhäng. geom. Gestalten*, Vol. I, p. 77, :cite:`steiner-1832`.)
-
-.. folio:: 0014
-   :page: 10
-
-.. folio:: 0015
-   :page: 11
 
 .. toctree::
    :hidden:

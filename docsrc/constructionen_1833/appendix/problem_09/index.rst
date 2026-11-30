@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 9
 :order: 10
 :folio: 0076
+:folios: 0076
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 9: Tangents from Point to Conic from 4 Tangents & 1 Point
-
-.. folio:: 0076
-   :page: 72
 
 Appendix Problem 9: Tangents from Point to Conic from 4 Tangents & 1 Point
 ==========================================================================

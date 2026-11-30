@@ -3,6 +3,7 @@
 :canonical_id: Prob. 18
 :order: 19
 :folio: 0080
+:folios: 0080
 :breadcrumb_title: Prob. 18 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 18: Zwei Kegelschnitte aus 2 gemeinsamen Punkten und je 3 Tangenten
 ==================================================================================
-
-.. folio:: 0080
-   :page: p. 76
 
 Aufgabe 18.
 -----------

@@ -3,6 +3,7 @@
 :canonical_id: Prob. 15
 :order: 16
 :folio: 0078
+:folios: 0078
 :breadcrumb_title: Prob. 15 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten
 ====================================================================
-
-.. folio:: 0078
-   :page: p. 74
 
 Aufgabe 15.
 -----------

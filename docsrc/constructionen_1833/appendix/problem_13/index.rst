@@ -3,12 +3,10 @@
 :breadcrumb_title: Prob. 13
 :order: 14
 :folio: 0077
+:folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
-
-.. folio:: 0077
-   :page: 73
 
 Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
 ===================================================================================

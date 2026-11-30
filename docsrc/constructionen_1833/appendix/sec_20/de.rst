@@ -3,6 +3,7 @@
 :canonical_id: § 20
 :order: 1
 :folio: 0070
+:folios: 0070
 :breadcrumb_title: § 20 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 § 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte
 ===============================================================
-
-.. folio:: 0070
-   :page: p. 66
 
 Anhang.
 =======

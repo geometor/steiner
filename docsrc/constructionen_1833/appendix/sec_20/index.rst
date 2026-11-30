@@ -3,12 +3,10 @@
 :breadcrumb_title: § 20
 :order: 1
 :folio: 0070
+:folios: 0070
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 20: Appendix — Miscellaneous Constructions & Projective Double Points
-
-.. folio:: 0070
-   :page: 66
 
 § 20: Appendix — Miscellaneous Constructions & Projective Double Points
 =======================================================================

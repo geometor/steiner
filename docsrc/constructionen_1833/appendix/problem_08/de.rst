@@ -3,6 +3,7 @@
 :canonical_id: Prob. 8
 :order: 9
 :folio: 0076
+:folios: 0076
 :breadcrumb_title: Prob. 8 (DE)
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -10,9 +11,6 @@
 
 Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente
 ==============================================================================
-
-.. folio:: 0076
-   :page: p. 72
 
 Aufgabe 8.
 ----------
