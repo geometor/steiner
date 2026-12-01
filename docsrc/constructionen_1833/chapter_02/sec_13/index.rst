@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 13: The Four Axes of Similitude of Three Circles
+:excerpt: Proves Monge's theorem on the four axes of similitude of three circles, showing that the six pairwise centers of similitude align in four collinear triples.
 
 § 13: The Four Axes of Similitude of Three Circles
 ==================================================

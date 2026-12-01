@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 15: Tangents from Point to Conic from 3 Tangents + 2 Contact Points
+:excerpt: Constructs the tangents from a point to the unique conic determined by three tangents together with the contact points on two of them, completing the single-conic taxonomy.
 
 Appendix Problem 15: Tangents from Point to Conic from 3 Tangents + 2 Contact Points
 ====================================================================================

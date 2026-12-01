@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 5: Straightedge Construction of the Fourth Harmonic Point
+:excerpt: Uses the complete quadrilateral to construct the fourth harmonic point or ray with an unmarked straightedge alone, requiring neither compasses nor metric measurements.
 
 § 5: Straightedge Construction of the Fourth Harmonic Point
 ===========================================================

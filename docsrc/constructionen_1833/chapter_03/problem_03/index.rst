@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
+:excerpt: Third Fundamental Problem: erects or drops a perpendicular to any straight line using right angles inscribed in semicircles of the fixed auxiliary circle and parallel transport.
 
 .. _steiner-en-aufgabe-3:
 

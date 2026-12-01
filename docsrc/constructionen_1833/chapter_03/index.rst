@@ -4,6 +4,9 @@
 :order: 4
 :folio: 0054
 :title: Chapter III: The Eight Fundamental Problems & Completeness (§§ 18–19)
+:excerpt: Chapter III (§§ 18–19) proves the Poncelet–Steiner theorem constructively through eight fundamental straightedge problems using one fixed circle and its center M, closing with the proof that M itself is indispensable.
+:card_image: problem_07/0062.g1.svg
+:media_style: vector
 
 Chapter III: The Eight Fundamental Problems & Completeness (§§ 18–19)
 =====================================================================

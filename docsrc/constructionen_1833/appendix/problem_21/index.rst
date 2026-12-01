@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 21: n-Gon Circumscribed About a Conic with Vertices on n Lines
+:excerpt: Solves the dual circumscription problem: circumscribing an n-gon about a conic whose vertices lie sequentially on n given lines, capping Steiner's ten dual conic pairs.
 
 Appendix Problem 21: n-Gon Circumscribed About a Conic with Vertices on n Lines
 ===============================================================================

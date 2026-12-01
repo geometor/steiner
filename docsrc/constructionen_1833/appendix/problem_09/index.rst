@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 9: Tangents from Point to Conic from 4 Tangents & 1 Point
+:excerpt: Constructs the tangents from a given point to a conic determined by four tangents and one point (or four points and one tangent) by reducing via Problems 4–5 to Problem 3.
 
 Appendix Problem 9: Tangents from Point to Conic from 4 Tangents & 1 Point
 ==========================================================================

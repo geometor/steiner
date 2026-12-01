@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
+:excerpt: Finds the intersections of a straight line with the unique conic determined by four points together with the tangent at one of them.
 
 Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
 ===========================================================================

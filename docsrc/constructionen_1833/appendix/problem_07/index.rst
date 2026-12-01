@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 7: Tangents at Given Points Given Three Tangents and Two Points
+:excerpt: Constructs the tangents at two given points for the (up to four) conics touching three given lines and passing through both points—the projective dual of Appendix Problem 6.
 
 Appendix Problem 7: Tangents at Given Points Given Three Tangents and Two Points
 ================================================================================

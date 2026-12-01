@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: First Problem (§ 18, [68]–[71]): Drawing a Parallel Through Any Given Point
+:excerpt: First Fundamental Problem: draws a parallel to any given line through an external point using only the straightedge and a diameter of the fixed circle bisected at its center M.
 
 .. _steiner-en-aufgabe-1:
 

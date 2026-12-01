@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
+:excerpt: Finds the intersections of a straight line with a conic determined by four points and one tangent (or four tangents and one point) by reducing via Problems 4–5 to Problem 2.
 
 Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
 ==================================================================

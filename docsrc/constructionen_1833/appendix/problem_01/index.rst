@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 1: Polygon Circumscribed About One and Inscribed in Another
+:excerpt: Constructs a polygon circumscribed about one given polygon and inscribed in another using projective ranges and fixed-circle double-point extraction, yielding zero, one, or two solutions.
 
 Appendix Problem 1: Polygon Circumscribed About One and Inscribed in Another
 ============================================================================

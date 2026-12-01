@@ -4,6 +4,9 @@
 :order: 2
 :folio: 0010
 :title: Chapter I: Harmonic Pencils, Complete Quadrangles, and Polars (§§ 3–10)
+:excerpt: Chapter I (§§ 3–9) develops the pure straightedge toolkit from rectilinear figures alone: harmonic pencils, complete quadrilaterals, parallel lines from bisected or rational segments, and right angles from a given square.
+:card_image: sec_04/0012.g1.svg
+:media_style: vector
 
 .. _steiner-02-en:
 .. _steiner-02-de:

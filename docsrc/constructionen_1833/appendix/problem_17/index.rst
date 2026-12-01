@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
+:excerpt: Determines the remaining common tangents and common points of two conics that already share two known tangents—the projective dual of Appendix Problem 16.
 
 Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
 ========================================================================================

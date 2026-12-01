@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Fourth Problem (§ 18, [75]): Laying Off an Angle Equal to a Given Angle
+:excerpt: Fourth Fundamental Problem: transfers and lays off an angle equal to a given angle at any vertex by transporting its rays parallel to the center M of the fixed circle.
 
 .. _steiner-en-aufgabe-4-5:
 

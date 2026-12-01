@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 3: Tangents Through a Point to an Un-Drawn Conic
+:excerpt: Constructs the tangent lines drawn from a given point to an un-drawn conic determined by five points or five tangents—the exact projective dual of Appendix Problem 2.
 
 Appendix Problem 3: Tangents Through a Point to an Un-Drawn Conic
 =================================================================

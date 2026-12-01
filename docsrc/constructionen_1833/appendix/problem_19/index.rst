@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 19: Common Tangents/Points from 2 Shared Tangents & 3 Points Each
+:excerpt: Finds the common tangents and points of two conics defined by two shared tangents and three additional points each—the projective dual of Appendix Problem 18.
 
 Appendix Problem 19: Common Tangents/Points from 2 Shared Tangents & 3 Points Each
 ==================================================================================
