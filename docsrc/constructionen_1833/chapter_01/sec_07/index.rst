@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 7: Parallels from Rational Segment Ratios
+:excerpt: Proves that any segment divided in a known rational ratio a:b suffices to construct parallels by iterating harmonic conjugation in a projective Euclidean descent down to the ratio 1:1.
 
 § 7: Parallels from Rational Segment Ratios
 ===========================================

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Fifth Problem (§ 18, [76]): Bisecting and Multiplying a Given Angle
+:excerpt: Fifth Fundamental Problem: bisects or multiplies any given angle by transporting it to the center M of the fixed circle and drawing parallels to inscribed chords.
 
 Fifth Problem (§ 18, [76]): Bisecting and Multiplying a Given Angle
 ===================================================================

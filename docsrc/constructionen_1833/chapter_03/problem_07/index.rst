@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Seventh Problem (§ 18, [78]–[82]): Intersecting a Line with an Un-Drawn Circle
+:excerpt: Seventh Fundamental Problem: finds the intersection points of a given straight line with an un-drawn circle (specified by center and radius) by homothetic projection onto the fixed circle.
 
 .. _steiner-en-aufgabe-7:
 

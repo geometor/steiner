@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
+:excerpt: Finds the intersections of a straight line with each of the (up to four) conics determined by three points and two tangents by reducing via Problems 6–7 to Problem 2.
 
 Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
 ====================================================================

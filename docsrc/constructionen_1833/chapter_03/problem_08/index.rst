@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Eighth Problem (§ 18, [82]–[85]): Intersecting Two Un-Drawn Circles
+:excerpt: Eighth Fundamental Problem: finds the intersections of two un-drawn circles by constructing their radical axis via similitude and reducing the meet to a line-circle intersection (Problem 7), completing the Poncelet–Steiner theorem.
 
 .. _steiner-en-aufgabe-8:
 

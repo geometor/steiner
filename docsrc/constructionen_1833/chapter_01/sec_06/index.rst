@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 6: Constructions with Given Parallels or Bisected Segments
+:excerpt: Shows that a single given parallel line or a single bisected segment enables drawing arbitrary parallels in that direction, bisecting any parallel segment, and dividing segments into n equal parts by straightedge alone.
 
 .. _steiner-en-s06:
 

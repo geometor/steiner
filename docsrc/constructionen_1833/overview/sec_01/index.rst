@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 1: The Core Principle of Fixed-Circle Straightedge Constructions
+:excerpt: States Steiner's fundamental thesis: every ruler-and-compass problem of elementary geometry can be executed with an unmarked straightedge alone once a single fixed circle and its center M are drawn in the plane.
 
 .. _steiner-en-s01:
 

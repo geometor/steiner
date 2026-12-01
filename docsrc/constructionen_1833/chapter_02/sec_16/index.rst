@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 16: The Radical Center of Three Circles
+:excerpt: Proves that the three pairwise radical axes of three non-coaxial circles concur at a single radical center possessing equal tangent lengths to all three circles.
 
 § 16: The Radical Center of Three Circles
 =========================================

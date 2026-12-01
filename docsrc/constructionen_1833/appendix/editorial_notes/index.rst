@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60, 1895)
+:excerpt: Arthur Joachim von Oettingen's 1895 Ostwald's Klassiker Nr. 60 editorial annotations contextualizing Steiner's 1833 treatise, historical references to Carnot and Poncelet, and the original table of contents.
 
 Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60, 1895)
 ===============================================================================

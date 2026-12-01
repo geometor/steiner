@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 14: Locus of Equal Difference of Squared Distances
+:excerpt: Establishes that the locus of points having a constant difference of squared distances to two fixed centers is a straight line perpendicular to their line of centers.
 
 .. _steiner-en-s14:
 

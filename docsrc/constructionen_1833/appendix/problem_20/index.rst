@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
+:excerpt: Solves the generalized Castillon–Poncelet problem: inscribing an n-gon in a conic whose sides pass sequentially through n given points by projective transfer onto the fixed circle.
 
 Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
 ==============================================================================

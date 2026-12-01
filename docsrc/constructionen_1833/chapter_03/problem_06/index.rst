@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Sixth Problem (§ 18, [76]–[78]): Transferring a Given Segment
+:excerpt: Sixth Fundamental Problem: transfers a given segment onto any other ray without compasses by projecting radii through centers of similitude paired with the fixed circle.
 
 .. _steiner-05-en:
 .. _steiner-en-aufgabe-6:

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 18: Introduction — Reduction of All Constructions to Eight Fundamental Problems
+:excerpt: Introduces the eight fundamental problems of § 18, showing how every compass-and-straightedge construction reduces to five affine/angular operations plus segment transfer, line-circle, and circle-circle intersections.
 
 .. _steiner-04-en:
 

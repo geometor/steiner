@@ -4,6 +4,9 @@
 :order: 5
 :folio: 0070
 :title: Appendix: Miscellaneous Conic & Surveying Constructions (§ 20 & Annotations)
+:excerpt: The Appendix (§ 20 and Oettingen's 1895 annotations) extends the fixed-circle straightedge method across 22 higher problems covering projective-dual conic incidence, inscribed polygons, and practical field surveying.
+:card_image: problem_22/0082.g1.svg
+:media_style: vector
 
 Appendix: Miscellaneous Conic & Surveying Constructions (§ 20 & Annotations)
 ============================================================================
