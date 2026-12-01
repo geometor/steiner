@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
+:excerpt: Finds the common points and tangents of two conics defined by two shared points and three additional tangents each, reducing the up to sixteen conic pairs via Problem 16.
 
 Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
 ==================================================================================

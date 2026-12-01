@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 9: Perpendiculars and Angle Operations from a Given Square
+:excerpt: Demonstrates that a single drawn square supplies both parallels and orthogonality, enabling straightedge perpendiculars and right-angle transfer while stopping short of general circular intersections.
 
 § 9: Perpendiculars and Angle Operations from a Given Square
 ============================================================

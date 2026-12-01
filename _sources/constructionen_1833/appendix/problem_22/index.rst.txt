@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible Center
+:excerpt: Applies Steiner's fixed-circle straightedge method to practical geodesy: plotting points of a large circle around an inaccessible terrain obstacle using surveying staves and one clear auxiliary circle.
 
 Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible Center
 =================================================================================

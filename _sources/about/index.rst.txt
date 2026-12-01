@@ -13,7 +13,7 @@ About This Edition
 
 The mission of this repository is to establish the definitive Digital Scriptorium edition of :person:`Jakob Steiner <steiner>`'s seminal 1833 treatise, *Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises*, paired with exact symbolic geometry in :mod:`geometor.steiner`.
 
-Euclidean geometry traditionally postulates *both* the ungraduated straightedge (Postulates 1–2) and the compass (Postulate 3). Between 1672 and 1890, synthetic and projective geometers discovered that either instrument can dispense with the other—provided a subtle asymmetry between circles and lines is respected:
+Euclidean geometry traditionally postulates *both* the ungraduated straightedge (:ref:`Postulate 1 <euclid:i.post.1>`, :ref:`2 <euclid:i.post.2>`) and the compass (:ref:`Postulate 3 <euclid:i.post.3>`). Between 1672 and 1890, synthetic and projective geometers discovered that either instrument can dispense with the other—provided a subtle asymmetry between circles and lines is respected:
 
 1. **Compass Alone — Georg Mohr (1672) & Lorenzo Mascheroni (1797)**:
    First proved by :person:`Georg Mohr <mohr>` in *Euclides Danicus* (:cite:`mohr-1672`) and independently developed by :person:`Lorenzo Mascheroni <mascheroni>` in *La Geometria del Compasso* (:cite:`mascheroni-1797`), every Euclidean point-determination problem can be solved using **only the compass**. Straight lines cannot be continuously drawn, but any line is completely determined by two points :math:`(A, B)`.

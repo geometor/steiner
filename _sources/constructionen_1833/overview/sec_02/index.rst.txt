@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 2: Historical Survey — Mascheroni, Poncelet, Lambert & Brianchon
+:excerpt: Surveys the historical lineage of restricted-instrument geometry from Mascheroni's compass-only treatise (1797) and Poncelet's 1822 fixed-circle insight to earlier straightedge works by Lambert, Servois, and Brianchon.
 
 .. _steiner-en-s02:
 

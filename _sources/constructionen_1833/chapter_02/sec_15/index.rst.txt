@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 15: Power of a Point and the Line of Equal Powers (Radical Axis)
+:excerpt: Defines the power of a point with respect to a circle and proves that the locus of points of equal power to two circles is a straight line—the radical axis—perpendicular to their line of centers.
 
 § 15: Power of a Point and the Line of Equal Powers (Radical Axis)
 ==================================================================

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 3: Harmonic Rays and Harmonic Point Ranges
+:excerpt: Defines harmonic rays and harmonic point ranges via cross-ratio -1, proving the key parallel criterion linking the midpoint of a segment to the fourth harmonic point at infinity.
 
 .. _steiner-en-s03:
 

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 4: The Complete Quadrilateral and Harmonic Diagonals
+:excerpt: Proves the harmonic diagonal property of the complete quadrilateral and complete quadrangle, showing that each of the three diagonals is divided harmonically by the other two.
 
 § 4: The Complete Quadrilateral and Harmonic Diagonals
 ======================================================

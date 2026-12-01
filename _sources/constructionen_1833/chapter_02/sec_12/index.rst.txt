@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 12: External and Internal Centers of Similitude of Two Circles
+:excerpt: Constructs the external and internal centers of similitude of two circles as harmonic conjugates with respect to their centers, classifying homologous and anti-homologous points and secants.
 
 § 12: External and Internal Centers of Similitude of Two Circles
 ================================================================

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
+:excerpt: Constructs the tangents from a point to the unique conic determined by four tangents together with the contact point on one of them—the projective dual of Problem 12.
 
 Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
 ===================================================================================

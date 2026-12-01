@@ -4,6 +4,9 @@
 :order: 1
 :folio: 0007
 :title: Introductory Survey: Reduction of Compass Operations to the Straightedge (§§ 1–2)
+:excerpt: Introductory Survey (§§ 1–2) stating Steiner's core thesis that a straightedge and one fixed circle with its center suffice for all Euclidean constructions, and reviewing Mascheroni, Poncelet, Lambert, and Brianchon.
+:card_image: constructionen_1833/chapter_03/problem_01/0055.g1.svg
+:media_style: vector
 
 .. _steiner-01-en:
 .. _steiner-01-de:

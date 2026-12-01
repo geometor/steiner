@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 11: Tangents from Point to Conic from 3 Tangents & 2 Points
+:excerpt: Constructs the tangents from a given point to each of the (up to four) conics determined by three tangents and two points by reducing via Problems 6–7 to Problem 3.
 
 Appendix Problem 11: Tangents from Point to Conic from 3 Tangents & 2 Points
 ============================================================================

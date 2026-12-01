@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 20: Appendix — Miscellaneous Constructions & Projective Double Points
+:excerpt: Introduces § 20's twenty-two miscellaneous constructions, grounding all quadratic projective problems in finding the double points of two superposed projective ranges via the fixed circle.
 
 § 20: Appendix — Miscellaneous Constructions & Projective Double Points
 =======================================================================

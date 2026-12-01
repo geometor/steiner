@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 4: Contact Point Given Four Points and One Tangent
+:excerpt: Determines the points of tangency of the (up to two) conics passing through four given points and touching one given straight line via Desargues's involution theorem.
 
 Appendix Problem 4: Contact Point Given Four Points and One Tangent
 ===================================================================

@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 17: Common Power and Straightedge Radical Axis via Similitude
+:excerpt: Introduces the common power of two circles at a center of similitude and uses concyclic anti-homologous secants to construct their radical axis with straightedge intersections alone.
 
 § 17: Common Power and Straightedge Radical Axis via Similitude
 ===============================================================

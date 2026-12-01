@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 6: Contact Points Given Three Points and Two Tangents
+:excerpt: Finds the contact points on two given tangents for the (up to four) conics passing through three given points and touching both lines.
 
 Appendix Problem 6: Contact Points Given Three Points and Two Tangents
 ======================================================================

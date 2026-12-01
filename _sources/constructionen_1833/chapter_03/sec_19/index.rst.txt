@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 19: Concluding Remark — The Indispensability of the Center M
+:excerpt: Concluding Remark proving that the center M of the fixed circle is strictly indispensable: projective automorphisms of a circle preserve all straightedge incidences while moving M freely across its interior.
 
 .. _steiner-en-schluss:
 

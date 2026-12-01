@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 11: The Center of Similitude of Two Figures
+:excerpt: Introduces homothetic figures and the center of similitude, proving that central similarity preserves parallelism, angles, intersections, circles, and tangency while scaling distances in a constant ratio.
 
 .. _steiner-en-s11:
 

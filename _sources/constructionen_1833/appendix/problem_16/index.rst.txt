@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 16: Remaining Common Points & Tangents of Two Conics Sharing 2 Points
+:excerpt: Determines the remaining common points and common tangents of two conics that already share two known points, replacing circular radical axes with projective secant pencils.
 
 Appendix Problem 16: Remaining Common Points & Tangents of Two Conics Sharing 2 Points
 ======================================================================================

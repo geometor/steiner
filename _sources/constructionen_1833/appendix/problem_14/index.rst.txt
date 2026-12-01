@@ -7,6 +7,7 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Appendix Problem 14: Line Cuts with Conic from 3 Points + 2 Contact Tangents
+:excerpt: Finds the intersections of a straight line with the unique conic determined by three points together with the tangents at two of them.
 
 Appendix Problem 14: Line Cuts with Conic from 3 Points + 2 Contact Tangents
 ============================================================================
