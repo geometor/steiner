@@ -1,25 +1,24 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Geometrical Constructions
 :breadcrumb_title: Geometrical Constructions
-:layout: book
-:folio: 0005
 :title: Geometrical Constructions
 :book_title: Geometrical Constructions
 :book_subtitle: Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises (Berlin, 1833)
 :author: Jakob Steiner
 :year: 1833
 :tracks: English: index | German: title-de
-:excerpt: The 1833 treatise demonstrating that every Euclidean construction can be performed using only a straightedge, given a single fixed circle and its center.
+:folio: 0005
 :kicker: Berlin · 1833 · 3 Chapters + Appendix · 4 Synchronized Tracks
 :description: Steiner's 1833 treatise proving that an unmarked straightedge plus a single fixed circle and its center suffices for every Euclidean construction.
+:excerpt: The 1833 treatise demonstrating that every Euclidean construction can be performed using only a straightedge, given a single fixed circle and its center.
 :card_image: constructionen_1833/chapter_02/sec_13/0045.g1.svg
 :media_style: vector
 
 .. _constructionen_1833-index:
 
-=========================
 Geometrical Constructions
 =========================
 
