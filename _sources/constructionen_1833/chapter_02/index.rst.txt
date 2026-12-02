@@ -1,12 +1,12 @@
 :layout: book
-:canonical_id: Chapter II
-:breadcrumb_title: Chapter II
 :order: 3
-:folio: 0027
+:breadcrumb_title: Chapter II
 :title: Chapter II: Pole–Polar Theory, Similitude Centers, and Radical Axes (§§ 10–17)
+:folio: 0027
 :excerpt: Chapter II (§§ 10–17) constructs the synthetic geometry of the circle needed to replace the compass: pole-polar harmonic involution, centers and axes of similitude, power of a point, radical axes, and radical centers.
 :card_image: sec_17/0051.g1.svg
 :media_style: vector
+:canonical_id: Chapter II
 
 .. _steiner-03-en:
 .. _steiner-03-de:
