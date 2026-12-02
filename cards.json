@@ -4994,7 +4994,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/steiner/sources/",
       "kicker": "GEOMETOR • steiner",
-      "description_source": "empty",
+      "description": "Geometrical Constructions is transcribed directly from Public Domain archival scans indexed in resources/constructionen_1833/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
