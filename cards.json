@@ -293,7 +293,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/steiner/changelog.html",
       "kicker": "GEOMETOR • steiner",
-      "description": "Declarative Collection Container Assembly: Wired all 6 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
+      "description": "100% Source-First Codex Architecture: Migrated all editorial tracks (51 English en/, 57 unit + container summaries/, 51 prose-only notes/, and frontmatter/title-de.rst) and the declarative 51-unit registry in structure_map.json[\"units\"]…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "changelog"
@@ -4587,7 +4587,7 @@
       "title": "geometor.steiner.assemble",
       "url": "https://geometor.github.io/steiner/modules/api/geometor/steiner/assemble/",
       "kicker": "GEOMETOR • steiner",
-      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.",
+      "description": "Source-first auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/steiner/_static/medallion.svg",
       "image_alt": "geometor.steiner.assemble"

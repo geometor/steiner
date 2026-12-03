@@ -5,15 +5,23 @@ geometor.steiner.assemble
 
 .. autoapi-nested-parse::
 
-   Auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.
+   Source-first auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.
 
-   Compiles the visually verified 1895 Ostwald's Klassiker Nr. 60 German folio
-   transcriptions under ``resources/constructionen_1833/folios/`` into the 51 Book
-   Codex ``de.rst`` leaves (and ``title-de.rst`` provenance) under
-   ``docsrc/constructionen_1833/``, synchronizes all 26 paired archival plates
-   (``.g*.png`` + ``.g*.svg``), synchronizes English/German folio milestones, and
-   injects live GitHub scholar-audit provenance tables into every leaf's
-   ``notes.rst``.
+   Deterministically compiles EVERY file under ``docsrc/constructionen_1833/`` from
+   canonical primary and editorial sources under ``resources/constructionen_1833/``:
+
+   - Declarative Book Codex ``.. collection::`` containers from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Frontmatter title page (``title-de.rst``) from ``frontmatter/title-de.rst``
+   - Book-root and chapter container summaries from ``summaries/{book_root,<container>}.rst``
+   - All 51 German ``de.rst`` leaves from vetted ``folios/<NNNN>.rst`` transcriptions and
+     ``structure_map.json["units"]`` via ``assemble_unit_folios``
+   - All 51 English ``index.rst`` leaves from ``en/<unit>.rst`` with synchronized
+     ``:folios:`` frontmatter and stripped superseded diagram PNG references
+   - All 51 unit ``summary.rst`` tracks from ``summaries/<unit>.rst``
+   - All 51 unit ``notes.rst`` tracks from ``notes/<unit>.rst`` plus deterministic
+     GitHub scholar-audit provenance tables
+   - All 26 calibrated ``.euclid-graphic`` ``.g*.svg`` vectors via ``sync_unit_graphics``
 
    Usage::
 
@@ -28,6 +36,7 @@ Attributes
 .. autoapisummary::
 
    geometor.steiner.assemble.EDITION_SLUG
+   geometor.steiner.assemble.CONTAINERS
 
 
 Functions
@@ -37,6 +46,8 @@ Functions
 
    geometor.steiner.assemble.default_repo_root
    geometor.steiner.assemble.collect_edition_folios
+   geometor.steiner.assemble.discover_ordered_units
+   geometor.steiner.assemble.compile_unit_notes
    geometor.steiner.assemble.inject_provenance_into_notes
    geometor.steiner.assemble.assemble_edition
    geometor.steiner.assemble.main
@@ -49,6 +60,10 @@ Module Contents
    :value: 'constructionen_1833'
 
 
+.. py:data:: CONTAINERS
+   :value: ('overview', 'chapter_01', 'chapter_02', 'chapter_03', 'appendix')
+
+
 .. py:function:: default_repo_root() -> pathlib.Path
 
    Return the root directory of the ``geometor/steiner`` repository.
@@ -59,14 +74,24 @@ Module Contents
    Load all transcribed content folios and group them by canonical relative unit ID.
 
 
+.. py:function:: discover_ordered_units(edition_dir: pathlib.Path) -> list[str]
+
+   Return the 51 canonical leaf unit paths in treatise order from ``structure_map.json``.
+
+
+.. py:function:: compile_unit_notes(prose_text: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
+
+   Combine clean source notes prose with a deterministic GitHub provenance table.
+
+
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
 
    Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
 
 
-.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, notes_only: bool = False, book_dir: pathlib.Path | None = None) -> dict[str, Any]
 
-   Audit and compile all 51 German leaves of *Die geometrischen Constructionen*.
+   Audit and deterministically compile ``docsrc/constructionen_1833/`` from ``resources/``.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/steiner/changelog.html" />
-  <meta name="description" content="Declarative Collection Container Assembly: Wired all 6 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="description" content="100% Source-First Codex Architecture: Migrated all editorial tracks (51 English en/, 57 unit + container summaries/, 51 prose-only notes/, and frontmatter/title-de.rst) and the declarative…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Jakob Steiner • GEOMETOR" />
-  <meta property="og:description" content="Declarative Collection Container Assembly: Wired all 6 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta property="og:description" content="100% Source-First Codex Architecture: Migrated all editorial tracks (51 English en/, 57 unit + container summaries/, 51 prose-only notes/, and frontmatter/title-de.rst) and the declarative…" />
   <meta property="og:url" content="https://geometor.github.io/steiner/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/steiner/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Jakob Steiner — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Jakob Steiner • GEOMETOR" />
-  <meta name="twitter:description" content="Declarative Collection Container Assembly: Wired all 6 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="twitter:description" content="100% Source-First Codex Architecture: Migrated all editorial tracks (51 English en/, 57 unit + container summaries/, 51 prose-only notes/, and frontmatter/title-de.rst) and the declarative…" />
   <meta name="twitter:image" content="https://geometor.github.io/steiner/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Jakob Steiner — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,25 +102,31 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.2.4 (2026-12-03)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>100% Source-First Codex Architecture</strong>: Migrated all editorial tracks (51 English <code class="docutils literal notranslate"><span class="pre">en/</span></code>, 57 unit + container <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, 51 prose-only <code class="docutils literal notranslate"><span class="pre">notes/</span></code>, and <code class="docutils literal notranslate"><span class="pre">frontmatter/title-de.rst</span></code>) and the declarative 51-unit registry in <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;units&quot;]</span></code> into <code class="docutils literal notranslate"><span class="pre">resources/constructionen_1833/</span></code>. Upgraded <code class="docutils literal notranslate"><span class="pre">src/geometor/steiner/assemble.py</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> deterministically compiles all 243 files under <code class="docutils literal notranslate"><span class="pre">docsrc/constructionen_1833/</span></code> strictly from <code class="docutils literal notranslate"><span class="pre">resources/</span></code> (0 diffs under <code class="docutils literal notranslate"><span class="pre">--check</span></code>), verified by a full cold-rebuild round-trip test in <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Declarative Collection Container Assembly</strong>: Wired all 6 Book Codex <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages into <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> deterministically builds every book/chapter container and live <code class="docutils literal notranslate"><span class="pre">docsrc/sources/_stats.rst.inc</span></code> coverage stats from source (0 diffs under <code class="docutils literal notranslate"><span class="pre">--check</span></code>).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> descriptions and representative <code class="docutils literal notranslate"><span class="pre">:card_image:</span></code> graphics, and wire Euclid references to canonical <code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code> InterSphinx records via <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">v0.11.0</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Adopted <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> <code class="docutils literal notranslate"><span class="pre">v0.9.0</span></code>–<code class="docutils literal notranslate"><span class="pre">v0.10.0</span></code> across all 26 geometric construction diagram manifests and <code class="docutils literal notranslate"><span class="pre">src/geometor/steiner/assemble.py</span></code>: replaced all 26 routine diagram PNGs in <code class="docutils literal notranslate"><span class="pre">docsrc/constructionen_1833/</span></code> with calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> vectors (preserving original archival crops untouched in <code class="docutils literal notranslate"><span class="pre">resources/</span></code>), removed inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> body milestones for unbroken reading prose, and moved all source-folio links into <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter for the bottom navigation bar.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>added</strong>: Complete auditable archival folio layer in <code class="docutils literal notranslate"><span class="pre">resources/constructionen_1833/</span></code> classifying all 94 300-DPI scans (84 content + 10 non-content) via <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, with page-by-page visually verified <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> diplomatic transcriptions, <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code> philological logs, 24 graphic manifests covering 26 paired plates (<code class="docutils literal notranslate"><span class="pre">.g*.png</span></code> + <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code>), and <code class="docutils literal notranslate"><span class="pre">resources/folio_reviews.json</span></code> (84/84 verified).</p></li>
         <li><p><strong>added</strong>: Deterministic <code class="docutils literal notranslate"><span class="pre">src/geometor/steiner/assemble.py</span></code> compiler (wired to <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code>) and <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code> compiling all 51 German <code class="docutils literal notranslate"><span class="pre">de.rst</span></code> leaves with cross-folio hyphenation/paragraph healing, synchronized English/German <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> milestones, and GitHub PR provenance tables in every <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
@@ -128,8 +134,8 @@
         <li><p><strong>removed</strong>: Retired stale OCR <code class="docutils literal notranslate"><span class="pre">resources/constructionen_1833/extracted_text/</span></code> dumps.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialize <code class="docutils literal notranslate"><span class="pre">geometor.steiner</span></code> (codex archetype): the Swiss synthetic geometer whose 1833 treatise proved that every Euclidean construction can be performed with a straightedge alone given a single fixed circle and its center.</p></li>
         </ul>
@@ -232,7 +238,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=a47416a6"></script>
+  <script src="_static/documentation_options.js?v=6ffd866b"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
