@@ -1,12 +1,20 @@
-"""Auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.
+"""Source-first auditable folio-to-codex assembly pipeline for GEOMETOR Steiner.
 
-Compiles the visually verified 1895 Ostwald's Klassiker Nr. 60 German folio
-transcriptions under ``resources/constructionen_1833/folios/`` into the 51 Book
-Codex ``de.rst`` leaves (and ``title-de.rst`` provenance) under
-``docsrc/constructionen_1833/``, synchronizes all 26 paired archival plates
-(``.g*.png`` + ``.g*.svg``), synchronizes English/German folio milestones, and
-injects live GitHub scholar-audit provenance tables into every leaf's
-``notes.rst``.
+Deterministically compiles EVERY file under ``docsrc/constructionen_1833/`` from
+canonical primary and editorial sources under ``resources/constructionen_1833/``:
+
+- Declarative Book Codex ``.. collection::`` containers from
+  ``structure_map.json["collections"]`` via ``sync_collection_containers``
+- Frontmatter title page (``title-de.rst``) from ``frontmatter/title-de.rst``
+- Book-root and chapter container summaries from ``summaries/{book_root,<container>}.rst``
+- All 51 German ``de.rst`` leaves from vetted ``folios/<NNNN>.rst`` transcriptions and
+  ``structure_map.json["units"]`` via ``assemble_unit_folios``
+- All 51 English ``index.rst`` leaves from ``en/<unit>.rst`` with synchronized
+  ``:folios:`` frontmatter and stripped superseded diagram PNG references
+- All 51 unit ``summary.rst`` tracks from ``summaries/<unit>.rst``
+- All 51 unit ``notes.rst`` tracks from ``notes/<unit>.rst`` plus deterministic
+  GitHub scholar-audit provenance tables
+- All 26 calibrated ``.euclid-graphic`` ``.g*.svg`` vectors via ``sync_unit_graphics``
 
 Usage::
 
@@ -32,6 +40,7 @@ try:
         parse_folio_rst,
         render_provenance_table,
         strip_superseded_png_pictures,
+        sync_collection_containers,
         sync_unit_graphics,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -47,25 +56,30 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         parse_folio_rst,
         render_provenance_table,
         strip_superseded_png_pictures,
+        sync_collection_containers,
         sync_unit_graphics,
     )
 
 __all__ = [
+    "CONTAINERS",
     "EDITION_SLUG",
     "assemble_edition",
     "collect_edition_folios",
+    "compile_unit_notes",
     "default_repo_root",
+    "discover_ordered_units",
     "inject_provenance_into_notes",
     "main",
 ]
 
 EDITION_SLUG = "constructionen_1833"
 CONTAINERS = ("overview", "chapter_01", "chapter_02", "chapter_03", "appendix")
+DEFAULT_DE_TRACK_LABEL = "German"
+DEFAULT_TRACKS = "English: index | German: de | Summary: summary | Notes: notes"
 PROVENANCE_BEGIN = ".. BEGIN_FOLIO_PROVENANCE"
 PROVENANCE_END = ".. END_FOLIO_PROVENANCE"
 _UNIT_BREAK_RE = re.compile(r"^\.\.\s+unit-break::\s*(\S+)\s*$")
 _FN_DEF_RE = re.compile(r"^\.\.\s+\[(\*|\d+|#[^\]]*)\]")
-_FOLIO_DIRECTIVE_RE = re.compile(r"(?m)^\.\.\s+folio::\s+(\d{4})\b")
 
 
 def default_repo_root() -> Path:
@@ -191,74 +205,42 @@ def collect_edition_folios(repo_root: Path) -> dict[str, list[FolioRecord]]:
     return grouped
 
 
-def discover_ordered_units(book_dir: Path) -> list[str]:
-    """Return the 51 canonical leaf unit paths in treatise order."""
-    units: list[str] = []
-    for cname in CONTAINERS:
-        cdir = book_dir / cname
-        leaves = [p for p in cdir.iterdir() if p.is_dir()]
-        leaves.sort(
-            key=lambda d: int(
-                re.search(
-                    r"^:order:\s*(\d+)",
-                    (d / "index.rst").read_text(encoding="utf-8"),
-                    re.M,
-                ).group(1)
-            )
+def discover_ordered_units(edition_dir: Path) -> list[str]:
+    """Return the 51 canonical leaf unit paths in treatise order from ``structure_map.json``."""
+    smap = load_structure_map(edition_dir)
+    raw_units = smap.get("units")
+    if not isinstance(raw_units, list) or not raw_units:
+        raise ValueError(
+            f"Missing declarative 'units' registry in {edition_dir / 'structure_map.json'}"
         )
-        for ldir in leaves:
-            units.append(ldir.relative_to(book_dir).as_posix())
-    return units
+    return [_normalize_unit_id(str(entry["id"])) for entry in raw_units]
 
 
-def _extract_existing_leaf_preamble(
-    rst_path: Path,
-) -> tuple[dict[str, str], list[str], str]:
-    """Read existing frontmatter fields, Sphinx anchors, and level-1 heading."""
-    txt = rst_path.read_text(encoding="utf-8")
-    meta: dict[str, str] = {}
-    for line in txt.splitlines():
-        if not line.strip():
-            break
-        m = re.match(r"^:([a-zA-Z0-9_-]+):\s*(.*)$", line)
-        if m:
-            meta[m.group(1)] = m.group(2).strip()
-    anchors = re.findall(r"(?m)^\.\.\s+_([^:]+):", txt)
-    m_head = re.search(r"(?m)^([^\n]+)\n={3,}$", txt)
-    heading = m_head.group(1).strip() if m_head else rst_path.parent.name
-    return meta, anchors, heading
-
-
-def _sync_en_folio_milestones(
-    en_path: Path,
+def compile_unit_notes(
+    prose_text: str,
     folios: list[FolioRecord],
     *,
-    write: bool = True,
-) -> list[str]:
-    """Ensure English ``index.rst`` carries ``.. folio::`` milestones matching ``de.rst``."""
-    text = en_path.read_text(encoding="utf-8")
-    existing = set(_FOLIO_DIRECTIVE_RE.findall(text))
-    missing = [r for r in folios if r.folio_id not in existing]
-    if not missing:
-        return []
-
-    marker_lines: list[str] = []
-    for rec in missing:
-        block = f".. folio:: {rec.folio_id}"
-        if rec.page:
-            block += f"\n   :page: {rec.page}"
-        marker_lines.append(block)
-    inserted = "\n\n".join(marker_lines)
-
-    toc_idx = text.find("\n.. toctree::")
-    if toc_idx != -1:
-        updated = text[:toc_idx].rstrip() + "\n\n" + inserted + "\n" + text[toc_idx:]
-    else:
-        updated = text.rstrip() + "\n\n" + inserted + "\n"
-
-    if write:
-        en_path.write_text(updated, encoding="utf-8")
-    return [r.folio_id for r in missing]
+    repo_root: Path,
+    unit_rel_docsrc: str,
+) -> str:
+    """Combine clean source notes prose with a deterministic GitHub provenance table."""
+    table_rst = render_provenance_table(
+        folios,
+        repo_root=repo_root,
+        gh_org="geometor",
+        gh_repo="steiner",
+        gh_branch="main",
+        unit_rel_docsrc=unit_rel_docsrc,
+    ).strip()
+    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    if PROVENANCE_BEGIN in prose_text and PROVENANCE_END in prose_text:
+        pattern = re.compile(
+            re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",
+            re.DOTALL,
+        )
+        return pattern.sub(block, prose_text, count=1)
+    sep = "\n\n----\n\n" if prose_text.strip() else ""
+    return prose_text.rstrip() + sep + block
 
 
 def inject_provenance_into_notes(
@@ -270,131 +252,313 @@ def inject_provenance_into_notes(
     write: bool = True,
 ) -> str:
     """Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``."""
-    table_rst = render_provenance_table(
+    existing = notes_path.read_text(encoding="utf-8") if notes_path.is_file() else ""
+    updated = compile_unit_notes(
+        existing,
         folios,
         repo_root=repo_root,
-        gh_org="geometor",
-        gh_repo="steiner",
-        gh_branch="main",
         unit_rel_docsrc=unit_rel_docsrc,
-    ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
-    existing = notes_path.read_text(encoding="utf-8") if notes_path.is_file() else ""
-    if PROVENANCE_BEGIN in existing and PROVENANCE_END in existing:
-        pattern = re.compile(
-            re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",
-            re.DOTALL,
-        )
-        updated = pattern.sub(block, existing, count=1)
-    else:
-        sep = "\n\n----\n\n" if existing.strip() else ""
-        updated = existing.rstrip() + sep + block
+    )
     if write:
+        notes_path.parent.mkdir(parents=True, exist_ok=True)
         notes_path.write_text(updated, encoding="utf-8")
     return updated
+
+
+def _sync_text_file(
+    target_path: Path,
+    content: str,
+    *,
+    book_dir: Path,
+    write: bool,
+    diffs: list[str],
+    written: list[str],
+) -> bool:
+    """Compare ``content`` with ``target_path``, writing or recording drift."""
+    rel = target_path.relative_to(book_dir).as_posix()
+    existing = target_path.read_text(encoding="utf-8") if target_path.is_file() else None
+    changed = existing != content
+    if changed:
+        if write:
+            target_path.parent.mkdir(parents=True, exist_ok=True)
+            target_path.write_text(content, encoding="utf-8")
+            written.append(rel)
+        else:
+            diffs.append(rel)
+    return changed
+
+
+def _compile_unit_de(
+    unit_spec: dict[str, Any],
+    folios: list[FolioRecord],
+) -> str:
+    """Compile a leaf unit's ``de.rst`` purely from vetted folios and ``structure_map.json``."""
+    heading = str(unit_spec["de_title"])
+    order_val = int(unit_spec["order"])
+    canonical_id = str(unit_spec["canonical_id"])
+    breadcrumb_title = str(unit_spec["de_breadcrumb_title"])
+    anchors = [str(a) for a in unit_spec.get("de_anchors") or []]
+    track_label = str(unit_spec.get("de_track_label") or DEFAULT_DE_TRACK_LABEL)
+    tracks = str(unit_spec.get("tracks") or DEFAULT_TRACKS)
+
+    compiled = assemble_unit_folios(
+        folios,
+        edition_slug="",
+        heading=heading,
+        canonical_id=canonical_id,
+        order=order_val,
+        track_type="de",
+        rst_class="",
+        anchor="",
+        skip_leading_headings=False,
+    )
+
+    head_meta, rest = compiled.split("\n\n", 1)
+    extra_fields = (
+        ("breadcrumb_title", breadcrumb_title),
+        ("track_label", track_label),
+        ("tracks", tracks),
+        ("title", heading),
+    )
+    extra_meta = [f":{key}: {val}" for key, val in extra_fields if f":{key}:" not in head_meta]
+    if extra_meta:
+        compiled = head_meta + "\n" + "\n".join(extra_meta) + "\n\n" + rest
+
+    if anchors:
+        anchor_block = "\n".join(f".. _{a}:" for a in anchors)
+        underline = "=" * max(3, len(heading))
+        target_head = f"{heading}\n{underline}"
+        compiled = compiled.replace(target_head, f"{anchor_block}\n\n{target_head}", 1)
+
+    return compiled
+
+
+def _check_unit_graphics(
+    folios: list[FolioRecord],
+    unit_dir: Path,
+    *,
+    book_dir: Path,
+    diffs: list[str],
+) -> None:
+    """Record any missing, outdated, or stale graphic assets under ``unit_dir`` during dry-run."""
+    for rec in folios:
+        if not rec.json_path:
+            continue
+        src_dir = rec.json_path.parent
+        for gfx in rec.graphics:
+            if gfx.svg_file:
+                src_svg = src_dir / gfx.svg_file
+                dst_svg = unit_dir / gfx.svg_file
+                if src_svg.is_file() and (
+                    not dst_svg.is_file() or dst_svg.read_bytes() != src_svg.read_bytes()
+                ):
+                    diffs.append(dst_svg.relative_to(book_dir).as_posix())
+            dst_png = unit_dir / gfx.file
+            if gfx.publish_png:
+                if (src_dir / gfx.file).is_file() and not dst_png.is_file():
+                    diffs.append(dst_png.relative_to(book_dir).as_posix())
+            elif dst_png.is_file():
+                diffs.append(dst_png.relative_to(book_dir).as_posix())
+
+
+def _read_source_rst(src_path: Path, label: str) -> str:
+    """Read a required canonical RST source file under ``resources/``."""
+    if not src_path.is_file():
+        raise FileNotFoundError(f"Missing {label} source file: {src_path}")
+    return src_path.read_text(encoding="utf-8")
 
 
 def assemble_edition(
     repo_root: Path | None = None,
     *,
     write: bool = True,
+    notes_only: bool = False,
+    book_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Audit and compile all 51 German leaves of *Die geometrischen Constructionen*."""
+    """Audit and deterministically compile ``docsrc/constructionen_1833/`` from ``resources/``."""
     root = (repo_root or default_repo_root()).resolve()
     edition_dir = root / "resources" / EDITION_SLUG
-    book_dir = root / "docsrc" / EDITION_SLUG
+    target_book_dir = (book_dir or (root / "docsrc" / EDITION_SLUG)).resolve()
+    smap = load_structure_map(edition_dir)
     audit = audit_edition_structure(edition_dir)
     grouped = collect_edition_folios(root)
-    ordered_units = discover_ordered_units(book_dir)
 
+    raw_units = smap.get("units")
+    if not isinstance(raw_units, list) or not raw_units:
+        raise ValueError(
+            f"Missing declarative 'units' registry in {edition_dir / 'structure_map.json'}"
+        )
+
+    diffs: list[str] = []
+    written: list[str] = []
+    collections_report: list[dict[str, Any]] = []
+
+    if not notes_only:
+        # 1. Sync all declarative `.. collection::` container pages
+        collections_spec = smap.get("collections") or []
+        collections_report = sync_collection_containers(
+            target_book_dir,
+            collections_spec,
+            write=write,
+        )
+        for entry in collections_report:
+            if entry["changed"]:
+                if write:
+                    written.append(str(entry["path"]))
+                else:
+                    diffs.append(str(entry["path"]))
+
+        # 2. Sync static frontmatter title page (title-de.rst)
+        title_de_src = _read_source_rst(
+            edition_dir / "frontmatter" / "title-de.rst",
+            "frontmatter title-de",
+        )
+        _sync_text_file(
+            target_book_dir / "title-de.rst",
+            title_de_src,
+            book_dir=target_book_dir,
+            write=write,
+            diffs=diffs,
+            written=written,
+        )
+
+        # 3. Sync Book Root and section container summaries
+        book_root_summary = _read_source_rst(
+            edition_dir / "summaries" / "book_root.rst",
+            "book root summary",
+        )
+        _sync_text_file(
+            target_book_dir / "summary.rst",
+            book_root_summary,
+            book_dir=target_book_dir,
+            write=write,
+            diffs=diffs,
+            written=written,
+        )
+        for cname in CONTAINERS:
+            cont_summary = _read_source_rst(
+                edition_dir / "summaries" / f"{cname}.rst",
+                f"container summary ({cname})",
+            )
+            _sync_text_file(
+                target_book_dir / cname / "summary.rst",
+                cont_summary,
+                book_dir=target_book_dir,
+                write=write,
+                diffs=diffs,
+                written=written,
+            )
+
+    # 4. Compile all 51 leaf units (de, en, summary, notes, graphics)
     units_report: list[dict[str, Any]] = []
-    for rel_unit in ordered_units:
-        unit_dir = book_dir / rel_unit
-        de_path = unit_dir / "de.rst"
-        en_path = unit_dir / "index.rst"
-        notes_path = unit_dir / "notes.rst"
+    for unit_spec in raw_units:
+        rel_unit = _normalize_unit_id(str(unit_spec["id"]))
+        unit_dir = target_book_dir / rel_unit
         folios = grouped.get(rel_unit, [])
         if not folios:
             raise ValueError(f"No transcribed folios found for unit {rel_unit}")
-
-        meta, anchors, heading = _extract_existing_leaf_preamble(de_path)
-        order_val = int(meta["order"]) if meta.get("order", "").isdigit() else None
-        canonical_id = meta.get("canonical_id", "")
-
-        compiled = assemble_unit_folios(
-            folios,
-            edition_slug="",
-            heading=heading,
-            canonical_id=canonical_id,
-            order=order_val,
-            track_type="de",
-            rst_class="",
-            anchor="",
-            skip_leading_headings=False,
-        )
-
-        # Preserve required metadata fields tested by test_steiner.py
-        extra_meta: list[str] = []
-        for key in ("breadcrumb_title", "track_label", "tracks", "title"):
-            if key in meta and f":{key}:" not in compiled.split("\n\n", 1)[0]:
-                extra_meta.append(f":{key}: {meta[key]}")
-        if extra_meta:
-            head_meta, rest = compiled.split("\n\n", 1)
-            compiled = head_meta + "\n" + "\n".join(extra_meta) + "\n\n" + rest
-
-        if anchors:
-            anchor_block = "\n".join(f".. _{a}:" for a in anchors)
-            underline = "=" * max(3, len(heading))
-            target_head = f"{heading}\n{underline}"
-            compiled = compiled.replace(target_head, f"{anchor_block}\n\n{target_head}", 1)
-
-        if write:
-            de_path.write_text(compiled, encoding="utf-8")
-
         folio_ids = [r.folio_id for r in folios]
+
         synced_en: list[str] = []
-        if write and en_path.is_file():
-            en_orig = en_path.read_text(encoding="utf-8")
-            en_clean = migrate_inline_folios_to_frontmatter(
-                strip_superseded_png_pictures(en_orig, folios),
+        synced_graphics: list[str] = []
+
+        if not notes_only:
+            # 4a. German primary-witness track (`de.rst`) from vetted folios
+            de_compiled = _compile_unit_de(unit_spec, folios)
+            _sync_text_file(
+                unit_dir / "de.rst",
+                de_compiled,
+                book_dir=target_book_dir,
+                write=write,
+                diffs=diffs,
+                written=written,
+            )
+
+            # 4b. English primary track (`index.rst`) from `resources/.../en/`
+            en_raw = _read_source_rst(
+                edition_dir / "en" / f"{rel_unit}.rst",
+                f"English track ({rel_unit})",
+            )
+            en_compiled = migrate_inline_folios_to_frontmatter(
+                strip_superseded_png_pictures(en_raw, folios),
                 explicit_folios=folio_ids,
             )
-            if en_clean != en_orig:
-                en_path.write_text(en_clean, encoding="utf-8")
-                synced_en = folio_ids
-        synced = (
-            sync_unit_graphics(
-                folios,
-                unit_dir,
-                invert_art_pngs=True,
-                prune_superseded_pngs=True,
+            en_changed = _sync_text_file(
+                unit_dir / "index.rst",
+                en_compiled,
+                book_dir=target_book_dir,
+                write=write,
+                diffs=diffs,
+                written=written,
             )
-            if write
-            else {
-                "copied": [],
-                "inverted_png": [],
-                "pruned_png": [],
-                "missing_png": [],
-                "missing_svg": [],
-            }
+            if en_changed:
+                synced_en = folio_ids
+
+            # 4c. Unit summary track (`summary.rst`) from `resources/.../summaries/`
+            summary_raw = _read_source_rst(
+                edition_dir / "summaries" / f"{rel_unit}.rst",
+                f"unit summary ({rel_unit})",
+            )
+            _sync_text_file(
+                unit_dir / "summary.rst",
+                summary_raw,
+                book_dir=target_book_dir,
+                write=write,
+                diffs=diffs,
+                written=written,
+            )
+
+            # 4d. Calibrated graphics sync/check
+            if write:
+                synced = sync_unit_graphics(
+                    folios,
+                    unit_dir,
+                    invert_art_pngs=True,
+                    prune_superseded_pngs=True,
+                )
+                synced_graphics = synced["copied"]
+            else:
+                _check_unit_graphics(folios, unit_dir, book_dir=target_book_dir, diffs=diffs)
+
+        # 4e. Unit notes (`notes.rst`) from `resources/.../notes/` + GitHub provenance
+        notes_raw = _read_source_rst(
+            edition_dir / "notes" / f"{rel_unit}.rst",
+            f"unit notes ({rel_unit})",
         )
-        inject_provenance_into_notes(
-            notes_path,
+        notes_compiled = compile_unit_notes(
+            notes_raw,
             folios,
             repo_root=root,
             unit_rel_docsrc=f"{EDITION_SLUG}/{rel_unit}",
-            write=write,
         )
+        _sync_text_file(
+            unit_dir / "notes.rst",
+            notes_compiled,
+            book_dir=target_book_dir,
+            write=write,
+            diffs=diffs,
+            written=written,
+        )
+
         units_report.append(
             {
                 "unit_id": rel_unit,
-                "folios": [r.folio_id for r in folios],
+                "folios": folio_ids,
                 "synced_en_folios": synced_en,
-                "synced_graphics": synced["copied"],
+                "synced_graphics": synced_graphics,
             }
         )
 
-    return {"edition": EDITION_SLUG, "audit": audit, "units": units_report}
+    return {
+        "edition": EDITION_SLUG,
+        "audit": audit,
+        "collections": collections_report,
+        "collections_count": len(collections_report),
+        "units": units_report,
+        "diffs": diffs,
+        "written": written,
+        "ok": bool(audit.get("ok")) and (not diffs),
+    }
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -421,9 +585,10 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"[{mode}] {report['edition']}: {audit['content_folios']}/{audit['total_scans']}"
         f" content folios, graphics={audit['total_graphics']},"
-        f" units={len(report['units'])}, audit_ok={audit['ok']}"
+        f" collections={report['collections_count']}, units={len(report['units'])},"
+        f" diffs={len(report['diffs'])}, audit_ok={audit['ok']}"
     )
-    return 0 if audit["ok"] else 1
+    return 0 if report["ok"] else 1
 
 
 if __name__ == "__main__":
