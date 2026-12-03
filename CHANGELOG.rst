@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.4 (2026-12-03)
+------------------
+
+- **100% Source-First Codex Architecture**: Migrated all editorial tracks (51 English ``en/``, 57 unit + container ``summaries/``, 51 prose-only ``notes/``, and ``frontmatter/title-de.rst``) and the declarative 51-unit registry in ``structure_map.json["units"]`` into ``resources/constructionen_1833/``. Upgraded ``src/geometor/steiner/assemble.py`` so ``publish assemble`` deterministically compiles all 243 files under ``docsrc/constructionen_1833/`` strictly from ``resources/`` (0 diffs under ``--check``), verified by a full cold-rebuild round-trip test in ``tests/test_assemble.py``.
+
 0.2.3 (2026-12-01)
 ------------------
 

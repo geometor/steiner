@@ -691,5 +691,448 @@
         "sort": "order"
       }
     }
+  ],
+  "units": [
+    {
+      "id": "overview/sec_01",
+      "order": 1,
+      "canonical_id": "§ 1",
+      "de_title": "§ 1. Die Fundamental-Idee der Constructionen mit dem Lineal und einem festen Kreise",
+      "de_breadcrumb_title": "§ 1 (DE)",
+      "de_anchors": [
+        "steiner-de-s01"
+      ]
+    },
+    {
+      "id": "overview/sec_02",
+      "order": 2,
+      "canonical_id": "§ 2",
+      "de_title": "§ 2. Historischer Rückblick: Mascheroni, Poncelet, Lambert und Brianchon",
+      "de_breadcrumb_title": "§ 2 (DE)",
+      "de_anchors": [
+        "steiner-de-s02"
+      ]
+    },
+    {
+      "id": "chapter_01/sec_03",
+      "order": 1,
+      "canonical_id": "§ 3",
+      "de_title": "§ 3. Harmonische Strahlen und harmonische Punkte",
+      "de_breadcrumb_title": "§ 3 (DE)",
+      "de_anchors": [
+        "steiner-de-s03"
+      ]
+    },
+    {
+      "id": "chapter_01/sec_04",
+      "order": 2,
+      "canonical_id": "§ 4",
+      "de_title": "§ 4. Das vollständige Vierseit und seine harmonischen Diagonalen",
+      "de_breadcrumb_title": "§ 4 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_01/sec_05",
+      "order": 3,
+      "canonical_id": "§ 5",
+      "de_title": "§ 5. Grundaufgaben mittelst des vollständigen Vierseits",
+      "de_breadcrumb_title": "§ 5 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_01/sec_06",
+      "order": 4,
+      "canonical_id": "§ 6",
+      "de_title": "§ 6. Constructionen wenn Parallele oder halbirte Strecken gegeben sind",
+      "de_breadcrumb_title": "§ 6 (DE)",
+      "de_anchors": [
+        "steiner-de-s06"
+      ]
+    },
+    {
+      "id": "chapter_01/sec_07",
+      "order": 5,
+      "canonical_id": "§ 7",
+      "de_title": "§ 7. Parallele durch rational getheilte Strecken",
+      "de_breadcrumb_title": "§ 7 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_01/sec_08",
+      "order": 6,
+      "canonical_id": "§ 8",
+      "de_title": "§ 8. Constructionen wenn ein Parallelogramm oder zwei Verhältnisse gegeben sind",
+      "de_breadcrumb_title": "§ 8 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_01/sec_09",
+      "order": 7,
+      "canonical_id": "§ 9",
+      "de_title": "§ 9. Senkrechte und Winkel-Operationen bei gegebenem Quadrate",
+      "de_breadcrumb_title": "§ 9 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_02/sec_10",
+      "order": 1,
+      "canonical_id": "§ 10",
+      "de_title": "§ 10. Harmonische Eigenschaften, Pol und Polare am Kreise",
+      "de_breadcrumb_title": "§ 10 (DE)",
+      "de_anchors": [
+        "steiner-de-s07"
+      ]
+    },
+    {
+      "id": "chapter_02/sec_11",
+      "order": 2,
+      "canonical_id": "§ 11",
+      "de_title": "§ 11. Vom Aehnlichkeitspunkt zweier Ebenen und Figuren",
+      "de_breadcrumb_title": "§ 11 (DE)",
+      "de_anchors": [
+        "steiner-de-s11"
+      ]
+    },
+    {
+      "id": "chapter_02/sec_12",
+      "order": 3,
+      "canonical_id": "§ 12",
+      "de_title": "§ 12. Aeusserer und innerer Aehnlichkeitspunkt zweier Kreise",
+      "de_breadcrumb_title": "§ 12 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_02/sec_13",
+      "order": 4,
+      "canonical_id": "§ 13",
+      "de_title": "§ 13. Die vier Aehnlichkeitsaxen dreier Kreise",
+      "de_breadcrumb_title": "§ 13 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_02/sec_14",
+      "order": 5,
+      "canonical_id": "§ 14",
+      "de_title": "§ 14. Vom Ort der Punkte gleicher Differenz der Abstandsquadrate",
+      "de_breadcrumb_title": "§ 14 (DE)",
+      "de_anchors": [
+        "steiner-de-s14"
+      ]
+    },
+    {
+      "id": "chapter_02/sec_15",
+      "order": 6,
+      "canonical_id": "§ 15",
+      "de_title": "§ 15. Potenz eines Punktes und Linie der gleichen Potenzen",
+      "de_breadcrumb_title": "§ 15 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_02/sec_16",
+      "order": 7,
+      "canonical_id": "§ 16",
+      "de_title": "§ 16. Der Punkt der gleichen Potenzen dreier Kreise",
+      "de_breadcrumb_title": "§ 16 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_02/sec_17",
+      "order": 8,
+      "canonical_id": "§ 17",
+      "de_title": "§ 17. Von der gemeinschaftlichen Potenz und ihrer Construction",
+      "de_breadcrumb_title": "§ 17 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_03/sec_18_intro",
+      "order": 1,
+      "canonical_id": "§ 18",
+      "de_title": "§ 18. Lösung aller geometrischen Aufgaben mittelst des Lineals und Eines festen Hülfskreises",
+      "de_breadcrumb_title": "§ 18 (DE)",
+      "de_anchors": [
+        "steiner-04-de"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_01",
+      "order": 2,
+      "canonical_id": "Prob. 1",
+      "de_title": "Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt",
+      "de_breadcrumb_title": "Prob. 1 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-1"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_02",
+      "order": 3,
+      "canonical_id": "Prob. 2",
+      "de_title": "Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke",
+      "de_breadcrumb_title": "Prob. 2 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-2"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_03",
+      "order": 4,
+      "canonical_id": "Prob. 3",
+      "de_title": "Dritte Aufgabe (§ 18, [71]–[75]): Senkrechte auf eine Gerade",
+      "de_breadcrumb_title": "Prob. 3 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-3"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_04",
+      "order": 5,
+      "canonical_id": "Prob. 4",
+      "de_title": "Vierte Aufgabe (§ 18, [75]): Einen gegebenen Winkel anzutragen",
+      "de_breadcrumb_title": "Prob. 4 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-4-5"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_05",
+      "order": 6,
+      "canonical_id": "Prob. 5",
+      "de_title": "Fünfte Aufgabe (§ 18, [76]): Winkel halbieren und vervielfachen",
+      "de_breadcrumb_title": "Prob. 5 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "chapter_03/problem_06",
+      "order": 7,
+      "canonical_id": "Prob. 6",
+      "de_title": "Sechste Aufgabe (§ 18, [76]–[78]): Uebertragung einer gegebenen Strecke",
+      "de_breadcrumb_title": "Prob. 6 (DE)",
+      "de_anchors": [
+        "steiner-05-de",
+        "steiner-de-aufgabe-6"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_07",
+      "order": 8,
+      "canonical_id": "Prob. 7",
+      "de_title": "Siebente Aufgabe (§ 18, [78]–[82]): Durchschnitt einer Geraden mit einem un-gezeichneten Kreise",
+      "de_breadcrumb_title": "Prob. 7 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-7"
+      ]
+    },
+    {
+      "id": "chapter_03/problem_08",
+      "order": 9,
+      "canonical_id": "Prob. 8",
+      "de_title": "Achte Aufgabe (§ 18, [82]–[85]): Durchschnitt zweier un-gezeichneten Kreise",
+      "de_breadcrumb_title": "Prob. 8 (DE)",
+      "de_anchors": [
+        "steiner-de-aufgabe-8"
+      ]
+    },
+    {
+      "id": "chapter_03/sec_19",
+      "order": 10,
+      "canonical_id": "§ 19",
+      "de_title": "§ 19. Schlussbemerkung: Warum der Mittelpunkt M unentbehrlich ist",
+      "de_breadcrumb_title": "§ 19 (DE)",
+      "de_anchors": [
+        "steiner-de-schluss"
+      ]
+    },
+    {
+      "id": "appendix/sec_20",
+      "order": 1,
+      "canonical_id": "§ 20",
+      "de_title": "§ 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte",
+      "de_breadcrumb_title": "§ 20 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_01",
+      "order": 2,
+      "canonical_id": "Prob. 1",
+      "de_title": "Anhang Aufgabe 1: Dreieck einem Dreiecke um- und einem zweiten eingeschrieben",
+      "de_breadcrumb_title": "Prob. 1 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_02",
+      "order": 3,
+      "canonical_id": "Prob. 2",
+      "de_title": "Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte",
+      "de_breadcrumb_title": "Prob. 2 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_03",
+      "order": 4,
+      "canonical_id": "Prob. 3",
+      "de_title": "Anhang Aufgabe 3: Tangenten aus einem Punkte an einen Kegelschnitt",
+      "de_breadcrumb_title": "Prob. 3 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_04",
+      "order": 5,
+      "canonical_id": "Prob. 4",
+      "de_title": "Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente",
+      "de_breadcrumb_title": "Prob. 4 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_05",
+      "order": 6,
+      "canonical_id": "Prob. 5",
+      "de_title": "Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten",
+      "de_breadcrumb_title": "Prob. 5 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_06",
+      "order": 7,
+      "canonical_id": "Prob. 6",
+      "de_title": "Anhang Aufgabe 6: Berührungspunkte aus drei Punkten und zwei Tangenten",
+      "de_breadcrumb_title": "Prob. 6 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_07",
+      "order": 8,
+      "canonical_id": "Prob. 7",
+      "de_title": "Anhang Aufgabe 7: Tangenten aus drei Tangenten und zwei Punkten",
+      "de_breadcrumb_title": "Prob. 7 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_08",
+      "order": 9,
+      "canonical_id": "Prob. 8",
+      "de_title": "Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente",
+      "de_breadcrumb_title": "Prob. 8 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_09",
+      "order": 10,
+      "canonical_id": "Prob. 9",
+      "de_title": "Anhang Aufgabe 9: Tangenten an Kegelschnitt aus 4 Tangenten und 1 Punkt",
+      "de_breadcrumb_title": "Prob. 9 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_10",
+      "order": 11,
+      "canonical_id": "Prob. 10",
+      "de_title": "Anhang Aufgabe 10: Geradenschnitt aus 3 Punkten und 2 Tangenten",
+      "de_breadcrumb_title": "Prob. 10 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_11",
+      "order": 12,
+      "canonical_id": "Prob. 11",
+      "de_title": "Anhang Aufgabe 11: Tangenten aus 3 Tangenten und 2 Punkten",
+      "de_breadcrumb_title": "Prob. 11 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_12",
+      "order": 13,
+      "canonical_id": "Prob. 12",
+      "de_title": "Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente",
+      "de_breadcrumb_title": "Prob. 12 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_13",
+      "order": 14,
+      "canonical_id": "Prob. 13",
+      "de_title": "Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt",
+      "de_breadcrumb_title": "Prob. 13 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_14",
+      "order": 15,
+      "canonical_id": "Prob. 14",
+      "de_title": "Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten",
+      "de_breadcrumb_title": "Prob. 14 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_15",
+      "order": 16,
+      "canonical_id": "Prob. 15",
+      "de_title": "Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten",
+      "de_breadcrumb_title": "Prob. 15 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_16",
+      "order": 17,
+      "canonical_id": "Prob. 16",
+      "de_title": "Anhang Aufgabe 16: Gemeinschaftliche Punkte und Tangenten zweier Kegelschnitte (2 gemeinsame Punkte)",
+      "de_breadcrumb_title": "Prob. 16 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_17",
+      "order": 18,
+      "canonical_id": "Prob. 17",
+      "de_title": "Anhang Aufgabe 17: Gemeinschaftliche Tangenten und Punkte (2 gemeinsame Tangenten)",
+      "de_breadcrumb_title": "Prob. 17 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_18",
+      "order": 19,
+      "canonical_id": "Prob. 18",
+      "de_title": "Anhang Aufgabe 18: Zwei Kegelschnitte aus 2 gemeinsamen Punkten und je 3 Tangenten",
+      "de_breadcrumb_title": "Prob. 18 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_19",
+      "order": 20,
+      "canonical_id": "Prob. 19",
+      "de_title": "Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten",
+      "de_breadcrumb_title": "Prob. 19 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_20",
+      "order": 21,
+      "canonical_id": "Prob. 20",
+      "de_title": "Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)",
+      "de_breadcrumb_title": "Prob. 20 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_21",
+      "order": 22,
+      "canonical_id": "Prob. 21",
+      "de_title": "Anhang Aufgabe 21: Einem Kegelschnitte ein n-Eck umzuschreiben (Ecken auf n Geraden)",
+      "de_breadcrumb_title": "Prob. 21 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/problem_22",
+      "order": 23,
+      "canonical_id": "Prob. 22",
+      "de_title": "Anhang Aufgabe 22: Punkte eines Kreises im Felde bei unzugänglichem Mittelpunkte",
+      "de_breadcrumb_title": "Prob. 22 (DE)",
+      "de_anchors": []
+    },
+    {
+      "id": "appendix/editorial_notes",
+      "order": 24,
+      "canonical_id": "Notes",
+      "de_title": "Anmerkungen des Herausgebers (A. J. von Oettingen, 1895)",
+      "de_breadcrumb_title": "Notes (DE)",
+      "de_anchors": []
+    }
   ]
 }
