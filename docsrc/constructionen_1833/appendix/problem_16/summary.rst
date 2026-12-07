@@ -5,11 +5,11 @@
 :folio: 0078
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 16: Summary — Conjugate Common Secant Reduction
+:title: Problem 16 — Summary
 
-Appendix Problem 16: Summary — Conjugate Common Secant Reduction
-================================================================
+Problem 16 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0078 (p. 74)
+.. rubric:: Remaining Common Points & Tangents of Two Conics Sharing Two Points · Conjugate Common Secant Reduction — Folio 0078 (p. 74)
 
 * **Method**: Desargues-Pascal secant construction replaces circular radical axes in arbitrary conic pencils.

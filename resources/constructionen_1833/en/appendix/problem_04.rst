@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 4
-:breadcrumb_title: Prob. 4
+:breadcrumb_title: Problem 4
 :order: 5
 :folio: 0073
 :folios: 0073, 0074
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 4: Contact Point Given Four Points and One Tangent
+:title: Problem 4
 :excerpt: Determines the points of tangency of the (up to two) conics passing through four given points and touching one given straight line via Desargues's involution theorem.
 
-Appendix Problem 4: Contact Point Given Four Points and One Tangent
-===================================================================
+Problem 4
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

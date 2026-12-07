@@ -5,11 +5,11 @@
 :folio: 0059
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Fifth Problem: Notes — Why Angle Trisection Still Fails
+:title: Fifth Problem — Notes
 
-Fifth Problem: Notes — Why Angle Trisection Still Fails
-=======================================================
+Fifth Problem — Notes
+=====================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0059 (p. 55)
+.. rubric:: Why Angle Trisection Still Fails · Historical, Algebraic & Archival Apparatus — Folio 0059 (p. 55)
 
 Angle bisection extracts quadratic cosines (:math:`\cos(\theta/2) = \sqrt{(1 + \cos\theta)/2}`), hence succeeds with straightedge + fixed circle; general angle trisection remains cubic and non-constructible in :math:`\mathbb{E}`.

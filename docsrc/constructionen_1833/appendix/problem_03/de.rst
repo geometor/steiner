@@ -4,16 +4,13 @@
 :order: 4
 :folio: 0072
 :folios: 0072, 0073
-:breadcrumb_title: Prob. 3 (DE)
+:breadcrumb_title: Aufgabe 3
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 3: Tangenten aus einem Punkte an einen Kegelschnitt
+:title: Aufgabe 3
 
-Anhang Aufgabe 3: Tangenten aus einem Punkte an einen Kegelschnitt
-==================================================================
-
-Aufgabe 3.
-----------
+Aufgabe 3
+=========
 
 »Diejenigen Geraden zu finden, welche durch einen gegebenen Punkt gehen, und einen nur durch
 

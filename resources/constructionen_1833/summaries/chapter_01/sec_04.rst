@@ -5,12 +5,12 @@
 :folio: 0012
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 4: Summary — Diagonal Harmony in the Complete Quadrilateral
+:title: § 4 — Summary
 
-§ 4: Summary — Diagonal Harmony in the Complete Quadrilateral
-=============================================================
+§ 4 — Summary
+=============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0012 (p. 8)
+.. rubric:: The Complete Quadrilateral and Harmonic Diagonals · Diagonal Harmony in the Complete Quadrilateral — Folio 0012 (p. 8)
 
 * **Vertices (6)**: :math:`A, C, F, G, H, I` formed by 4 lines in general position.
 * **Diagonals (3)**: :math:`AC, GF, HI` intersecting in :math:`B = AC \cap HI`, :math:`D = AC \cap GF`, :math:`E = GF \cap HI`.

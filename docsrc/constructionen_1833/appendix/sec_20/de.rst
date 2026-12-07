@@ -4,22 +4,22 @@
 :order: 1
 :folio: 0070
 :folios: 0070
-:breadcrumb_title: § 20 (DE)
+:breadcrumb_title: § 20
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte
+:title: § 20
 
-§ 20. Anhang: Vermischte Aufgaben, zum Theil über Kegelschnitte
-===============================================================
+§ 20
+====
 
 Anhang.
-=======
+-------
 
 Vermischte Aufgaben, nebst Andeutung ihrer Lösung mittelst des Lineals und eines festen Kreises.
--------------------------------------------------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 § 20.
------
+~~~~~
 
 Um zu zeigen, wie einfach sich manche anscheinend schwierige Aufgaben, bloss mittelst des Lineals, lösen lassen, wenn in der Ebene irgend ein fester Kreis :math:`M` gegeben ist, füge ich hier noch einige zweckmässige Beispiele bei. Die Gründe, [91] auf welchen einige der dabei angedeuteten Auflösungen beruhen, findet man im ersten Theil der »Systematischen Entwickelung etc.«, und die, auf welchen die übrigen beruhen, werden in den späteren Theilen desselben Werkes entwickelt werden. Ausserdem wird dasselbe Werk noch viele andere Aufgaben dieser Art enthalten, wie namentlich im ersten Theil schon mehrere vorkommen, welche alle hier zu wiederholen mir jedoch unnöthig schien. —
 

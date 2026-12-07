@@ -1,18 +1,18 @@
 :layout: book
 :canonical_id: Prob. 1
-:breadcrumb_title: Prob. 1
+:breadcrumb_title: First Problem
 :order: 2
 :folio: 0054
 :folios: 0054, 0055, 0056
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: First Problem (§ 18, [68]–[71]): Drawing a Parallel Through Any Given Point
+:title: First Problem
 :excerpt: First Fundamental Problem: draws a parallel to any given line through an external point using only the straightedge and a diameter of the fixed circle bisected at its center M.
 
 .. _steiner-en-aufgabe-1:
 
-First Problem (§ 18, [68]–[71]): Drawing a Parallel Through Any Given Point
-===========================================================================
+First Problem
+=============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -5,11 +5,11 @@
 :folio: 0076
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 8: Summary — Composition of Problems 4 and 2
+:title: Problem 8 — Summary
 
-Appendix Problem 8: Summary — Composition of Problems 4 and 2
-=============================================================
+Problem 8 — Summary
+===================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0076 (p. 72)
+.. rubric:: Line Cuts with a Conic from Four Points and One Tangent · Composition of Problems 4 and 2 — Folio 0076 (p. 72)
 
 * **Reduction**: Problem 4/5 :math:`\longrightarrow` Problem 2.

@@ -5,12 +5,12 @@
 :folio: 0054
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: First Problem: Summary — Straightedge Parallel Cost
+:title: First Problem — Summary
 
-First Problem: Summary — Straightedge Parallel Cost
-===================================================
+First Problem — Summary
+=======================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0054 (p. 50)
+.. rubric:: Drawing a Parallel Through Any Given Point · Straightedge Parallel Cost — Folio 0054 (p. 50)
 
 .. list-table:: Geometrographic Cost of Problem 1
    :header-rows: 1

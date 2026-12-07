@@ -5,11 +5,11 @@
 :folio: 0077
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 13: Summary — Dual of Problem 12
+:title: Problem 13 — Summary
 
-Appendix Problem 13: Summary — Dual of Problem 12
-=================================================
+Problem 13 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0077 (p. 73)
+.. rubric:: Tangents from a Point to a Conic from Four Tangents and One Contact Point · Dual of Problem 12 — Folio 0077 (p. 73)
 
 * **Dual Partner**: Exact projective dual of Problem 12.

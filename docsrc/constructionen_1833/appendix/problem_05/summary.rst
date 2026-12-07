@@ -5,11 +5,11 @@
 :folio: 0074
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 5: Summary — Dual of Problem 4
+:title: Problem 5 — Summary
 
-Appendix Problem 5: Summary — Dual of Problem 4
-===============================================
+Problem 5 — Summary
+===================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0074 (p. 70)
+.. rubric:: Tangent at a Point Given Four Tangents and One Point · Dual of Problem 4 — Folio 0074 (p. 70)
 
 * **Dual Partner**: Exact dual of Problem 4.

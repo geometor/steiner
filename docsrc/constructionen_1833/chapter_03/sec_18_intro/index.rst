@@ -6,13 +6,13 @@
 :folios: 0054
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 18: Introduction — Reduction of All Constructions to Eight Fundamental Problems
+:title: § 18
 :excerpt: Introduces the eight fundamental problems of § 18, showing how every compass-and-straightedge construction reduces to five affine/angular operations plus segment transfer, line-circle, and circle-circle intersections.
 
 .. _steiner-04-en:
 
-§ 18: Introduction — Reduction of All Constructions to Eight Fundamental Problems
-=================================================================================
+§ 18
+====
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -6,11 +6,11 @@
 :folios: 0051, 0052, 0053, 0054
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 17: Common Power and Straightedge Radical Axis via Similitude
+:title: § 17 — III. B. On the Common Power
 :excerpt: Introduces the common power of two circles at a center of similitude and uses concyclic anti-homologous secants to construct their radical axis with straightedge intersections alone.
 
-§ 17: Common Power and Straightedge Radical Axis via Similitude
-===============================================================
+§ 17 — III. B. On the Common Power
+==================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -5,12 +5,12 @@
 :folio: 0051
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 17: Summary — Anti-Homologous Points & Power Invariant
+:title: § 17 — Summary
 
-§ 17: Summary — Anti-Homologous Points & Power Invariant
-========================================================
+§ 17 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0051 (p. 47)
+.. rubric:: Anti-Homologous Points & Power Invariant — Folio 0051 (p. 47)
 
 * **Common Power Invariant**: :math:`Aa \cdot Ab_1 = Ac \cdot Ad_1 = P_{A}(M, M_1)`.
 * **Consequence**: Four anti-homologous points :math:`a, b_1, c, d_1` are concyclic, so cross-chords meet directly on the radical axis :math:`rs`.

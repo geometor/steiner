@@ -4,16 +4,13 @@
 :order: 5
 :folio: 0019
 :folios: 0019, 0020, 0021
-:breadcrumb_title: § 7 (DE)
+:breadcrumb_title: § 7
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 7. Parallele durch rational getheilte Strecken
+:title: § 7
 
-§ 7. Parallele durch rational getheilte Strecken
-================================================
-
-§ 7.
-----
+§ 7
+===
 
 »Wenn in einer Geraden zwei neben einander liegende Strecken :math:`BD, DC` (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt mit der gegebenen Geraden eine Parallele ziehen.«
 

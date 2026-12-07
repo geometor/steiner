@@ -4,16 +4,13 @@
 :order: 3
 :folio: 0036
 :folios: 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
-:breadcrumb_title: § 12 (DE)
+:breadcrumb_title: § 12
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 12. Aeusserer und innerer Aehnlichkeitspunkt zweier Kreise
+:title: § 12
 
-§ 12. Aeusserer und innerer Aehnlichkeitspunkt zweier Kreise
-============================================================
-
-§ 12.
-^^^^^
+§ 12
+====
 
 I. Aus den vorstehenden allgemeinen Gesetzen über den Aehnlichkeitspunkt folgen für den Kreis insbesondere nachstehende Eigenschaften.
 

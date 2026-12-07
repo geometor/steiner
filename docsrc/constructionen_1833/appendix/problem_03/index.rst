@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 3
-:breadcrumb_title: Prob. 3
+:breadcrumb_title: Problem 3
 :order: 4
 :folio: 0072
 :folios: 0072, 0073
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 3: Tangents Through a Point to an Un-Drawn Conic
+:title: Problem 3
 :excerpt: Constructs the tangent lines drawn from a given point to an un-drawn conic determined by five points or five tangents—the exact projective dual of Appendix Problem 2.
 
-Appendix Problem 3: Tangents Through a Point to an Un-Drawn Conic
-=================================================================
+Problem 3
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

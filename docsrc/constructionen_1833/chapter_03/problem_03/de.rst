@@ -4,18 +4,15 @@
 :order: 4
 :folio: 0056
 :folios: 0056, 0057, 0058, 0059
-:breadcrumb_title: Prob. 3 (DE)
+:breadcrumb_title: Dritte Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Dritte Aufgabe (§ 18, [71]–[75]): Senkrechte auf eine Gerade
+:title: Dritte Aufgabe
 
 .. _steiner-de-aufgabe-3:
 
-Dritte Aufgabe (§ 18, [71]–[75]): Senkrechte auf eine Gerade
-============================================================
-
-Dritte Aufgabe.
-^^^^^^^^^^^^^^^
+Dritte Aufgabe
+==============
 
 »Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen.«
 

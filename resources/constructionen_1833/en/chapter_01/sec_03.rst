@@ -6,13 +6,13 @@
 :folios: 0010, 0011, 0012
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 3: Harmonic Rays and Harmonic Point Ranges
+:title: § 3 — I. Harmonic Rays and Points, Transversals
 :excerpt: Defines harmonic rays and harmonic point ranges via cross-ratio -1, proving the key parallel criterion linking the midpoint of a segment to the fourth harmonic point at infinity.
 
 .. _steiner-en-s03:
 
-§ 3: Harmonic Rays and Harmonic Point Ranges
-============================================
+§ 3 — I. Harmonic Rays and Points, Transversals
+===============================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

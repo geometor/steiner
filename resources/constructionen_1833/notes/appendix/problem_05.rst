@@ -5,11 +5,11 @@
 :folio: 0074
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 5: Notes — Involution of Tangent Pairs
+:title: Problem 5 — Notes
 
-Appendix Problem 5: Notes — Involution of Tangent Pairs
-=======================================================
+Problem 5 — Notes
+=================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0074 (p. 70)
+.. rubric:: Involution of Tangent Pairs · Historical, Algebraic & Archival Apparatus — Folio 0074 (p. 70)
 
 Preserves the two-solution involution structure: at most two conics touch four given lines and pass through a fifth given point.

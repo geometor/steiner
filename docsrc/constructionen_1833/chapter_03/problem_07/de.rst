@@ -4,18 +4,15 @@
 :order: 8
 :folio: 0062
 :folios: 0062, 0063, 0064
-:breadcrumb_title: Prob. 7 (DE)
+:breadcrumb_title: Siebente Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Siebente Aufgabe (§ 18, [78]–[82]): Durchschnitt einer Geraden mit einem un-gezeichneten Kreise
+:title: Siebente Aufgabe
 
 .. _steiner-de-aufgabe-7:
 
-Siebente Aufgabe (§ 18, [78]–[82]): Durchschnitt einer Geraden mit einem un-gezeichneten Kreise
-===============================================================================================
-
-Siebente Aufgabe.
-^^^^^^^^^^^^^^^^^
+Siebente Aufgabe
+================
 
 »Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines [79] der Grösse und Lage nach gegebenen Kreises (welcher aber nicht gezeichnet vorliegt) zu finden.«
 

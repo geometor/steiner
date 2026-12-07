@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 17
-:breadcrumb_title: Prob. 17
+:breadcrumb_title: Problem 17
 :order: 18
 :folio: 0079
 :folios: 0079
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
+:title: Problem 17
 :excerpt: Determines the remaining common tangents and common points of two conics that already share two known tangents—the projective dual of Appendix Problem 16.
 
-Appendix Problem 17: Remaining Common Tangents & Points of Two Conics Sharing 2 Tangents
-========================================================================================
+Problem 17
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -4,16 +4,13 @@
 :order: 10
 :folio: 0076
 :folios: 0076
-:breadcrumb_title: Prob. 9 (DE)
+:breadcrumb_title: Aufgabe 9
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 9: Tangenten an Kegelschnitt aus 4 Tangenten und 1 Punkt
+:title: Aufgabe 9
 
-Anhang Aufgabe 9: Tangenten an Kegelschnitt aus 4 Tangenten und 1 Punkt
-=======================================================================
-
-Aufgabe 9.
-----------
+Aufgabe 9
+=========
 
 »Diejenigen Geraden, die durch einen gegebenen Punkt gehen und einen Kegelschnitt berühren, von welchem
 

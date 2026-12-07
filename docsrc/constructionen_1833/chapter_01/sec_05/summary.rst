@@ -5,12 +5,12 @@
 :folio: 0013
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 5: Summary — Fundamental Straightedge Tasks I–VI
+:title: § 5 — Summary
 
-§ 5: Summary — Fundamental Straightedge Tasks I–VI
-==================================================
+§ 5 — Summary
+=============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0013 (p. 9)
+.. rubric:: Straightedge Construction of the Fourth Harmonic Point · Fundamental Straightedge Tasks I–VI — Folio 0013 (p. 9)
 
 .. list-table:: Straightedge Primitives in § 5
    :header-rows: 1

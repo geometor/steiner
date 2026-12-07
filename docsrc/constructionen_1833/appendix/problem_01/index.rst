@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 1
-:breadcrumb_title: Prob. 1
+:breadcrumb_title: Problem 1
 :order: 2
 :folio: 0071
 :folios: 0071, 0072
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 1: Polygon Circumscribed About One and Inscribed in Another
-:excerpt: Constructs a polygon circumscribed about one given polygon and inscribed in another using projective ranges and fixed-circle double-point extraction, yielding zero, one, or two solutions.
+:title: Problem 1
+:excerpt: Constructs a triangle circumscribed about one given triangle and inscribed in another (extending directly to arbitrary n-gons) using projective ranges and fixed-circle double-point extraction, yielding zero, one, or two solutions.
 
-Appendix Problem 1: Polygon Circumscribed About One and Inscribed in Another
-============================================================================
+Problem 1
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

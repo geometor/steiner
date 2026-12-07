@@ -5,11 +5,11 @@
 :folio: 0080
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 19: Summary — Dual of Problem 18
+:title: Problem 19 — Summary
 
-Appendix Problem 19: Summary — Dual of Problem 18
-=================================================
+Problem 19 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0080 (p. 76)
+.. rubric:: Common Tangents & Points from Two Shared Tangents and Three Points Each · Dual of Problem 18 — Folio 0080 (p. 76)
 
 * **Dual Partner**: Exact projective dual of Problem 18.

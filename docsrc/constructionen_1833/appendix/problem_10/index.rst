@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 10
-:breadcrumb_title: Prob. 10
+:breadcrumb_title: Problem 10
 :order: 11
 :folio: 0077
 :folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
+:title: Problem 10
 :excerpt: Finds the intersections of a straight line with each of the (up to four) conics determined by three points and two tangents by reducing via Problems 6–7 to Problem 2.
 
-Appendix Problem 10: Line Cuts with Conic from 3 Points & 2 Tangents
-====================================================================
+Problem 10
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 5
-:breadcrumb_title: Prob. 5
+:breadcrumb_title: Fifth Problem
 :order: 6
 :folio: 0059
 :folios: 0059, 0060
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Fifth Problem (§ 18, [76]): Bisecting and Multiplying a Given Angle
+:title: Fifth Problem
 :excerpt: Fifth Fundamental Problem: bisects or multiplies any given angle by transporting it to the center M of the fixed circle and drawing parallels to inscribed chords.
 
-Fifth Problem (§ 18, [76]): Bisecting and Multiplying a Given Angle
-===================================================================
+Fifth Problem
+=============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

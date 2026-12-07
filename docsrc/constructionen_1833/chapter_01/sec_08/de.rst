@@ -4,13 +4,13 @@
 :order: 6
 :folio: 0021
 :folios: 0021, 0022, 0023, 0024
-:breadcrumb_title: § 8 (DE)
+:breadcrumb_title: § 8
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 8. Constructionen wenn ein Parallelogramm oder zwei Verhältnisse gegeben sind
+:title: § 8 — II. B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind
 
-§ 8. Constructionen wenn ein Parallelogramm oder zwei Verhältnisse gegeben sind
-===============================================================================
+§ 8 — II. B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind
+==================================================================================================================================================
 
 B. Wenn zwei Paar Parallele, oder zwei rational getheilte Strecken, oder Parallele und rational getheilte Strecken zugleich gegeben sind.
 -------------------------------------------------------------------------------------------------------------------------------------------

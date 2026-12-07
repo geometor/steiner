@@ -6,13 +6,13 @@
 :folios: 0027, 0028, 0029, 0030, 0031, 0032
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 10: Harmonic Properties, Poles, and Polars of the Circle
+:title: § 10 — I. On Harmonic Properties
 :excerpt: Develops the harmonic pole-polar involution of a circle using only a straightedge, constructing polars, poles, and tangent lines to a drawn circle via inscribed complete quadrangles.
 
 .. _steiner-en-s07:
 
-§ 10: Harmonic Properties, Poles, and Polars of the Circle
-==========================================================
+§ 10 — I. On Harmonic Properties
+================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

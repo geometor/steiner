@@ -1,19 +1,19 @@
 :layout: book
 :canonical_id: Prob. 6
-:breadcrumb_title: Prob. 6
+:breadcrumb_title: Sixth Problem
 :order: 7
 :folio: 0060
 :folios: 0060, 0061
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Sixth Problem (§ 18, [76]–[78]): Transferring a Given Segment
+:title: Sixth Problem
 :excerpt: Sixth Fundamental Problem: transfers a given segment onto any other ray without compasses by projecting radii through centers of similitude paired with the fixed circle.
 
 .. _steiner-05-en:
 .. _steiner-en-aufgabe-6:
 
-Sixth Problem (§ 18, [76]–[78]): Transferring a Given Segment
-=============================================================
+Sixth Problem
+=============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

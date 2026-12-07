@@ -5,11 +5,11 @@
 :folio: 0077
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 14: Summary — Chord-of-Contact Linear Case
+:title: Problem 14 — Summary
 
-Appendix Problem 14: Summary — Chord-of-Contact Linear Case
-===========================================================
+Problem 14 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0077 (p. 73)
+.. rubric:: Line Cuts with a Conic from Three Points and Two Contact Tangents · Chord-of-Contact Linear Case — Folio 0077 (p. 73)
 
 * **Uniqueness**: Limiting case of Problem 10 where two given points coincide with the two tangent contacts.

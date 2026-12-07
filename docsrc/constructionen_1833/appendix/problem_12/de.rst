@@ -4,16 +4,13 @@
 :order: 13
 :folio: 0077
 :folios: 0077
-:breadcrumb_title: Prob. 12 (DE)
+:breadcrumb_title: Aufgabe 12
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente
+:title: Aufgabe 12
 
-Anhang Aufgabe 12: Geradenschnitt aus 4 Punkten nebst Berührungstangente
-========================================================================
-
-Aufgabe 12.
------------
+Aufgabe 12
+==========
 
 »Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch
 

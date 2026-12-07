@@ -5,11 +5,11 @@
 :folio: 0077
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 12: Summary — Degenerate Linear Conic Case
+:title: Problem 12 — Summary
 
-Appendix Problem 12: Summary — Degenerate Linear Conic Case
-===========================================================
+Problem 12 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0077 (p. 73)
+.. rubric:: Line Cuts with a Conic from Four Points and One Contact Tangent · Degenerate Linear Conic Case — Folio 0077 (p. 73)
 
 * **Uniqueness**: Giving an incident point–tangent pair plus 3 additional constraints determines a unique linear pencil/conic.

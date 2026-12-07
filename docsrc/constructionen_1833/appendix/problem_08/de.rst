@@ -4,16 +4,13 @@
 :order: 9
 :folio: 0076
 :folios: 0076
-:breadcrumb_title: Prob. 8 (DE)
+:breadcrumb_title: Aufgabe 8
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente
+:title: Aufgabe 8
 
-Anhang Aufgabe 8: Geradenschnitt mit Kegelschnitt aus 4 Punkten und 1 Tangente
-==============================================================================
-
-Aufgabe 8.
-----------
+Aufgabe 8
+=========
 
 »Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines Kegelschnitts, von welchem
 

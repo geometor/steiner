@@ -5,12 +5,12 @@
 :folio: 0027
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 10: Summary — Polar Involution & Straightedge Tangents
+:title: § 10 — Summary
 
-§ 10: Summary — Polar Involution & Straightedge Tangents
-========================================================
+§ 10 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0027 (p. 23)
+.. rubric:: Polar Involution & Straightedge Tangents — Folio 0027 (p. 23)
 
 .. list-table:: Projective Straightedge Primitives in § 10
    :header-rows: 1

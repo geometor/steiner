@@ -6,11 +6,11 @@
 :folios: 0012, 0013
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 4: The Complete Quadrilateral and Harmonic Diagonals
+:title: § 4
 :excerpt: Proves the harmonic diagonal property of the complete quadrilateral and complete quadrangle, showing that each of the three diagonals is divided harmonically by the other two.
 
-§ 4: The Complete Quadrilateral and Harmonic Diagonals
-======================================================
+§ 4
+===
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

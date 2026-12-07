@@ -4,18 +4,15 @@
 :order: 9
 :folio: 0064
 :folios: 0064, 0065, 0066, 0067
-:breadcrumb_title: Prob. 8 (DE)
+:breadcrumb_title: Achte Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Achte Aufgabe (§ 18, [82]–[85]): Durchschnitt zweier un-gezeichneten Kreise
+:title: Achte Aufgabe
 
 .. _steiner-de-aufgabe-8:
 
-Achte Aufgabe (§ 18, [82]–[85]): Durchschnitt zweier un-gezeichneten Kreise
-===========================================================================
-
-Achte Aufgabe.
-^^^^^^^^^^^^^^
+Achte Aufgabe
+=============
 
 »Die gegenseitigen Durchschnittspunkte zweier gegebenen Kreise zu finden.«
 

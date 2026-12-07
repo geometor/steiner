@@ -6,11 +6,11 @@
 :folios: 0045, 0046, 0047
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 13: The Four Axes of Similitude of Three Circles
+:title: § 13
 :excerpt: Proves Monge's theorem on the four axes of similitude of three circles, showing that the six pairwise centers of similitude align in four collinear triples.
 
-§ 13: The Four Axes of Similitude of Three Circles
-==================================================
+§ 13
+====
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

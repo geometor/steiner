@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 6
-:breadcrumb_title: Prob. 6
+:breadcrumb_title: Problem 6
 :order: 7
 :folio: 0074
 :folios: 0074, 0075
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 6: Contact Points Given Three Points and Two Tangents
+:title: Problem 6
 :excerpt: Finds the contact points on two given tangents for the (up to four) conics passing through three given points and touching both lines.
 
-Appendix Problem 6: Contact Points Given Three Points and Two Tangents
-======================================================================
+Problem 6
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

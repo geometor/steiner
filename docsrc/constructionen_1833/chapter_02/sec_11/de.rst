@@ -4,21 +4,15 @@
 :order: 2
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035, 0036
-:breadcrumb_title: § 11 (DE)
+:breadcrumb_title: § 11
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 11. Vom Aehnlichkeitspunkt zweier Ebenen und Figuren
+:title: § 11 — II. Vom Aehnlichkeitspunkt
 
 .. _steiner-de-s11:
 
-§ 11. Vom Aehnlichkeitspunkt zweier Ebenen und Figuren
-======================================================
-
-II. Vom Aehnlichkeitspunkt.
----------------------------
-
-§ 11.
-^^^^^
+§ 11 — II. Vom Aehnlichkeitspunkt
+=================================
 
 Zieht man in einer Ebene durch irgend einen Punkt :math:`A` (Fig. 13) nach allen Richtungen Strahlen (Gerade :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}`, ......) und bezieht mittelst dieser Strahlen alle Punkte der Ebene dergestalt aufeinander, dass jedem Punkte :math:`\mathfrak{a}`, in einem solchen Strahl, :math:`A\mathfrak{a}`, ein anderer Punkt :math:`\mathfrak{a}_1` im nämlichen Strahl entspricht und zwar unter der Bedingung, dass die Abstände je zweier entsprechenden Punkte von dem Punkte :math:`A`, :math:`A\mathfrak{a}` und :math:`A\mathfrak{a}_1`, durchweg ein und dasselbe gegebene Verhältniss haben, etwa :math:`n : n_1`, so wird dadurch ein solches Beziehungssystem bewirkt, in welchem die Ebene doppelt gesetzt ist, oder was man sich auch so vorstellen kann, als lägen zwei Ebenen, die :math:`E, E_1` heissen mögen, aufeinander, indem nämlich jeder Punkt sowohl als der einen, wie der anderen Ebene angehörend angesehen werden kann; z. B. den Punkt :math:`(\mathfrak{c}_1)` kann man als der Ebene :math:`E` angehörend betrachten, also als :math:`\mathfrak{c}`, und dann entspricht ihm der Punkt :math:`\mathfrak{c}_1`, oder man kann ihn als der Ebene :math:`E_1` angehörend ansehen, das ist als :math:`\mathfrak{c}_1`, und dann entspricht ihm der Punkt :math:`\mathfrak{c}`.
 

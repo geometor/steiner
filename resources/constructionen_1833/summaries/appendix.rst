@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Appendix: Conic Problems, Surveying & Annotations (§ 20)
+:title: Appendix — Summary
 
 .. _constructionen_1833-appendix-summary:
 
-Summary — Appendix: Miscellaneous Problems & Annotations (§ 20, pp. 66–85)
-==========================================================================
+Appendix — Summary
+==================
+
+.. rubric:: Miscellaneous Problems & Editorial Annotations (§ 20 & Anmerkungen, pp. 66–85)
 
 .. summary::
 

@@ -1,19 +1,16 @@
 :type: de
 :layout: book
-:canonical_id: Notes
+:canonical_id: Annotations
 :order: 24
 :folio: 0085
 :folios: 0085, 0086, 0087, 0088, 0089
-:breadcrumb_title: Notes (DE)
+:breadcrumb_title: Anmerkungen
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anmerkungen des Herausgebers (A. J. von Oettingen, 1895)
+:title: Anmerkungen
 
-Anmerkungen des Herausgebers (A. J. von Oettingen, 1895)
-========================================================
-
-Anmerkungen.
-============
+Anmerkungen
+===========
 
 *Jacob Steiner* war geboren am 18. März 1796 zu Utzenstorf, auf halbem Wege von Burgdorf nach Solothurn gelegen, wo seine Eltern ein kleines Bauerngütchen besassen, an dessen Bearbeitung bis zum vollendeten 14. Lebensjahre der kräftig aufwachsende Knabe Theil nahm. Heidelberger Katechismus und Gesangbuch, beides kräftig memorirt, bot ihm fast den einzigen Bildungsstoff dar, ja selbst das Schreiben erlernte er erst im 14. Lebensjahre, und blieb ihm dieses Zeit seines Lebens eine ungeläufige Kunst. Es kostete viel Mühe, den Vater zu bewegen, dass er dem hochbegabten Knaben eine weitere höhere Ausbildung zukommen liesse; nur ungern entliess er den rüstigen Mitarbeiter nach Iferten zu *Pestalozzi*, dessen Ruf bereits im Sinken begriffen war. Auch hier fand *Steiner* nur wenig Anregung durch den Unterricht, der eben viel zu wünschen übrig liess; dennoch dachte er im späteren Leben gern an diese Zeit und zollte seinem einstigen Lehrer stets hohe Achtung. Im Alter von 20 Jahren ging *Steiner* nach Heidelberg, wo er 3 Jahre blieb, obwohl er wiederum keinen seinem Geiste ebenbürtigen Lehrer fand. Die Mittel zum Studium erwarb er sich durch Privatstunden, und mag bei dieser Gelegenheit schon manchen Grundstein zu späteren Arbeiten gelegt haben. Im Jahre 1821 kam er nach Berlin in eine Privaterziehungsanstalt; doch glückte es ihm weder hier, noch in seiner späteren Stellung am Friedrich Werder-Gymnasium; er war bereits im Begriffe, Berlin zu verlassen, als er in das Haus *Wilhelm von Humboldt*'s trat, der von *Steiner*'s Talenten gehört hatte und ihm den Unterricht seines ältesten Sohnes anvertraute. Zum Interesse, das er dem jungen Lehrer entgegenbrachte, trug nicht zum Geringsten der Umstand bei, dass *Humboldt* preussischer Gesandter in Bern gewesen war und die schweizerischen Zustände kannte.
 
@@ -44,7 +41,7 @@ Wer zu *Steiner*'s Füssen gesessen, dem herrlichen Fluss seiner Rede gelauscht,
 5) *Zu S. 65.* Das hier erwähnte Problem, einen Kreis zu construiren, der drei gegebene Kreise berührt, wird das *Apolloni*'sche Problem genannt und es beruht die Lösung auf der Lehre von den Aehnlichkeitspunkten und der Lehre von der Potenz bei Kreisen. *Apollonius von Perga* (200 v. Chr.) schrieb ein Werk: »de tactionibus«, deutsch von *Diesterweg*, Elberfeld 1827, und von *Paucker* (An. St. Petersb. 1831).
 
 Inhalt.
-=======
+-------
 
 .. list-table:: Inhalt
    :header-rows: 1

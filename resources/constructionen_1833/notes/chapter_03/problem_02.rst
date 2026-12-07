@@ -5,11 +5,11 @@
 :folio: 0056
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Second Problem: Notes — Reduction to Problem 1 & Chapter I
+:title: Second Problem — Notes
 
-Second Problem: Notes — Reduction to Problem 1 & Chapter I
-==========================================================
+Second Problem — Notes
+======================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0056 (p. 52)
+.. rubric:: Reduction to Problem 1 & Chapter I · Historical, Algebraic & Archival Apparatus — Folio 0056 (p. 52)
 
 Steiner emphasizes at ``[71]`` (p. 52, folio ``0056``) that once Problem 1 yields even a single parallel, the affine ruler constructions of Chapter I II.B (§ 8) operate identically across rational scalings without touching a compass.

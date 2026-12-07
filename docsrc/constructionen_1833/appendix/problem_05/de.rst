@@ -4,16 +4,13 @@
 :order: 6
 :folio: 0074
 :folios: 0074
-:breadcrumb_title: Prob. 5 (DE)
+:breadcrumb_title: Aufgabe 5
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten
+:title: Aufgabe 5
 
-Anhang Aufgabe 5: Tangente in einem Punkte aus vier Tangenten
-=============================================================
-
-Aufgabe 5.
-----------
+Aufgabe 5
+=========
 
 »Wenn von einem Kegelschnitte vier Tangenten und ein Punkt gegeben sind, so soll man die Tangente finden, welche den Kegelschnitt in diesem Punkte berührt.«
 

@@ -5,12 +5,12 @@
 :folio: 0036
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 12: Summary — Harmonic Similitude & Euler–Feuerbach Line
+:title: § 12 — Summary
 
-§ 12: Summary — Harmonic Similitude & Euler–Feuerbach Line
-==========================================================
+§ 12 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0036 (p. 32)
+.. rubric:: External and Internal Centers of Similitude of Two Circles · Harmonic Similitude & Euler–Feuerbach Line — Folio 0036 (p. 32)
 
 * **Centers of Similitude Formula**: :math:`A = \frac{R M_1 - r_1 M}{R - r_1}`, :math:`I = \frac{R M_1 + r_1 M}{R + r_1}`, with :math:`(M, M_1; A, I) = -1`.
 * **Geometrographic Cost**: :math:`8R_1 + 4R_2` (:math:`S = 12, E = 8`).

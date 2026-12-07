@@ -4,16 +4,13 @@
 :order: 15
 :folio: 0077
 :folios: 0077
-:breadcrumb_title: Prob. 14 (DE)
+:breadcrumb_title: Aufgabe 14
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten
+:title: Aufgabe 14
 
-Anhang Aufgabe 14: Geradenschnitt aus 3 Punkten und 2 Berührungstangenten
-=========================================================================
-
-Aufgabe 14.
------------
+Aufgabe 14
+==========
 
 »Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines durch
 

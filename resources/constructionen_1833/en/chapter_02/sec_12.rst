@@ -6,11 +6,11 @@
 :folios: 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 12: External and Internal Centers of Similitude of Two Circles
+:title: § 12
 :excerpt: Constructs the external and internal centers of similitude of two circles as harmonic conjugates with respect to their centers, classifying homologous and anti-homologous points and secants.
 
-§ 12: External and Internal Centers of Similitude of Two Circles
-================================================================
+§ 12
+====
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

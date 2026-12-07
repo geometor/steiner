@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :breadcrumb_title: Introductory Survey
-:title: Introductory Survey: Reduction of Compass Operations to the Straightedge (§§ 1–2)
+:title: Introductory Survey
 :folio: 0007
 :excerpt: Introductory Survey (§§ 1–2) stating Steiner's core thesis that a straightedge and one fixed circle with its center suffice for all Euclidean constructions, and reviewing Mascheroni, Poncelet, Lambert, and Brianchon.
 :card_image: constructionen_1833/chapter_03/problem_01/0055.g1.svg
@@ -13,8 +13,8 @@
 .. _steiner-01-summary:
 .. _steiner-01-notes:
 
-Introductory Survey: Reduction of Compass Operations to the Straightedge (§§ 1–2)
-=================================================================================
+Introductory Survey
+===================
 
 .. rubric:: Einleitende Uebersicht — Jakob Steiner (Berlin, 1833, pp. 3–6 / [1]–[6])
 

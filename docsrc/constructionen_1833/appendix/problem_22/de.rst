@@ -4,18 +4,15 @@
 :order: 23
 :folio: 0082
 :folios: 0082, 0083, 0084
-:breadcrumb_title: Prob. 22 (DE)
+:breadcrumb_title: Aufgabe 22
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 22: Punkte eines Kreises im Felde bei unzugänglichem Mittelpunkte
+:title: Aufgabe 22
 
-Anhang Aufgabe 22: Punkte eines Kreises im Felde bei unzugänglichem Mittelpunkte
-================================================================================
+Aufgabe 22
+==========
 
-[108] Aufgabe 22.
------------------
-
-»Wenn irgend ein Punkt :math:`a_1` (Fig. 25) eines Kreises und dessen Mittelpunkt :math:`M_1` gegeben sind, wovon der letztere jedoch als unzugänglich vorausgesetzt wird, so soll man beliebig viele andere Punkte des Kreises finden.« Wenn z. B. der Punkt :math:`M_1` durch irgend einen hohen Gegenstand, etwa durch einen Thurm oder Baum etc., der sich auf einer kleinen Insel, oder in der Mitte einer Stadt befindet, gegeben ist, sodass man nicht leicht von allen Seiten, durch den Raum :math:`RS` hindurch, zu demselben gelangen, wohl aber ihn aus dem Punkte :math:`a_1` und aus anderen Punkten :math:`M, A, a, \dots` sehen kann, und wenn verlangt wird, man
+[108] »Wenn irgend ein Punkt :math:`a_1` (Fig. 25) eines Kreises und dessen Mittelpunkt :math:`M_1` gegeben sind, wovon der letztere jedoch als unzugänglich vorausgesetzt wird, so soll man beliebig viele andere Punkte des Kreises finden.« Wenn z. B. der Punkt :math:`M_1` durch irgend einen hohen Gegenstand, etwa durch einen Thurm oder Baum etc., der sich auf einer kleinen Insel, oder in der Mitte einer Stadt befindet, gegeben ist, sodass man nicht leicht von allen Seiten, durch den Raum :math:`RS` hindurch, zu demselben gelangen, wohl aber ihn aus dem Punkte :math:`a_1` und aus anderen Punkten :math:`M, A, a, \dots` sehen kann, und wenn verlangt wird, man
 
 .. picture:: 0082.g1.svg
    :alt: Figur — Anhang Aufgabe 22 (Folio 0082)

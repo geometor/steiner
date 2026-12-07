@@ -6,11 +6,11 @@
 :folios: 0013, 0014, 0015
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 5: Straightedge Construction of the Fourth Harmonic Point
+:title: § 5
 :excerpt: Uses the complete quadrilateral to construct the fourth harmonic point or ray with an unmarked straightedge alone, requiring neither compasses nor metric measurements.
 
-§ 5: Straightedge Construction of the Fourth Harmonic Point
-===========================================================
+§ 5
+===
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

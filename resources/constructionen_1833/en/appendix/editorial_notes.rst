@@ -1,16 +1,16 @@
 :layout: book
-:canonical_id: Notes
-:breadcrumb_title: Notes
+:canonical_id: Annotations
+:breadcrumb_title: Annotations
 :order: 24
 :folio: 0085
 :folios: 0085, 0086, 0087, 0088, 0089
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60, 1895)
+:title: Annotations
 :excerpt: Arthur Joachim von Oettingen's 1895 Ostwald's Klassiker Nr. 60 editorial annotations contextualizing Steiner's 1833 treatise, historical references to Carnot and Poncelet, and the original table of contents.
 
-Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60, 1895)
-===============================================================================
+Annotations
+===========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

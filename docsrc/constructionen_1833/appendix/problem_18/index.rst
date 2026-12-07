@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 18
-:breadcrumb_title: Prob. 18
+:breadcrumb_title: Problem 18
 :order: 19
 :folio: 0080
 :folios: 0080
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
+:title: Problem 18
 :excerpt: Finds the common points and tangents of two conics defined by two shared points and three additional tangents each, reducing the up to sixteen conic pairs via Problem 16.
 
-Appendix Problem 18: Common Points/Tangents from 2 Shared Points & 3 Tangents Each
-==================================================================================
+Problem 18
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

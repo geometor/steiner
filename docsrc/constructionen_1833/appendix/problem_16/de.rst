@@ -4,16 +4,13 @@
 :order: 17
 :folio: 0078
 :folios: 0078, 0079
-:breadcrumb_title: Prob. 16 (DE)
+:breadcrumb_title: Aufgabe 16
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 16: Gemeinschaftliche Punkte und Tangenten zweier Kegelschnitte (2 gemeinsame Punkte)
+:title: Aufgabe 16
 
-Anhang Aufgabe 16: Gemeinschaftliche Punkte und Tangenten zweier Kegelschnitte (2 gemeinsame Punkte)
-====================================================================================================
-
-Aufgabe 16.
------------
+Aufgabe 16
+==========
 
 »Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier gemeinschaftlichen Tangenten finden.«
 
