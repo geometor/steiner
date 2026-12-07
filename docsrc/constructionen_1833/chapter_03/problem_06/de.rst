@@ -4,19 +4,16 @@
 :order: 7
 :folio: 0060
 :folios: 0060, 0061
-:breadcrumb_title: Prob. 6 (DE)
+:breadcrumb_title: Sechste Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Sechste Aufgabe (§ 18, [76]–[78]): Uebertragung einer gegebenen Strecke
+:title: Sechste Aufgabe
 
 .. _steiner-05-de:
 .. _steiner-de-aufgabe-6:
 
-Sechste Aufgabe (§ 18, [76]–[78]): Uebertragung einer gegebenen Strecke
-=======================================================================
-
-Sechste Aufgabe.
-^^^^^^^^^^^^^^^^
+Sechste Aufgabe
+===============
 
 »An einen gegebenen Punkt eine Gerade zu legen, welche einer der Grösse und Lage nach gegebenen Geraden gleich ist.«
 

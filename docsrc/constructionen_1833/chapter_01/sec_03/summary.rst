@@ -5,12 +5,12 @@
 :folio: 0010
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 3: Summary — Cross-Ratio Invariance & Midpoint Criterion
+:title: § 3 — Summary
 
-§ 3: Summary — Cross-Ratio Invariance & Midpoint Criterion
-==========================================================
+§ 3 — Summary
+=============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0010 (p. 6)
+.. rubric:: Cross-Ratio Invariance & Midpoint Criterion — Folio 0010 (p. 6)
 
 * **Harmonic Cross-Ratio**: :math:`(A, B; C, D) = \frac{AC}{BC} : \frac{AD}{BD} = -1 \iff \frac{2}{AB} = \frac{1}{AC} + \frac{1}{AD}`.
 * **Parallel Criterion (Midpoint-Infinity Duality)**: When ray :math:`d` is parallel to base :math:`AC`, the fourth harmonic point recedes to infinity and :math:`b` bisects :math:`AC`.

@@ -4,21 +4,15 @@
 :order: 10
 :folio: 0067
 :folios: 0067, 0068, 0069, 0070
-:breadcrumb_title: § 19 (DE)
+:breadcrumb_title: § 19
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 19. Schlussbemerkung: Warum der Mittelpunkt M unentbehrlich ist
+:title: § 19 — Schlussbemerkung
 
 .. _steiner-de-schluss:
 
-§ 19. Schlussbemerkung: Warum der Mittelpunkt M unentbehrlich ist
-=================================================================
-
-§ 19.
-~~~~~
-
-Schlussbemerkung.
-^^^^^^^^^^^^^^^^^
+§ 19 — Schlussbemerkung
+=======================
 
 Dass nunmehr alle geometrischen Aufgaben, im engeren Sinne genommen, sich in der That durch Hülfe der vorhergehenden acht Aufgaben (§ 18) behandeln lassen, das heisst, dass ihre Auflösung in einer geringeren oder grösseren Zusammensetzung und Wiederholung der für diese gegebenen Constructionen besteht, wie verwickelt sie auch immerhin scheinen mögen, ist leicht einzusehen, sodass also der Zweck dieser Arbeit jetzt als erreicht [87] zu betrachten ist. Die Möglichkeit dieser Behandlung gründet sich vornehmlich auf die vorstehende siebente und achte Aufgabe, indem nämlich, wie schon im Eingange bemerkt worden, bei der gewöhnlichen Geometrie die meisten und schwierigsten Aufgaben bloss mittelst dieser beiden gelöst werden. Wollte man aber in der That alle geometrischen Aufgaben nach der gegenwärtigen Methode, und zwar auf die möglichst einfachste Art lösen, so dürfte man natürlicher Weise bei zusammengesetzten Constructionen nicht Schritt für Schritt dem Verfahren folgen, welches gewöhnlich angewendet wird, wenn der freie Gebrauch beider Instrumente, des Zirkels und des Linels, gestattet ist, sondern man müsste vielmehr darauf bedacht sein, die Auflösungen, so viel wie möglich, für die hier erlaubten Hülfsmittel einfach und bequem zu machen. In dieser Hinsicht sind die obigen sechs ersten Aufgaben selbst als wesentliche Beispiele zu betrachten. Ausserdem zeigen die vorstehenden Aufgaben insgesamt, dass es auch hierbei, wie denn in der Geometrie überhaupt, vornehmlich darauf ankommt, die Eigenschaften der Abhängigkeit der Figuren voneinander genauer zu erforschen. — Insbesondere will ich hier nur noch bemerken, dass z. B. bei solchen Aufgaben, wo verlangt wird: »einem bloss der Grösse und Lage nach gegebenen Kreise :math:`M_1` (oder auch einem bloss durch irgend drei Bedingungen bestimmten Kreise :math:`M_1`), ein regelmässiges Vieleck ein- oder umzuschreiben«, man unter anderen so verfahren kann, dass man dieselbe Aufgabe [88] vorerst für den gegebenen Hülfskreis :math:`M` löst und sodann das gefundene Vieleck, mittelst der zu den Kreisen gehörenden Aehnlichkeitspunkte :math:`A` und :math:`I`, auf den Kreis :math:`M_1` projicirt u. s. w.; wozu die obigen Constructionen hinreichende Anleitung geben.
 

@@ -4,18 +4,15 @@
 :order: 2
 :folio: 0054
 :folios: 0054, 0055, 0056
-:breadcrumb_title: Prob. 1 (DE)
+:breadcrumb_title: Erste Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt
+:title: Erste Aufgabe
 
 .. _steiner-de-aufgabe-1:
 
-Erste Aufgabe (§ 18, [68]–[71]): Parallele durch einen beliebigen Punkt
-=======================================================================
-
-Erste Aufgabe.
-^^^^^^^^^^^^^^
+Erste Aufgabe
+=============
 
 »Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen
 

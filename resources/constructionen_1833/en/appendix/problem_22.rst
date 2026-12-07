@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 22
-:breadcrumb_title: Prob. 22
+:breadcrumb_title: Problem 22
 :order: 23
 :folio: 0082
 :folios: 0082, 0083, 0084
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible Center
+:title: Problem 22
 :excerpt: Applies Steiner's fixed-circle straightedge method to practical geodesy: plotting points of a large circle around an inaccessible terrain obstacle using surveying staves and one clear auxiliary circle.
 
-Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible Center
-=================================================================================
+Problem 22
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

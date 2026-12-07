@@ -9,24 +9,16 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*Geometrical Constructions* is transcribed directly from Public Domain archival scans indexed in ``resources/constructionen_1833/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/constructionen_1833/`` compile into synchronized reading tracks (EN · DE · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Calibrated Vector Diagrams** — Geometric figures are rendered as interactive ``.euclid-graphic`` SVGs linked directly to the text through inline ``:g:``/``:eq:`` semantic bindings.
-
-.. include:: _stats.rst.inc
+*Geometrical Constructions* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------
 
-* :doc:`Appendix Problem 22: Plotting a Circle in the Field Around an Inaccessible… </constructionen_1833/appendix/problem_22/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60,… — Notes </constructionen_1833/appendix/editorial_notes/notes>` — Folio audit trail and primary-source traceability on GitHub.
-* :doc:`Editorial Annotations by A. J. von Oettingen (Ostwald's Klassiker Nr. 60,… </constructionen_1833/appendix/editorial_notes/index>` — Opening unit of the compiled Book Codex.
+* :doc:`Appendix, Problem 22 </constructionen_1833/appendix/problem_22/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights (plotting a circle in the field around an inaccessible center).
+* :doc:`Annotations — Notes </constructionen_1833/appendix/editorial_notes/notes>` — Folio audit trail and primary-source traceability on GitHub.
+* :doc:`§ 1 </constructionen_1833/overview/sec_01/index>` — Opening unit of the compiled Book Codex (*Einleitende Uebersicht*, folio ``0007``).
 
 Apparatus Scope
 ---------------

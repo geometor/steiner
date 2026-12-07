@@ -5,11 +5,11 @@
 :folio: 0079
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 17: Notes — 16-Case Composite Rule
+:title: Problem 17 — Notes
 
-Appendix Problem 17: Notes — 16-Case Composite Rule
-===================================================
+Problem 17 — Notes
+==================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0079 (p. 75)
+.. rubric:: 16-Case Composite Rule · Historical, Algebraic & Archival Apparatus — Folio 0079 (p. 75)
 
 Prepares the 16-case composite conic-pair reductions noted in Problems 18–19 (folios ``0079``–``0080``).

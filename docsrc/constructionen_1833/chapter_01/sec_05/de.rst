@@ -4,16 +4,13 @@
 :order: 3
 :folio: 0013
 :folios: 0013, 0014, 0015
-:breadcrumb_title: § 5 (DE)
+:breadcrumb_title: § 5
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 5. Grundaufgaben mittelst des vollständigen Vierseits
+:title: § 5
 
-§ 5. Grundaufgaben mittelst des vollständigen Vierseits
-=======================================================
-
-§ 5.
-----
+§ 5
+===
 
 Von den zahlreichen Folgerungen und Anwendungen, die sich aus dem letzten Satze (§ 4) ziehen lassen, sollen hier nur einige und zwar zunächst folgende herausgehoben werden.
 

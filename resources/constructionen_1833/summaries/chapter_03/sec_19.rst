@@ -5,12 +5,12 @@
 :folio: 0067
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 19: Summary — Why Center M Cannot Be Reconstructed
+:title: § 19 — Summary
 
-§ 19: Summary — Why Center M Cannot Be Reconstructed
-====================================================
+§ 19 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0067 (p. 63)
+.. rubric:: Why Center M Cannot Be Reconstructed — Folio 0067 (p. 63)
 
 * **Negative Theorem**: Given an empty circle :math:`\Omega` without its center :math:`M`, no finite straightedge construction can locate :math:`M`.
 * **Minimal Condition**: One circle :math:`\Omega` **plus** its center :math:`M` (or any two intersecting circles, whose line of centers supplies centers by Problem 1/3) is both necessary and sufficient.

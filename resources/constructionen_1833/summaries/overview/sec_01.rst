@@ -5,12 +5,12 @@
 :folio: 0007
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 1: Summary — Fixed-Circle Straightedge Reduction
+:title: § 1 — Summary
 
-§ 1: Summary — Fixed-Circle Straightedge Reduction
-==================================================
+§ 1 — Summary
+=============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0007 (p. 3)
+.. rubric:: Fixed-Circle Straightedge Reduction — Folio 0007 (p. 3)
 
 .. list-table:: Constructibility & Operation Subspaces Across Minimal Instruments
    :header-rows: 1

@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 14
-:breadcrumb_title: Prob. 14
+:breadcrumb_title: Problem 14
 :order: 15
 :folio: 0077
 :folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 14: Line Cuts with Conic from 3 Points + 2 Contact Tangents
+:title: Problem 14
 :excerpt: Finds the intersections of a straight line with the unique conic determined by three points together with the tangents at two of them.
 
-Appendix Problem 14: Line Cuts with Conic from 3 Points + 2 Contact Tangents
-============================================================================
+Problem 14
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

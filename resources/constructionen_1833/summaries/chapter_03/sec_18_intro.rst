@@ -5,14 +5,14 @@
 :folio: 0054
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 18: Summary — Complete Poncelet–Steiner Reduction Schema
+:title: § 18 — Summary
 
 .. _steiner-04-summary:
 
-§ 18: Summary — Complete Poncelet–Steiner Reduction Schema
-==========================================================
+§ 18 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0054 (p. 50)
+.. rubric:: Reduction of All Constructions to Eight Fundamental Problems · Complete Poncelet–Steiner Reduction Schema — Folio 0054 (p. 50)
 
 1. **Problems 1–5 (Affine & Angular Operations)**: Parallels, rational segment ratios, perpendiculars, angle copy, and angle bisection (:math:`m_1 = m_2 = m_3 = 0`).
 2. **Problems 6–8 (Metric Transfer & Quadratic Oracles)**: Segment transfer by centers of similitude, line–circle intersection by homothety onto :math:`\Omega`, and circle–circle intersection by the radical axis.

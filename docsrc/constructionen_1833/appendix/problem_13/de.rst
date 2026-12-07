@@ -4,16 +4,13 @@
 :order: 14
 :folio: 0077
 :folios: 0077
-:breadcrumb_title: Prob. 13 (DE)
+:breadcrumb_title: Aufgabe 13
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt
+:title: Aufgabe 13
 
-Anhang Aufgabe 13: Tangenten aus 4 Tangenten nebst Berührungspunkt
-==================================================================
-
-Aufgabe 13.
------------
+Aufgabe 13
+==========
 
 »Diejenigen Geraden, welche durch einen gegebenen Punkt gehen, und einen durch
 

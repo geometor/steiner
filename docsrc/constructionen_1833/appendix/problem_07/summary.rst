@@ -5,11 +5,11 @@
 :folio: 0075
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 7: Summary — Dual of Problem 6
+:title: Problem 7 — Summary
 
-Appendix Problem 7: Summary — Dual of Problem 6
-===============================================
+Problem 7 — Summary
+===================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0075 (p. 71)
+.. rubric:: Tangents at Given Points Given Three Tangents and Two Points · Dual of Problem 6 — Folio 0075 (p. 71)
 
 * **Reduction Engine**: Problems 2–7 jointly solve all composite conditions (Problems 8–15).

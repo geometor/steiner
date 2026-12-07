@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 16
-:breadcrumb_title: Prob. 16
+:breadcrumb_title: Problem 16
 :order: 17
 :folio: 0078
 :folios: 0078, 0079
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 16: Remaining Common Points & Tangents of Two Conics Sharing 2 Points
+:title: Problem 16
 :excerpt: Determines the remaining common points and common tangents of two conics that already share two known points, replacing circular radical axes with projective secant pencils.
 
-Appendix Problem 16: Remaining Common Points & Tangents of Two Conics Sharing 2 Points
-======================================================================================
+Problem 16
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

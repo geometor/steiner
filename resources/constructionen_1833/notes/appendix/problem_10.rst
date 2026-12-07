@@ -5,11 +5,11 @@
 :folio: 0077
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 10: Notes — Multiplicity 4
+:title: Problem 10 — Notes
 
-Appendix Problem 10: Notes — Multiplicity 4
-===========================================
+Problem 10 — Notes
+==================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0077 (p. 73)
+.. rubric:: Multiplicity 4 · Historical, Algebraic & Archival Apparatus — Folio 0077 (p. 73)
 
 Steiner states the exact reduction explicitly at the end of Problem 15 (p. 74 / folio ``0078``).

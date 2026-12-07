@@ -5,11 +5,11 @@
 :folio: 0072
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 3: Notes — Projective Duality in Pencil Form
+:title: Problem 3 — Notes
 
-Appendix Problem 3: Notes — Projective Duality in Pencil Form
-=============================================================
+Problem 3 — Notes
+=================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0072 (p. 68)
+.. rubric:: Projective Duality in Pencil Form · Historical, Algebraic & Archival Apparatus — Folio 0072 (p. 68)
 
 Notice how Brianchon-dual pencil geometry seamlessly translates into collinear involution pairs along the fixed tangent :math:`A` (folios ``0072``–``0073``, pp. 68–69 / ``[94]``–``[95]``).

@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 7
-:breadcrumb_title: Prob. 7
+:breadcrumb_title: Problem 7
 :order: 8
 :folio: 0075
 :folios: 0075, 0076
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 7: Tangents at Given Points Given Three Tangents and Two Points
+:title: Problem 7
 :excerpt: Constructs the tangents at two given points for the (up to four) conics touching three given lines and passing through both points—the projective dual of Appendix Problem 6.
 
-Appendix Problem 7: Tangents at Given Points Given Three Tangents and Two Points
-================================================================================
+Problem 7
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

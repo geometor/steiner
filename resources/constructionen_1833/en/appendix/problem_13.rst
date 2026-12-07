@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 13
-:breadcrumb_title: Prob. 13
+:breadcrumb_title: Problem 13
 :order: 14
 :folio: 0077
 :folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
+:title: Problem 13
 :excerpt: Constructs the tangents from a point to the unique conic determined by four tangents together with the contact point on one of them—the projective dual of Problem 12.
 
-Appendix Problem 13: Tangents from Point to Conic from 4 Tangents + 1 Contact Point
-===================================================================================
+Problem 13
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

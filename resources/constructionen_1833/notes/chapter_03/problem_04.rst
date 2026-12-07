@@ -5,11 +5,11 @@
 :folio: 0059
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Fourth Problem: Notes — Projective vs. Euclidean Orientation
+:title: Fourth Problem — Notes
 
-Fourth Problem: Notes — Projective vs. Euclidean Orientation
-============================================================
+Fourth Problem — Notes
+======================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0059 (p. 55)
+.. rubric:: Projective vs. Euclidean Orientation · Historical, Algebraic & Archival Apparatus — Folio 0059 (p. 55)
 
 Note that central angles around :math:`M` also immediately furnish opposite-sense reflections across :math:`M`, enabling congruent angle copying in both orientations (`Fig. 21`, radii :g:`ef <0059.g1:/ e f />` and :g:`gh <0059.g1:/ g h />`).

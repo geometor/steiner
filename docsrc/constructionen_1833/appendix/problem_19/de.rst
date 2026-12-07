@@ -4,16 +4,13 @@
 :order: 20
 :folio: 0080
 :folios: 0080
-:breadcrumb_title: Prob. 19 (DE)
+:breadcrumb_title: Aufgabe 19
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten
+:title: Aufgabe 19
 
-Anhang Aufgabe 19: Zwei Kegelschnitte aus 2 gemeinsamen Tangenten und je 3 Punkten
-==================================================================================
-
-Aufgabe 19.
------------
+Aufgabe 19
+==========
 
 »Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«
 

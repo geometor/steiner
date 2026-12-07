@@ -4,16 +4,13 @@
 :order: 5
 :folio: 0073
 :folios: 0073, 0074
-:breadcrumb_title: Prob. 4 (DE)
+:breadcrumb_title: Aufgabe 4
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente
+:title: Aufgabe 4
 
-Anhang Aufgabe 4: Berührungspunkt aus vier Punkten und einer Tangente
-=====================================================================
-
-Aufgabe 4.
-----------
+Aufgabe 4
+=========
 
 »Wenn von einem Kegelschnitte vier Punkte und eine Tangente gegeben sind, so soll man den Punkt finden, in welchem die letztere vom Kegelschnitte berührt wird.«
 

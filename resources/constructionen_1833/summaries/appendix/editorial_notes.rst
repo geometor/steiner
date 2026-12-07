@@ -1,16 +1,16 @@
 :layout: book
-:canonical_id: Notes (Summary)
+:canonical_id: Annotations (Summary)
 :breadcrumb_title: Summary
 :order: 24
 :folio: 0085
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Editorial Notes: Summary — Critical Edition Apparatus
+:title: Annotations — Summary
 
-Editorial Notes: Summary — Critical Edition Apparatus
-=====================================================
+Annotations — Summary
+=====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0085 (p. 81)
+.. rubric:: A. J. von Oettingen (Ostwald's Klassiker Nr. 60, 1895) · Critical Edition Apparatus — Folio 0085 (p. 81)
 
 * **Folios ``0085``–``0088``**: Oettingen's *Anmerkungen* (pp. 81–84).
 * **Folio ``0089``**: Original 1895 Table of Contents (*Inhalt*, p. 85).

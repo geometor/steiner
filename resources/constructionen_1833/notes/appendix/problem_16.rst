@@ -5,11 +5,11 @@
 :folio: 0078
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 16: Notes — Similitude Points on Two Conics
+:title: Problem 16 — Notes
 
-Appendix Problem 16: Notes — Similitude Points on Two Conics
-============================================================
+Problem 16 — Notes
+==================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0078 (p. 74)
+.. rubric:: Similitude Points on Two Conics · Historical, Algebraic & Archival Apparatus — Folio 0078 (p. 74)
 
 Notice the parallel with Chapter II (§§ 12–17): the projection points :math:`A, I` on common secant :math:`\mathfrak{RS}` directly generalize circular centers of similitude to arbitrary conics (folios ``0078``–``0079``, pp. 74–75).

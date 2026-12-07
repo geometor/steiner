@@ -5,11 +5,11 @@
 :folio: 0080
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 19: Notes — Reduction via Problem 6 & 17
+:title: Problem 19 — Notes
 
-Appendix Problem 19: Notes — Reduction via Problem 6 & 17
-=========================================================
+Problem 19 — Notes
+==================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0080 (p. 76)
+.. rubric:: Reduction via Problem 6 & 17 · Historical, Algebraic & Archival Apparatus — Folio 0080 (p. 76)
 
 Closes the two-conic section on folio ``0080`` (p. 76) before the celebrated Castillon–Poncelet polygon theorems (Problems 20–21).

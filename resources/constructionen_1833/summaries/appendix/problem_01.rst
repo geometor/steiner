@@ -5,12 +5,12 @@
 :folio: 0071
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 1: Summary — Projective Fixed-Point Loop
+:title: Problem 1 — Summary
 
-Appendix Problem 1: Summary — Projective Fixed-Point Loop
-=========================================================
+Problem 1 — Summary
+===================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0071 (p. 67)
+.. rubric:: Triangle Circumscribed About One Triangle and Inscribed in Another · Projective Fixed-Point Loop — Folio 0071 (p. 67)
 
 * **Given**: Triangle :math:`B B_1 B_2` (vertices) and triangle :math:`A A_1 A_2` (sides).
 * **Result**: 0, 1, or 2 triangles solving the Poncelet-style cyclic closure, using only straightedge joins and fixed circle :math:`\Omega`.

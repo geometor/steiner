@@ -5,11 +5,11 @@
 :folio: 0078
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 15: Summary — Dual of Problem 14
+:title: Problem 15 — Summary
 
-Appendix Problem 15: Summary — Dual of Problem 14
-=================================================
+Problem 15 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0078 (p. 74)
+.. rubric:: Tangents from a Point to a Conic from Three Tangents and Two Contact Points · Dual of Problem 14 — Folio 0078 (p. 74)
 
 * **Taxonomy Closed**: Completes Steiner's 14-problem classification (2–15) of single-conic intersections and tangents.

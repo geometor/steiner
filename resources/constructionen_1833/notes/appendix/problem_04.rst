@@ -5,11 +5,11 @@
 :folio: 0073
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 4: Notes — Abbreviated Two-Pair Method
+:title: Problem 4 — Notes
 
-Appendix Problem 4: Notes — Abbreviated Two-Pair Method
-=======================================================
+Problem 4 — Notes
+=================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0073 (p. 69)
+.. rubric:: Abbreviated Two-Pair Method · Historical, Algebraic & Archival Apparatus — Folio 0073 (p. 69)
 
 Method II in Problem 4 (folio ``0074``, p. 70 / ``[96]``) halves the straightedge line count by exploiting the involution symmetry :math:`a \leftrightarrow \alpha` directly via chord intersections :math:`ab` and :math:`\alpha_1 \beta_1`.

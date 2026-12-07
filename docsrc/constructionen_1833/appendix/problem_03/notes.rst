@@ -5,12 +5,12 @@
 :folio: 0072
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 3: Notes — Projective Duality in Pencil Form
+:title: Problem 3 — Notes
 
-Appendix Problem 3: Notes — Projective Duality in Pencil Form
-=============================================================
+Problem 3 — Notes
+=================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0072 (p. 68)
+.. rubric:: Projective Duality in Pencil Form · Historical, Algebraic & Archival Apparatus — Folio 0072 (p. 68)
 
 Notice how Brianchon-dual pencil geometry seamlessly translates into collinear involution pairs along the fixed tangent :math:`A` (folios ``0072``–``0073``, pp. 68–69 / ``[94]``–``[95]``).
 
@@ -18,28 +18,8 @@ Notice how Brianchon-dual pencil geometry seamlessly translates into collinear i
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0072``
-     - 68
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/steiner/main/resources/constructionen_1833/folios/0072.png>`_ · `Transcription (.rst) <https://github.com/geometor/steiner/blob/main/resources/constructionen_1833/folios/0072.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/steiner/blob/main/resources/constructionen_1833/folios/0072.notes.rst>`_
-   * - ``0073``
-     - 69
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/steiner/main/resources/constructionen_1833/folios/0073.png>`_ · `Transcription (.rst) <https://github.com/geometor/steiner/blob/main/resources/constructionen_1833/folios/0073.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/steiner/blob/main/resources/constructionen_1833/folios/0073.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `constructionen_1833/appendix/problem_03 <https://github.com/geometor/steiner/blob/main/docsrc/constructionen_1833/appendix/problem_03>`_.
+   **Archival Provenance:** Folios ``0072``–``0073`` (pp. 68–69) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/steiner/tree/main/resources/constructionen_1833/folios>`_ · `Edit this unit <https://github.com/geometor/steiner/tree/main/docsrc/constructionen_1833/appendix/problem_03>`_.
 
 .. END_FOLIO_PROVENANCE

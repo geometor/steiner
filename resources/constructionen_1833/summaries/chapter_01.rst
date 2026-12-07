@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Chapter I: Rectilinear Figures & Harmonic Pencils (§§ 3–9)
+:title: Chapter I — Summary
 
 .. _constructionen_1833-chapter_01-summary:
 
-Summary — Chapter I: Rectilinear Figures & Harmonic Pencils (§§ 3–9, pp. 6–22)
-==============================================================================
+Chapter I — Summary
+===================
+
+.. rubric:: Some Properties of Rectilinear Figures and Straightedge Constructions (§§ 3–9, pp. 6–22)
 
 .. summary::
 

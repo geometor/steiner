@@ -5,11 +5,11 @@
 :folio: 0080
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 18: Notes — Reduction via Problem 7 & 16
+:title: Problem 18 — Notes
 
-Appendix Problem 18: Notes — Reduction via Problem 7 & 16
-=========================================================
+Problem 18 — Notes
+==================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0080 (p. 76)
+.. rubric:: Reduction via Problem 7 & 16 · Historical, Algebraic & Archival Apparatus — Folio 0080 (p. 76)
 
 Folio ``0080`` (p. 76 / ``[105]``): Steiner remarks how effortlessly symbolic combinatorics reveals all 16 cases without tedious repetition.

@@ -38,16 +38,16 @@ Inhaltsverzeichnis
 ------------------
 
 **Einleitende Uebersicht (§§ 1–2, S. 3–6 / [1]–[6])**
-   :doc:`Übersicht <overview/index>` · :doc:`§ 1 (DE) <overview/sec_01/de>` · :doc:`§ 2 (DE) <overview/sec_02/de>`
+   :doc:`Einleitende Uebersicht <overview/index>` · :doc:`§ 1 <overview/sec_01/de>` · :doc:`§ 2 <overview/sec_02/de>`
 
-**Erstes Kapitel: Harmonische Strahlen und Punkte (§§ 3–9, S. 6–22 / [6]–[28])**
-   :doc:`Kapitel I <chapter_01/index>` · :doc:`§ 3 (DE) <chapter_01/sec_03/de>` · :doc:`§ 6 (DE) <chapter_01/sec_06/de>` · :doc:`§ 9 (DE) <chapter_01/sec_09/de>`
+**Erstes Kapitel: Einige Eigenschaften geradliniger Figuren und darauf gegründete Constructionen mittelst des Lineals allein (§§ 3–9, S. 6–22 / [6]–[28])**
+   :doc:`Erstes Kapitel <chapter_01/index>` · :doc:`§ 3 <chapter_01/sec_03/de>` · :doc:`§ 6 <chapter_01/sec_06/de>` · :doc:`§ 9 <chapter_01/sec_09/de>`
 
-**Zweites Kapitel: Vom Kreise — Polaren, Aehnlichkeit und Potenz (§§ 10–17, S. 23–50 / [29]–[67])**
-   :doc:`Kapitel II <chapter_02/index>` · :doc:`§ 10 (DE) <chapter_02/sec_10/de>` · :doc:`§ 11 (DE) <chapter_02/sec_11/de>` · :doc:`§ 14 (DE) <chapter_02/sec_14/de>` · :doc:`§ 17 (DE) <chapter_02/sec_17/de>`
+**Zweites Kapitel: Ueber einige Eigenschaften des Kreises (§§ 10–17, S. 23–50 / [29]–[67])**
+   :doc:`Zweites Kapitel <chapter_02/index>` · :doc:`§ 10 <chapter_02/sec_10/de>` · :doc:`§ 11 <chapter_02/sec_11/de>` · :doc:`§ 14 <chapter_02/sec_14/de>` · :doc:`§ 17 <chapter_02/sec_17/de>`
 
-**Drittes Kapitel: Die acht Fundamental-Aufgaben & Schluss (§§ 18–19, S. 50–65 / [68]–[89])**
-   :doc:`Kapitel III <chapter_03/index>` · :doc:`Aufgabe 1 <chapter_03/problem_01/de>` · :doc:`Aufgabe 6 <chapter_03/problem_06/de>` · :doc:`Aufgabe 8 <chapter_03/problem_08/de>` · :doc:`§ 19 Schluss <chapter_03/sec_19/de>`
+**Drittes Kapitel: Lösung aller geometrischen Aufgaben mittelst des Lineals, wenn ein fester Kreis gegeben ist (§§ 18–19, S. 50–65 / [68]–[89])**
+   :doc:`Drittes Kapitel <chapter_03/index>` · :doc:`Erste Aufgabe <chapter_03/problem_01/de>` · :doc:`Sechste Aufgabe <chapter_03/problem_06/de>` · :doc:`Achte Aufgabe <chapter_03/problem_08/de>` · :doc:`§ 19 — Schlussbemerkung <chapter_03/sec_19/de>`
 
-**Anhang: Vermischte Aufgaben über Kegelschnitte (§ 20, S. 66–80) & Anmerkungen (S. 81–84)**
+**Anhang: Vermischte Aufgaben, nebst Andeutung ihrer Lösung mittelst des Lineals und eines festen Kreises (§ 20, S. 66–80) & Anmerkungen (S. 81–85)**
    :doc:`Anhang <appendix/index>` · :doc:`§ 20 <appendix/sec_20/de>` · :doc:`Aufgabe 22 <appendix/problem_22/de>` · :doc:`Anmerkungen <appendix/editorial_notes/de>`

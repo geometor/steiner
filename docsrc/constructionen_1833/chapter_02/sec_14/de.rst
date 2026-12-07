@@ -4,15 +4,15 @@
 :order: 5
 :folio: 0047
 :folios: 0047, 0048
-:breadcrumb_title: § 14 (DE)
+:breadcrumb_title: § 14
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 14. Vom Ort der Punkte gleicher Differenz der Abstandsquadrate
+:title: § 14 — III. A. Vom Ort der gleichen Potenzen
 
 .. _steiner-de-s14:
 
-§ 14. Vom Ort der Punkte gleicher Differenz der Abstandsquadrate
-================================================================
+§ 14 — III. A. Vom Ort der gleichen Potenzen
+============================================
 
 59
 

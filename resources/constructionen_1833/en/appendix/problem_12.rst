@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 12
-:breadcrumb_title: Prob. 12
+:breadcrumb_title: Problem 12
 :order: 13
 :folio: 0077
 :folios: 0077
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
+:title: Problem 12
 :excerpt: Finds the intersections of a straight line with the unique conic determined by four points together with the tangent at one of them.
 
-Appendix Problem 12: Line Cuts with Conic from 4 Points + 1 Contact Tangent
-===========================================================================
+Problem 12
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

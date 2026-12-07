@@ -1,18 +1,18 @@
 :layout: book
 :canonical_id: Prob. 3
-:breadcrumb_title: Prob. 3
+:breadcrumb_title: Third Problem
 :order: 4
 :folio: 0056
 :folios: 0056, 0057, 0058, 0059
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
+:title: Third Problem
 :excerpt: Third Fundamental Problem: erects or drops a perpendicular to any straight line using right angles inscribed in semicircles of the fixed auxiliary circle and parallel transport.
 
 .. _steiner-en-aufgabe-3:
 
-Third Problem (§ 18, [71]–[75]): Dropping a Perpendicular to a Straight Line
-============================================================================
+Third Problem
+=============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

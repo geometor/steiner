@@ -13,7 +13,7 @@ canonical primary and editorial sources under ``resources/constructionen_1833/``
   ``:folios:`` frontmatter and stripped superseded diagram PNG references
 - All 51 unit ``summary.rst`` tracks from ``summaries/<unit>.rst``
 - All 51 unit ``notes.rst`` tracks from ``notes/<unit>.rst`` plus deterministic
-  GitHub scholar-audit provenance tables
+  GitHub scholar-audit provenance colophons
 - All 26 calibrated ``.euclid-graphic`` ``.g*.svg`` vectors via ``sync_unit_graphics``
 
 Usage::
@@ -38,7 +38,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_collection_containers,
         sync_unit_graphics,
@@ -54,7 +54,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_collection_containers,
         sync_unit_graphics,
@@ -80,6 +80,9 @@ PROVENANCE_BEGIN = ".. BEGIN_FOLIO_PROVENANCE"
 PROVENANCE_END = ".. END_FOLIO_PROVENANCE"
 _UNIT_BREAK_RE = re.compile(r"^\.\.\s+unit-break::\s*(\S+)\s*$")
 _FN_DEF_RE = re.compile(r"^\.\.\s+\[(\*|\d+|#[^\]]*)\]")
+_PAGE_MARKER_PREFIX_RE = re.compile(r"^(\[\d+\])\s+(.*)$")
+_UNDERLINE_RE = re.compile(r"^([=\-~^+\*])\1{2,}$")
+_DEMOTE_UNDERLINE = {"=": "-", "-": "~", "~": "^", "^": "+", "+": "*"}
 
 
 def default_repo_root() -> Path:
@@ -223,8 +226,8 @@ def compile_unit_notes(
     repo_root: Path,
     unit_rel_docsrc: str,
 ) -> str:
-    """Combine clean source notes prose with a deterministic GitHub provenance table."""
-    table_rst = render_provenance_table(
+    """Combine clean source notes prose with a deterministic GitHub provenance colophon."""
+    colophon_rst = render_provenance_colophon(
         folios,
         repo_root=repo_root,
         gh_org="geometor",
@@ -232,7 +235,7 @@ def compile_unit_notes(
         gh_branch="main",
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
     if PROVENANCE_BEGIN in prose_text and PROVENANCE_END in prose_text:
         pattern = re.compile(
             re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",
@@ -251,7 +254,7 @@ def inject_provenance_into_notes(
     unit_rel_docsrc: str,
     write: bool = True,
 ) -> str:
-    """Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``."""
+    """Insert or refresh the GitHub scholar-audit provenance colophon in ``notes_path``."""
     existing = notes_path.read_text(encoding="utf-8") if notes_path.is_file() else ""
     updated = compile_unit_notes(
         existing,
@@ -288,6 +291,68 @@ def _sync_text_file(
     return changed
 
 
+def _is_two_line_heading(block: str) -> bool:
+    """Return True if ``block`` is a 2-line underlined RST heading."""
+    lines = block.splitlines()
+    return (
+        len(lines) == 2
+        and bool(lines[0].strip())
+        and not lines[0].lstrip().startswith((":", ".."))
+        and bool(_UNDERLINE_RE.match(lines[1].strip()))
+    )
+
+
+def _strip_heading_punct(text: str) -> str:
+    """Normalize a heading string for duplicate detection."""
+    cleaned = text.strip().rstrip(".").strip()
+    m = _PAGE_MARKER_PREFIX_RE.match(cleaned)
+    return m.group(2).strip() if m else cleaned
+
+
+def _clean_de_body_blocks(blocks: list[str], heading: str) -> list[str]:
+    """Remove leading body headings that duplicate H1 and demote body ``=`` headings."""
+    out = list(blocks)
+    heading_parts = [_strip_heading_punct(p) for p in heading.split("—")]
+    pending_marker = ""
+
+    # Strip leading heading block(s) that strictly duplicate the page H1 (e.g., `Aufgabe 1.`,
+    # `Erste Aufgabe.`, `§ 2.`, `Anmerkungen.`, or `§ 19.` + `Schlussbemerkung.`).
+    while out and _is_two_line_heading(out[0]):
+        raw_title = out[0].splitlines()[0].strip()
+        m_page = _PAGE_MARKER_PREFIX_RE.match(raw_title)
+        norm = _strip_heading_punct(raw_title)
+        if norm == _strip_heading_punct(heading) or (
+            len(heading_parts) == 2 and norm in heading_parts and "[*]" not in raw_title
+        ):
+            if m_page and not pending_marker:
+                pending_marker = m_page.group(1)
+            out.pop(0)
+            continue
+        break
+
+    if pending_marker and out:
+        out[0] = f"{pending_marker} {out[0]}"
+
+    # Ensure strictly one H1 (`=`) per compiled de.rst: demote any body heading hierarchy
+    # that still contains an `=` underline by one level.
+    has_body_h1 = any(
+        _is_two_line_heading(b) and b.splitlines()[1].strip()[0] == "=" for b in out
+    )
+    if has_body_h1:
+        demoted: list[str] = []
+        for blk in out:
+            if _is_two_line_heading(blk):
+                title_ln, under_ln = blk.splitlines()
+                ch = under_ln.strip()[0]
+                new_ch = _DEMOTE_UNDERLINE.get(ch, ch)
+                demoted.append(f"{title_ln}\n{new_ch * max(3, len(title_ln))}")
+            else:
+                demoted.append(blk)
+        out = demoted
+
+    return out
+
+
 def _compile_unit_de(
     unit_spec: dict[str, Any],
     folios: list[FolioRecord],
@@ -312,6 +377,12 @@ def _compile_unit_de(
         anchor="",
         skip_leading_headings=False,
     )
+
+    parts = compiled.split("\n\n")
+    # parts[0] = frontmatter, parts[1] = H1 block, parts[2:] = body + optional footnotes
+    if len(parts) > 2:
+        parts = parts[:2] + _clean_de_body_blocks(parts[2:], heading)
+        compiled = "\n\n".join(parts).rstrip() + "\n"
 
     head_meta, rest = compiled.split("\n\n", 1)
     extra_fields = (

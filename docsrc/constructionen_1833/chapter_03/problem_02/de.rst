@@ -4,18 +4,15 @@
 :order: 3
 :folio: 0056
 :folios: 0056
-:breadcrumb_title: Prob. 2 (DE)
+:breadcrumb_title: Zweite Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke
+:title: Zweite Aufgabe
 
 .. _steiner-de-aufgabe-2:
 
-Zweite Aufgabe (§ 18, [71]): Theilung und Vervielfachung einer Strecke
-======================================================================
-
-Zweite Aufgabe.
-^^^^^^^^^^^^^^^
+Zweite Aufgabe
+==============
 
 »Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
 

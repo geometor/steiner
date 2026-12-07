@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 5
-:breadcrumb_title: Prob. 5
+:breadcrumb_title: Problem 5
 :order: 6
 :folio: 0074
 :folios: 0074
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 5: Tangent at a Point Given Four Tangents and One Point
+:title: Problem 5
 :excerpt: Determines the tangents at a given point to the (up to two) conics touching four given lines and passing through that point—the projective dual of Appendix Problem 4.
 
-Appendix Problem 5: Tangent at a Point Given Four Tangents and One Point
-========================================================================
+Problem 5
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

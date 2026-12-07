@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Chapter III: The Eight Fundamental Problems & Completeness (§§ 18–19)
+:title: Chapter III — Summary
 
 .. _constructionen_1833-chapter_03-summary:
 
-Summary — Chapter III: The Eight Fundamental Problems (§§ 18–19, pp. 50–65)
-===========================================================================
+Chapter III — Summary
+=====================
+
+.. rubric:: Solution of All Geometric Problems by Means of the Straightedge (§§ 18–19, pp. 50–65)
 
 .. summary::
 

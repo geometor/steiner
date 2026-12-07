@@ -4,16 +4,13 @@
 :order: 2
 :folio: 0071
 :folios: 0071, 0072
-:breadcrumb_title: Prob. 1 (DE)
+:breadcrumb_title: Aufgabe 1
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 1: Dreieck einem Dreiecke um- und einem zweiten eingeschrieben
+:title: Aufgabe 1
 
-Anhang Aufgabe 1: Dreieck einem Dreiecke um- und einem zweiten eingeschrieben
-=============================================================================
-
-Aufgabe 1.
-----------
+Aufgabe 1
+=========
 
 »Wenn in einer Ebene zwei beliebige Dreiecke gegeben sind, so soll man ein drittes finden, welches zugleich dem ersten um- und dem zweiten eingeschrieben ist.«
 

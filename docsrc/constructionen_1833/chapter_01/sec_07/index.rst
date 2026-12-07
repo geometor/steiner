@@ -6,11 +6,11 @@
 :folios: 0019, 0020, 0021
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 7: Parallels from Rational Segment Ratios
+:title: § 7
 :excerpt: Proves that any segment divided in a known rational ratio a:b suffices to construct parallels by iterating harmonic conjugation in a projective Euclidean descent down to the ratio 1:1.
 
-§ 7: Parallels from Rational Segment Ratios
-===========================================
+§ 7
+===
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

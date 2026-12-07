@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.5 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 6 containers and 51 units directly against the 300-DPI Ostwald Nr. 60 / 1833 scans (``0005``–``0089``, including *Inhalt* on ``0089``), restoring Steiner's authentic 1833 chapter/subdivision headings (fixing ``chapter_01`` range ``§§ 3–10`` → ``§§ 3–9``), replacing invented/mismatched German and English problem subtitles with pure printed ordinals (``Erste Aufgabe``–``Achte Aufgabe`` / ``First Problem``–``Eighth Problem``, ``Aufgabe 1``–``Aufgabe 22`` / ``Problem 1``–``Problem 22``, correcting Appendix Problem 1 to *triangle*/*Dreieck*), restoring pure ``§ 1``–``§ 20`` on unheaded sections, eliminating ``(DE)`` breadcrumbs and ``Notes (Notes)``, and moving all scannable problem descriptions into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/steiner/assemble.py`` to use shared ``render_provenance_colophon`` and single-H1 ``_clean_de_body_blocks``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (359/359 badges resolved), ``pytest`` (17 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.4 (2026-12-03)
 ------------------
 

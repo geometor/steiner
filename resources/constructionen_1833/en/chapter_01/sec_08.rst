@@ -6,11 +6,11 @@
 :folios: 0021, 0022, 0023, 0024
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 8: Constructions from a Parallelogram or Two Rational Ratios
+:title: § 8 — II. B. When Two Pairs of Parallels, or Two Rationally Divided Segments, or Parallels and Rationally Divided Segments Together Are Given
 :excerpt: Establishes full affine straightedge constructibility from a single parallelogram or two non-parallel rational divisions: drawing parallels in any direction and dividing or multiplying any segment arbitrarily.
 
-§ 8: Constructions from a Parallelogram or Two Rational Ratios
-==============================================================
+§ 8 — II. B. When Two Pairs of Parallels, or Two Rationally Divided Segments, or Parallels and Rationally Divided Segments Together Are Given
+=============================================================================================================================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

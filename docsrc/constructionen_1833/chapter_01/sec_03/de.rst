@@ -4,27 +4,27 @@
 :order: 1
 :folio: 0010
 :folios: 0010, 0011, 0012
-:breadcrumb_title: § 3 (DE)
+:breadcrumb_title: § 3
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 3. Harmonische Strahlen und harmonische Punkte
+:title: § 3 — I. Harmonische Strahlen und Punkte, Transversalen
 
 .. _steiner-de-s03:
 
-§ 3. Harmonische Strahlen und harmonische Punkte
-================================================
+§ 3 — I. Harmonische Strahlen und Punkte, Transversalen
+=======================================================
 
 Erstes Kapitel.
-===============
+---------------
 
 Einige Eigenschaften geradliniger Figuren und darauf gegründete Constructionen mittelst des Lineals allein.
------------------------------------------------------------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 I. Harmonische Strahlen und Punkte, Transversalen.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 § 3.
-^^^^
+++++
 
 I. Es sei :math:`ABC` (Fig. 1) ein beliebiges Dreieck; aus der Spitze :math:`B` gehe der Strahl :math:`b` durch die Mitte :math:`\mathfrak{b}` und der Strahl :math:`d` parallel der Grundlinie :math:`AC`. Zieht man durch die Mitte :math:`\mathfrak{b}` der Grundlinie irgend eine Gerade, oder Transversale :math:`\mathfrak{ad}`, so wird diese von den zwei Seiten :math:`a, c` und von den Strahlen :math:`b, d` in den vier Punkten :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` so geschnitten, dass
 

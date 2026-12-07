@@ -6,13 +6,13 @@
 :folios: 0009, 0010
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 2: Historical Survey — Mascheroni, Poncelet, Lambert & Brianchon
+:title: § 2
 :excerpt: Surveys the historical lineage of restricted-instrument geometry from Mascheroni's compass-only treatise (1797) and Poncelet's 1822 fixed-circle insight to earlier straightedge works by Lambert, Servois, and Brianchon.
 
 .. _steiner-en-s02:
 
-§ 2: Historical Survey — Mascheroni, Poncelet, Lambert & Brianchon
-==================================================================
+§ 2
+===
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

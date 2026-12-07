@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 21
-:breadcrumb_title: Prob. 21
+:breadcrumb_title: Problem 21
 :order: 22
 :folio: 0080
 :folios: 0080, 0081
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 21: n-Gon Circumscribed About a Conic with Vertices on n Lines
+:title: Problem 21
 :excerpt: Solves the dual circumscription problem: circumscribing an n-gon about a conic whose vertices lie sequentially on n given lines, capping Steiner's ten dual conic pairs.
 
-Appendix Problem 21: n-Gon Circumscribed About a Conic with Vertices on n Lines
-===============================================================================
+Problem 21
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

@@ -4,16 +4,13 @@
 :order: 3
 :folio: 0072
 :folios: 0072
-:breadcrumb_title: Prob. 2 (DE)
+:breadcrumb_title: Aufgabe 2
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte
+:title: Aufgabe 2
 
-Anhang Aufgabe 2: Schnitt einer Geraden mit einem Kegelschnitte
-===============================================================
-
-Aufgabe 2.
-----------
+Aufgabe 2
+=========
 
 »Die gegenseitigen Durchschnittspunkte einer gegebenen Geraden und eines bloss durch
 

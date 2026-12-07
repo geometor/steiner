@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Introductory Survey (§§ 1–2)
+:title: Introductory Survey — Summary
 
 .. _constructionen_1833-overview-summary:
 
-Summary — Introductory Survey (§§ 1–2, pp. 3–6)
-===============================================
+Introductory Survey — Summary
+=============================
+
+.. rubric:: Einleitende Uebersicht (§§ 1–2, pp. 3–6)
 
 .. summary::
 

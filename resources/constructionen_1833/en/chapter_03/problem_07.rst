@@ -1,18 +1,18 @@
 :layout: book
 :canonical_id: Prob. 7
-:breadcrumb_title: Prob. 7
+:breadcrumb_title: Seventh Problem
 :order: 8
 :folio: 0062
 :folios: 0062, 0063, 0064
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Seventh Problem (§ 18, [78]–[82]): Intersecting a Line with an Un-Drawn Circle
+:title: Seventh Problem
 :excerpt: Seventh Fundamental Problem: finds the intersection points of a given straight line with an un-drawn circle (specified by center and radius) by homothetic projection onto the fixed circle.
 
 .. _steiner-en-aufgabe-7:
 
-Seventh Problem (§ 18, [78]–[82]): Intersecting a Line with an Un-Drawn Circle
-==============================================================================
+Seventh Problem
+===============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

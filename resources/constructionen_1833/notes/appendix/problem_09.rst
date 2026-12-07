@@ -5,11 +5,11 @@
 :folio: 0076
 :track_label: Notes
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 9: Notes — Reduction to Problem 3
+:title: Problem 9 — Notes
 
-Appendix Problem 9: Notes — Reduction to Problem 3
-==================================================
+Problem 9 — Notes
+=================
 
-.. rubric:: Historical, Algebraic & Archival Apparatus — Folio 0076 (p. 72)
+.. rubric:: Reduction to Problem 3 · Historical, Algebraic & Archival Apparatus — Folio 0076 (p. 72)
 
 Completes the 4-point-1-tangent / 4-tangent-1-point incidence pair (dual pair 8 & 9).

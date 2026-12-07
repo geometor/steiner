@@ -5,11 +5,11 @@
 :folio: 0079
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 17: Summary — Dual of Problem 16
+:title: Problem 17 — Summary
 
-Appendix Problem 17: Summary — Dual of Problem 16
-=================================================
+Problem 17 — Summary
+====================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0079 (p. 75)
+.. rubric:: Remaining Common Tangents & Points of Two Conics Sharing Two Tangents · Dual of Problem 16 — Folio 0079 (p. 75)
 
 * **Dual Partner**: Exact projective dual of Problem 16.

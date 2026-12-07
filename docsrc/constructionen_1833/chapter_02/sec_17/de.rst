@@ -4,13 +4,13 @@
 :order: 8
 :folio: 0051
 :folios: 0051, 0052, 0053, 0054
-:breadcrumb_title: § 17 (DE)
+:breadcrumb_title: § 17
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 17. Von der gemeinschaftlichen Potenz und ihrer Construction
+:title: § 17 — III. B. Von der gemeinschaftlichen Potenz
 
-§ 17. Von der gemeinschaftlichen Potenz und ihrer Construction
-==============================================================
+§ 17 — III. B. Von der gemeinschaftlichen Potenz
+================================================
 
 [64]
 
