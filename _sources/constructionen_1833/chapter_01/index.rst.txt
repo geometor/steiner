@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :breadcrumb_title: Chapter I
-:title: Chapter I: Harmonic Pencils, Complete Quadrangles, and Polars (§§ 3–10)
+:title: Chapter I: Some Properties of Rectilinear Figures and Constructions Founded Thereon by Means of the Straightedge Alone
 :folio: 0010
 :excerpt: Chapter I (§§ 3–9) develops the pure straightedge toolkit from rectilinear figures alone: harmonic pencils, complete quadrilaterals, parallel lines from bisected or rational segments, and right angles from a given square.
 :card_image: sec_04/0012.g1.svg
@@ -13,12 +13,12 @@
 .. _steiner-02-summary:
 .. _steiner-02-notes:
 
-Chapter I: Harmonic Pencils, Complete Quadrangles, and Polars (§§ 3–10)
-=======================================================================
+Chapter I: Some Properties of Rectilinear Figures and Constructions Founded Thereon by Means of the Straightedge Alone
+======================================================================================================================
 
-.. rubric:: Erstes Kapitel — Einige Eigenschaften geradliniger Figuren (§§ 3–10, pp. 6–22 / [6]–[28])
+.. rubric:: Erstes Kapitel — Einige Eigenschaften geradliniger Figuren und darauf gegründete Constructionen mittelst des Lineals allein (§§ 3–9, pp. 6–22 / [6]–[28])
 
-Chapter I establishes the pure straightedge toolkit from rectilinear figures alone: harmonic rays and harmonic ranges (§§ 3–5), complete quadrangle constructions when a parallel or bisected segment is given (§§ 6–7), arbitrary parallel division and multiplication (§ 8), polars and tangents with respect to circles and curves (§ 9, Fig. 11).
+Chapter I establishes the pure straightedge toolkit from rectilinear figures alone: harmonic rays, harmonic ranges, and complete quadrilaterals (§§ 3–5), straightedge constructions when parallels or rationally divided segments are given (§§ 6–7), full affine parallel division from two directions (§ 8), and perpendiculars and angle operations when a square is given (§ 9, Fig. 11).
 
 Sections
 --------

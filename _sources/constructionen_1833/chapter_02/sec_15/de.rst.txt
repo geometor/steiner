@@ -4,16 +4,13 @@
 :order: 6
 :folio: 0048
 :folios: 0048, 0049, 0050
-:breadcrumb_title: § 15 (DE)
+:breadcrumb_title: § 15
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 15. Potenz eines Punktes und Linie der gleichen Potenzen
+:title: § 15
 
-§ 15. Potenz eines Punktes und Linie der gleichen Potenzen
-==========================================================
-
-§ 15.
------
+§ 15
+====
 
 Denkt man sich um die Punkte :math:`M`, :math:`M_1` mit beliebigen Radien :math:`R`, :math:`R_1` Kreise beschrieben, und verlangt den Ort des Punktes :math:`N` für den besonderen Fall, wo die Differenz der Quadrate seiner Abstände von jenen Punkten gleich ist der Differenz der Quadrate der Radien, also wo
 

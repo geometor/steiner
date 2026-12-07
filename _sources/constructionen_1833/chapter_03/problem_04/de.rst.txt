@@ -4,18 +4,15 @@
 :order: 5
 :folio: 0059
 :folios: 0059
-:breadcrumb_title: Prob. 4 (DE)
+:breadcrumb_title: Vierte Aufgabe
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Vierte Aufgabe (§ 18, [75]): Einen gegebenen Winkel anzutragen
+:title: Vierte Aufgabe
 
 .. _steiner-de-aufgabe-4-5:
 
-Vierte Aufgabe (§ 18, [75]): Einen gegebenen Winkel anzutragen
-==============================================================
-
-Vierte Aufgabe.
-^^^^^^^^^^^^^^^
+Vierte Aufgabe
+==============
 
 »Durch einen gegebenen Punkt eine Gerade zu ziehen, die mit einer gegebenen Geraden einen Winkel einschliesst, [75] welcher einem gegebenen Winkel gleich ist.«
 

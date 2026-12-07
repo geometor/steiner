@@ -4,16 +4,13 @@
 :order: 16
 :folio: 0078
 :folios: 0078
-:breadcrumb_title: Prob. 15 (DE)
+:breadcrumb_title: Aufgabe 15
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten
+:title: Aufgabe 15
 
-Anhang Aufgabe 15: Tangenten aus 3 Tangenten und 2 Berührungspunkten
-====================================================================
-
-Aufgabe 15.
------------
+Aufgabe 15
+==========
 
 »Diejenigen Geraden, welche durch einen gegebenen Punkt gehen und einen durch
 

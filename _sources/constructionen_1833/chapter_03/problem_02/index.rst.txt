@@ -1,18 +1,18 @@
 :layout: book
 :canonical_id: Prob. 2
-:breadcrumb_title: Prob. 2
+:breadcrumb_title: Second Problem
 :order: 3
 :folio: 0056
 :folios: 0056
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Second Problem (§ 18, [71]): Segment Multiplication and Rational Division
+:title: Second Problem
 :excerpt: Second Fundamental Problem: multiplies a bounded segment, divides it into n equal parts, and constructs arbitrary rational proportions by first drawing one auxiliary parallel via Problem 1.
 
 .. _steiner-en-aufgabe-2:
 
-Second Problem (§ 18, [71]): Segment Multiplication and Rational Division
-=========================================================================
+Second Problem
+==============
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

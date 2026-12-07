@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 20
-:breadcrumb_title: Prob. 20
+:breadcrumb_title: Problem 20
 :order: 21
 :folio: 0080
 :folios: 0080
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
+:title: Problem 20
 :excerpt: Solves the generalized Castillon–Poncelet problem: inscribing an n-gon in a conic whose sides pass sequentially through n given points by projective transfer onto the fixed circle.
 
-Appendix Problem 20: n-Gon Inscribed in a Conic Passing Through n Given Points
-==============================================================================
+Problem 20
+==========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

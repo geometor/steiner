@@ -5,12 +5,12 @@
 :folio: 0032
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 11: Summary — Homothetic Correspondence Laws I–VI
+:title: § 11 — Summary
 
-§ 11: Summary — Homothetic Correspondence Laws I–VI
-===================================================
+§ 11 — Summary
+==============
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0032 (p. 28)
+.. rubric:: Homothetic Correspondence Laws I–VI — Folio 0032 (p. 28)
 
 * **Homothety Ratio**: :math:`Aa : Aa_1 = Ab : Ab_1 = ab : a_1 b_1 = n : n_1`.
 * **Invariance**: Preserves parallelism, angles, intersections, circles, and tangency; maps any virtual circle onto any drawn circle linearly from :math:`A` or :math:`I`.

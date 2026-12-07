@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -107,7 +107,7 @@
         <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter and stripped superseded diagram PNG references</p></li>
         <li><p>All 51 unit <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks from <code class="docutils literal notranslate"><span class="pre">summaries/&lt;unit&gt;.rst</span></code></p></li>
         <li><p>All 51 unit <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> tracks from <code class="docutils literal notranslate"><span class="pre">notes/&lt;unit&gt;.rst</span></code> plus deterministic
-        GitHub scholar-audit provenance tables</p></li>
+        GitHub scholar-audit provenance colophons</p></li>
         <li><p>All 26 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> vectors via <code class="docutils literal notranslate"><span class="pre">sync_unit_graphics</span></code></p></li>
         </ul>
         <p>Usage:</p>
@@ -142,10 +142,10 @@
         <td><p>Return the 51 canonical leaf unit paths in treatise order from <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.steiner.assemble.compile_unit_notes" title="geometor.steiner.assemble.compile_unit_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_unit_notes</span></code></a>(prose_text, folios, *, repo_root, ...) → str</p></td>
-        <td><p>Combine clean source notes prose with a deterministic GitHub provenance table.</p></td>
+        <td><p>Combine clean source notes prose with a deterministic GitHub provenance colophon.</p></td>
         </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.steiner.assemble.inject_provenance_into_notes" title="geometor.steiner.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
-        <td><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
+        <td><p>Insert or refresh the GitHub scholar-audit provenance colophon in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.steiner.assemble.assemble_edition" title="geometor.steiner.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, notes_only, book_dir]) → dict[str, Any]</p></td>
         <td><p>Audit and deterministically compile <code class="docutils literal notranslate"><span class="pre">docsrc/constructionen_1833/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/</span></code>.</p></td>
@@ -189,13 +189,13 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.steiner.assemble.compile_unit_notes">
         <span class="sig-prename descclassname"><span class="pre">geometor.steiner.assemble.</span></span><span class="sig-name descname"><span class="pre">compile_unit_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prose_text</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.steiner.assemble.compile_unit_notes" title="Link to this definition">¶</a></dt>
-        <dd><p>Combine clean source notes prose with a deterministic GitHub provenance table.</p>
+        <dd><p>Combine clean source notes prose with a deterministic GitHub provenance colophon.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.steiner.assemble.inject_provenance_into_notes">
         <span class="sig-prename descclassname"><span class="pre">geometor.steiner.assemble.</span></span><span class="sig-name descname"><span class="pre">inject_provenance_into_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.steiner.assemble.inject_provenance_into_notes" title="Link to this definition">¶</a></dt>
-        <dd><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
+        <dd><p>Insert or refresh the GitHub scholar-audit provenance colophon in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
         </dd></dl>
 
         <dl class="py function">
@@ -307,13 +307,14 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=6ffd866b"></script>
+  <script src="../../../../../_static/documentation_options.js?v=cb850272"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

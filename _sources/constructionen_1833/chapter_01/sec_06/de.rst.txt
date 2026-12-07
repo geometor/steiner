@@ -4,15 +4,15 @@
 :order: 4
 :folio: 0015
 :folios: 0015, 0016, 0017, 0018, 0019
-:breadcrumb_title: § 6 (DE)
+:breadcrumb_title: § 6
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 6. Constructionen wenn Parallele oder halbirte Strecken gegeben sind
+:title: § 6 — II. A. Wenn Parallele, oder rational getheilte Strecken gegeben sind
 
 .. _steiner-de-s06:
 
-§ 6. Constructionen wenn Parallele oder halbirte Strecken gegeben sind
-======================================================================
+§ 6 — II. A. Wenn Parallele, oder rational getheilte Strecken gegeben sind
+==========================================================================
 
 II. Constructionen mittelst des Lineals unter gewissen Voraussetzungen.
 ------------------------------------------------------------------------

@@ -4,15 +4,12 @@
 :order: 21
 :folio: 0080
 :folios: 0080
-:breadcrumb_title: Prob. 20 (DE)
+:breadcrumb_title: Aufgabe 20
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)
+:title: Aufgabe 20
 
-Anhang Aufgabe 20: Einer Kegelschnittslinie ein n-Eck einzuschreiben (durch n Punkte)
-=====================================================================================
-
-Aufgabe 20.
------------
+Aufgabe 20
+==========
 
 »In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung, durch :math:`n` beliebige gegebene Punkte gehen).«

@@ -20,7 +20,7 @@ geometor.steiner.assemble
      ``:folios:`` frontmatter and stripped superseded diagram PNG references
    - All 51 unit ``summary.rst`` tracks from ``summaries/<unit>.rst``
    - All 51 unit ``notes.rst`` tracks from ``notes/<unit>.rst`` plus deterministic
-     GitHub scholar-audit provenance tables
+     GitHub scholar-audit provenance colophons
    - All 26 calibrated ``.euclid-graphic`` ``.g*.svg`` vectors via ``sync_unit_graphics``
 
    Usage::
@@ -81,12 +81,12 @@ Module Contents
 
 .. py:function:: compile_unit_notes(prose_text: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Combine clean source notes prose with a deterministic GitHub provenance table.
+   Combine clean source notes prose with a deterministic GitHub provenance colophon.
 
 
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
 
-   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+   Insert or refresh the GitHub scholar-audit provenance colophon in ``notes_path``.
 
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, notes_only: bool = False, book_dir: pathlib.Path | None = None) -> dict[str, Any]

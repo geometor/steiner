@@ -6,13 +6,13 @@
 :folios: 0047, 0048
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 14: Locus of Equal Difference of Squared Distances
+:title: § 14 — III. A. On the Locus of Equal Powers
 :excerpt: Establishes that the locus of points having a constant difference of squared distances to two fixed centers is a straight line perpendicular to their line of centers.
 
 .. _steiner-en-s14:
 
-§ 14: Locus of Equal Difference of Squared Distances
-====================================================
+§ 14 — III. A. On the Locus of Equal Powers
+===========================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

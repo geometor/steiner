@@ -4,18 +4,15 @@
 :order: 22
 :folio: 0080
 :folios: 0080, 0081
-:breadcrumb_title: Prob. 21 (DE)
+:breadcrumb_title: Aufgabe 21
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Anhang Aufgabe 21: Einem Kegelschnitte ein n-Eck umzuschreiben (Ecken auf n Geraden)
+:title: Aufgabe 21
 
-Anhang Aufgabe 21: Einem Kegelschnitte ein n-Eck umzuschreiben (Ecken auf n Geraden)
-====================================================================================
+Aufgabe 21
+==========
 
-[106] Aufgabe 21.
------------------
-
-»Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
+[106] »Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
 
 Von diesen zwei Aufgaben hat die erste, oder vielmehr nur ein besonderer Fall derselben, eine seltene Berühmtheit erlangt, indem nämlich die bedeutendsten Mathematiker sich damit beschäftigt haben.\ [*]_ Das Verfahren, durch welches dieselbe mittelst der hier gestatteten Hülfsmittel gelöst werden kann, besteht der Hauptsache nach z. B. in folgendem.
 

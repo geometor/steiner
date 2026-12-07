@@ -6,13 +6,13 @@
 :folios: 0015, 0016, 0017, 0018, 0019
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 6: Constructions with Given Parallels or Bisected Segments
+:title: § 6 — II. A. When Parallels or Rationally Divided Segments Are Given
 :excerpt: Shows that a single given parallel line or a single bisected segment enables drawing arbitrary parallels in that direction, bisecting any parallel segment, and dividing segments into n equal parts by straightedge alone.
 
 .. _steiner-en-s06:
 
-§ 6: Constructions with Given Parallels or Bisected Segments
-============================================================
+§ 6 — II. A. When Parallels or Rationally Divided Segments Are Given
+====================================================================
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

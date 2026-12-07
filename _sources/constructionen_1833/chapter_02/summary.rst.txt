@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Chapter II: Harmonic, Similitude & Power Properties of the Circle (§§ 10–17)
+:title: Chapter II — Summary
 
 .. _constructionen_1833-chapter_02-summary:
 
-Summary — Chapter II: Properties of the Circle (§§ 10–17, pp. 23–50)
-====================================================================
+Chapter II — Summary
+====================
+
+.. rubric:: On Some Properties of the Circle — Harmonic Properties, Similitude & Power (§§ 10–17, pp. 23–50)
 
 .. summary::
 

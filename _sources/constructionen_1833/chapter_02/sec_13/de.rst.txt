@@ -4,16 +4,13 @@
 :order: 4
 :folio: 0045
 :folios: 0045, 0046, 0047
-:breadcrumb_title: § 13 (DE)
+:breadcrumb_title: § 13
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 13. Die vier Aehnlichkeitsaxen dreier Kreise
+:title: § 13
 
-§ 13. Die vier Aehnlichkeitsaxen dreier Kreise
-==============================================
-
-§ 13.
-^^^^^
+§ 13
+====
 
 .. picture:: 0045.g1.svg
    :alt: Figur 16 — Drei Kreise M₁, M₂, M₃ mit sechs Aehnlichkeitspunkten A₁, A₂, A₃, I₁, I₂, I₃ und vier Aehnlichkeitsstrahlen

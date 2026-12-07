@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 8
-:breadcrumb_title: Prob. 8
+:breadcrumb_title: Problem 8
 :order: 9
 :folio: 0076
 :folios: 0076
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
+:title: Problem 8
 :excerpt: Finds the intersections of a straight line with a conic determined by four points and one tangent (or four tangents and one point) by reducing via Problems 4–5 to Problem 2.
 
-Appendix Problem 8: Line Cuts with Conic from 4 Points & 1 Tangent
-==================================================================
+Problem 8
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

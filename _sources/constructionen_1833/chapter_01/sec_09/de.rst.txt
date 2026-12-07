@@ -4,13 +4,13 @@
 :order: 7
 :folio: 0024
 :folios: 0024, 0025, 0026
-:breadcrumb_title: § 9 (DE)
+:breadcrumb_title: § 9
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 9. Senkrechte und Winkel-Operationen bei gegebenem Quadrate
+:title: § 9 — II. C. Wenn ein Quadrat gegeben ist
 
-§ 9. Senkrechte und Winkel-Operationen bei gegebenem Quadrate
-=============================================================
+§ 9 — II. C. Wenn ein Quadrat gegeben ist
+=========================================
 
 C. Wenn ein Quadrat gegeben ist.
 --------------------------------

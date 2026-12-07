@@ -4,16 +4,13 @@
 :order: 7
 :folio: 0050
 :folios: 0050, 0051
-:breadcrumb_title: § 16 (DE)
+:breadcrumb_title: § 16
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 16. Der Punkt der gleichen Potenzen dreier Kreise
+:title: § 16
 
-§ 16. Der Punkt der gleichen Potenzen dreier Kreise
-===================================================
-
-§ 16.
------
+§ 16
+====
 
 Betrachtet man in einer Ebene irgend drei Kreise :math:`M_1`, :math:`M_2`, :math:`M_3`, deren Mittelpunkte nicht in einer Geraden liegen, so haben je zwei derselben eine Linie der gleichen Potenzen; es seien :math:`N_3 Q_3`, :math:`N_2 Q_2`, :math:`N_1 Q_1` beziehlich die Linien der gleichen Potenzen der Kreise :math:`M_1` und :math:`M_2`, :math:`M_1` und :math:`M_3`, :math:`M_2` und :math:`M_3`.
 

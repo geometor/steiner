@@ -4,16 +4,13 @@
 :order: 2
 :folio: 0012
 :folios: 0012, 0013
-:breadcrumb_title: § 4 (DE)
+:breadcrumb_title: § 4
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 4. Das vollständige Vierseit und seine harmonischen Diagonalen
+:title: § 4
 
-§ 4. Das vollständige Vierseit und seine harmonischen Diagonalen
-================================================================
-
-§ 4.
-----
+§ 4
+===
 
 Irgend vier Gerade :math:`a, c, a_1, c_1` (Fig. 2) in einer Ebene, die einander, im Allgemeinen, paarweise in sechs Punkten :math:`A, C, F, G, H, I` schneiden, heissen »vollständiges Vierseit«. Ein solches Vierseit hat, wie man sieht, drei Diagonalen :math:`AC, GF, HI`, die sich in den drei Punkten :math:`B, D, E` schneiden. Es lässt sich leicht zeigen, dass diese drei Diagonalen einander harmonisch schneiden, nämlich wie folgt.\ :sup:`1`
 

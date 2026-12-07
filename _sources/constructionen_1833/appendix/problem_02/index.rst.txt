@@ -1,16 +1,16 @@
 :layout: book
 :canonical_id: Prob. 2
-:breadcrumb_title: Prob. 2
+:breadcrumb_title: Problem 2
 :order: 3
 :folio: 0072
 :folios: 0072
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 2: Line Intersecting an Un-Drawn Conic (5 Points or 5 Tangents)
+:title: Problem 2
 :excerpt: Finds the intersection points of a given straight line with an un-drawn conic specified by five points or five tangents—generalizing Chapter III Problem 7 from circles to arbitrary conics.
 
-Appendix Problem 2: Line Intersecting an Un-Drawn Conic (5 Points or 5 Tangents)
-================================================================================
+Problem 2
+=========
 
 .. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 

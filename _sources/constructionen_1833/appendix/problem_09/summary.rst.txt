@@ -5,11 +5,11 @@
 :folio: 0076
 :track_label: Summary
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: Appendix Problem 9: Summary — Dual of Problem 8
+:title: Problem 9 — Summary
 
-Appendix Problem 9: Summary — Dual of Problem 8
-===============================================
+Problem 9 — Summary
+===================
 
-.. rubric:: Structural & Geometrographic Summary — Folio 0076 (p. 72)
+.. rubric:: Tangents from a Point to a Conic from Four Tangents and One Point · Dual of Problem 8 — Folio 0076 (p. 72)
 
 * **Reduction**: Problem 5/4 :math:`\longrightarrow` Problem 3.

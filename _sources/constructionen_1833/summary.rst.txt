@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Geometrical Constructions (Steiner, 1833)
+:title: Geometrical Constructions — Summary
 
 .. _constructionen_1833-summary:
 
-Summary — *Die geometrischen Constructionen* (Jakob Steiner, 1833)
-==================================================================
+Geometrical Constructions — Summary
+===================================
+
+.. rubric:: Jakob Steiner, *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
 
 .. summary::
 

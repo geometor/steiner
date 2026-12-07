@@ -4,27 +4,27 @@
 :order: 1
 :folio: 0027
 :folios: 0027, 0028, 0029, 0030, 0031, 0032
-:breadcrumb_title: § 10 (DE)
+:breadcrumb_title: § 10
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 10. Harmonische Eigenschaften, Pol und Polare am Kreise
+:title: § 10 — I. Von harmonischen Eigenschaften
 
 .. _steiner-de-s07:
 
-§ 10. Harmonische Eigenschaften, Pol und Polare am Kreise
-=========================================================
+§ 10 — I. Von harmonischen Eigenschaften
+========================================
 
 Zweites Kapitel.
-================
+----------------
 
 Ueber einige Eigenschaften des Kreises.
----------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 I. Von harmonischen Eigenschaften.\ [*]_
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 § 10.
-^^^^^
++++++
 
 I. Sind :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` Fig. 12 irgend vier harmonische Punkte, so sind jede vier Strahlen :math:`a, b, c, d`, welche von irgend einem Punkte :math:`B` aus durch dieselben gehen, ebenfalls harmonisch (§ 3). Werden die vier Punkte als fest angenommen und sollen von den Strahlen zwei zugeordnete, etwa :math:`a` und :math:`c`, zu einander rechtwinklig sein, mithin die von den zwei übrigen eingeschlossenen Winkel hälften, sodass Winkel :math:`(ab) = (ad)` und :math:`(cb) = (cd)` (§ 3, IV.), so ist offenbar der Ort des Punktes :math:`B` ein Kreis :math:`M`, welcher die Strecke :math:`\mathfrak{ac}` zum Durchmesser hat.
 

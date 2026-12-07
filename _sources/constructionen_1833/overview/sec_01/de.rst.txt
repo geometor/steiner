@@ -4,26 +4,26 @@
 :order: 1
 :folio: 0007
 :folios: 0007, 0008, 0009
-:breadcrumb_title: § 1 (DE)
+:breadcrumb_title: § 1
 :track_label: German
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:title: § 1. Die Fundamental-Idee der Constructionen mit dem Lineal und einem festen Kreise
+:title: § 1
 
 .. _steiner-de-s01:
 
-§ 1. Die Fundamental-Idee der Constructionen mit dem Lineal und einem festen Kreise
-===================================================================================
+§ 1
+===
 
 [1] Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises
-====================================================================================================
+----------------------------------------------------------------------------------------------------
 
 von **Jacob Steiner**.
 
 Einleitende Uebersicht.
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 § 1.
-~~~~
+^^^^
 
 Die Geometrie im engeren Sinne bedarf zu ihren Constructionen zweier Instrumente, des Zirkels und des Lineals. Ein italienischer Mathematiker, *Mascheroni*, hat auf eine scharfsinnige Weise gezeigt [*]_), dass alle geometrischen Aufgaben mittelst des Zirkels allein gelöst werden können. Andererseits haben in der neuesten Zeit einige französische Mathematiker auf zahlreiche Aufgaben aufmerksam gemacht, deren Lösung nur die Hülfe des Lineals, oder das Ziehen gerader Linien zwischen gegebenen Punkten, erfordert. Ja es haben Einige sogar schon die Vermuthung ausgesprochen, dass mittelst des Lineals alle Constructionen ausführbar seien, sobald in der Ebene irgend ein fester Hülfskreis gegeben ist. Die vorliegende kleine Schrift hat zum Zweck, diese Vermuthung zu bestätigen. [2] Und zwar wird dieser Zweck leichter erreicht, als ich anfangs glaubte und als es, nach dem Umfange des Gegenstandes, den Anschein hatte. Denn, wirft man einen strengen Blick auf die gesammten Constructionen, wie sie in der gewöhnlichen Geometrie, beim freien Gebrauch des Zirkels und Lineals vorkommen, so sieht man, dass sie, die Fälle ausgenommen, wo das Lineal allein genügt, im Grunde nur auf den folgenden zwei Hauptconstructionen:
 
