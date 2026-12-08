@@ -2,7 +2,7 @@
 :death_year: 1777
 :death_label: 1777
 :lifespan: 1728–1777
-:excerpt: Swiss-German mathematician, physicist, and philosopher. In Freie Perspective (Zürich, 1759; 2nd ed. 1774), investigated perspective drawing with an ungraduated ruler alone, discovering that parallels and harmonic…
+:excerpt: Swiss-German mathematician, physicist, and philosopher.
 
 .. _person-lambert:
 

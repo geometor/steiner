@@ -4,7 +4,7 @@
 :lifespan: fl. c. 300 BCE
 :site_url: https://geometor.github.io/euclid/
 :github_url: https://github.com/geometor/euclid
-:excerpt: Alexandrian mathematician; author of the Elements. Codified classical deductive geometry from straightedge and compass postulates (Postulates 1–3); Steiner proved that Postulate 3 (drawing arbitrary circles) is…
+:excerpt: Alexandrian mathematician; author of the Elements.
 
 .. _person-euclid:
 

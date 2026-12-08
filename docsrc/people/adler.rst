@@ -2,7 +2,7 @@
 :death_year: 1923
 :death_label: 1923
 :lifespan: 1863–1923
-:excerpt: Czech-Austrian geometer; author of Theorie der geometrischen Konstruktionen (1906). In Zur Theorie der Mascheronischen Constructionen (1890) and Theorie der geometrischen Konstruktionen (1906), gave systematic…
+:excerpt: Czech-Austrian geometer; author of Theorie der geometrischen Konstruktionen (1906).
 
 .. _person-adler:
 

@@ -4,7 +4,7 @@
 :lifespan: 1750–1800
 :site_url: https://geometor.github.io/mascheroni/
 :github_url: https://github.com/geometor/mascheroni
-:excerpt: Italian mathematician and poet; professor of algebra and geometry at the University of Pavia. Author of Adnotationes ad calculum integralem Euleri (1790) and La Geometria del Compasso (Pavia, 1797), proving…
+:excerpt: Italian mathematician and poet; professor of algebra and geometry at the University of Pavia.
 
 .. _person-mascheroni:
 

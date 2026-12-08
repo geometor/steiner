@@ -2,7 +2,7 @@
 :death_year: 1857
 :death_label: 1857
 :lifespan: 1768–1857
-:excerpt: German mathematician and translator of Mascheroni. Professor of mathematics at the University of Berlin; published the German translation Des Herrn Abt L. Mascheroni Geometrie des Zirkels (Berlin, 1825), through…
+:excerpt: German mathematician and translator of Mascheroni.
 
 .. _person-grueson:
 

@@ -4,7 +4,7 @@
 :lifespan: 1796–1863
 :site_url: https://geometor.github.io/steiner/
 :github_url: https://github.com/geometor/steiner
-:excerpt: Swiss-born synthetic projective geometer; professor of geometry at the University of Berlin. Following Systematische Entwickelung der Abhängigkeit geometrischer Gestalten (1832), Steiner published Die geometrischen…
+:excerpt: Swiss-born synthetic projective geometer; professor of geometry at the University of Berlin.
 
 .. _person-steiner:
 

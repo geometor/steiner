@@ -2,7 +2,7 @@
 :death_year: 1864
 :death_label: 1864
 :lifespan: 1783–1864
-:excerpt: French mathematician and artillery officer; author of Brianchon's Theorem (1806). Developed projective transversal theory in Application de la théorie des transversales (1817), providing straightedge constructions of…
+:excerpt: French mathematician and artillery officer; author of Brianchon's Theorem (1806).
 
 .. _person-brianchon:
 

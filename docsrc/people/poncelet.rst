@@ -2,7 +2,7 @@
 :death_year: 1867
 :death_label: 1867
 :lifespan: 1788–1867
-:excerpt: French military engineer and founder of modern projective geometry. In his Traité des propriétés projectives des figures (1822, §§ 351–358), first stated that all ruler-and-compass problems can be solved by…
+:excerpt: French military engineer and founder of modern projective geometry.
 
 .. _person-poncelet:
 
