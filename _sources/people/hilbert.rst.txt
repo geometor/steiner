@@ -4,7 +4,7 @@
 :lifespan: 1862–1943
 :site_url: https://geometor.github.io/hilbert/
 :github_url: https://github.com/geometor/hilbert
-:excerpt: German mathematician; author of Grundlagen der Geometrie (1899). In Chapter VII (§§ 36–39) of Grundlagen der Geometrie, complemented Steiner's fixed-circle ruler constructions with algebraic criteria characterizing…
+:excerpt: German mathematician; author of Grundlagen der Geometrie (1899).
 
 .. _person-hilbert:
 

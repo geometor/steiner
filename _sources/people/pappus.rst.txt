@@ -4,7 +4,7 @@
 :lifespan: c. 290–c. 350 CE
 :site_url: https://geometor.github.io/pappus/
 :github_url: https://github.com/geometor/pappus
-:excerpt: Late antique Greek geometer; author of the Synagoge (Mathematical Collection). Preserved the Treasury of Analysis in Book VII of the Synagoge, establishing the complete-quadrilateral harmonic division, projective…
+:excerpt: Late antique Greek geometer; author of the Synagoge (Mathematical Collection).
 
 .. _person-pappus:
 

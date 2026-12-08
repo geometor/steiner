@@ -4,7 +4,7 @@
 :lifespan: 1840–1912
 :site_url: https://geometor.github.io/lemoine/
 :github_url: https://github.com/geometor/lemoine
-:excerpt: French geometer and creator of Géométrographie. In Scientia No. 18 (1902, pp. 74–85), formalized "Géométrographie Steinerienne", quantitatively measuring Steiner's straightedge constructions with operation symbols…
+:excerpt: French geometer and creator of Géométrographie. In Scientia No. 18 (1902, pp. 74–85), formalized "Géométrographie Steinerienne", quantitatively measuring Steiner's straightedge constructions with operation symbols l_1 R_1 + l_2 R_2.
 
 .. _person-lemoine:
 

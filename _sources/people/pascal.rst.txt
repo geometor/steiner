@@ -4,7 +4,7 @@
 :lifespan: 1623–1662
 :site_url: https://geometor.github.io/pascal/
 :github_url: https://github.com/geometor/pascal
-:excerpt: French mathematician, physicist, and religious philosopher. Author of the Essay pour les coniques (1640) formulating the Mystic Hexagram theorem; Steiner investigated the 60 Pascal lines and discovered the 20 Steiner…
+:excerpt: French mathematician, physicist, and religious philosopher.
 
 .. _person-pascal:
 
