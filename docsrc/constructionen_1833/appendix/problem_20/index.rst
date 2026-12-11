@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 20
-:excerpt: Solves the generalized Castillon–Poncelet problem: inscribing an n-gon in a conic whose sides pass sequentially through n given points by projective transfer onto the fixed circle.
+:subtitle: Castillon–Poncelet Problem: Inscribed n-Gon with Sides Through n Points
+:excerpt: In a conic section given by any five points or five conditions, let us inscribe an n-gon whose sides pass in a definite order through n arbitrary given points.
 
 Problem 20
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 20
 
-« *In a conic section given by any five points or five conditions, to inscribe an* :math:`n`-*gon that is simultaneously circumscribed about any given* :math:`n`-*gon (i.e., whose sides pass in a definite order through* :math:`n` *given points).* »
+.. enunciation::
 
-This celebrated problem—first solved for the circle by Castillon and generalized by Ottajano and Poncelet (pp. 76–77, ``[106]``–``[107]``)—is solved on an arbitrary conic :math:`M_2` with the straightedge and fixed circle :math:`M` alone as follows: select three given points :math:`\mathfrak{a}_2, \mathfrak{b}_2, \mathfrak{c}_2` determining an auxiliary circle :math:`M_1`, find the centers of similitude :math:`A, I` of :math:`M` and :math:`M_1` together with a center of projection :math:`P` between :math:`M_1` and :math:`M_2`, transport the :math:`n` points :math:`N_2 \mapsto N_1 \mapsto N`, construct the inscribed :math:`n`-gon :math:`\mathfrak{N}` in the fixed circle :math:`M` by Poncelet's straightedge method, and project back :math:`\mathfrak{N} \mapsto \mathfrak{N}_1 \mapsto \mathfrak{N}_2`.
+   In a conic section given by any five points or by any five conditions, to describe an :math:`n`-gon which is at the same time circumscribed about any given :math:`n`-gon (i.e., whose sides at the same time pass, in a definite order, through :math:`n` arbitrary given points).
 
 .. toctree::
    :hidden:

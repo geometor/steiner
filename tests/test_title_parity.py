@@ -96,8 +96,8 @@ _HEADED_SECTIONS = {
         "§ 17 — III. B. On the Common Power",
     ),
     "chapter_03/sec_19": (
-        "§ 19 — Schlussbemerkung",
-        "§ 19 — Concluding Remark",
+        "§ 19",
+        "§ 19",
     ),
     "appendix/editorial_notes": (
         "Anmerkungen",
@@ -254,6 +254,15 @@ def test_primary_source_title_parity_across_all_51_units() -> None:
                 )
 
         assert len(en_meta.get("excerpt", "")) >= 40, f"Missing rich :excerpt: in {uid}/index.rst"
+        assert de_meta.get("subtitle"), f"Missing :subtitle: in {uid}/de.rst"
+        assert en_meta.get("subtitle"), f"Missing :subtitle: in {uid}/index.rst"
+        assert de_meta["subtitle"] != de_meta["title"], f"Duplicate subtitle in {uid}/de.rst"
+        assert en_meta["subtitle"] != en_meta["title"], f"Duplicate subtitle in {uid}/index.rst"
+        _en_meta2, _en_h2, en_rubric = _parse_rst(BOOK_DIR / uid / "index.rst")
+        boilerplate_hdr = "Jakob Steiner — *Die geometrischen Constructionen*"
+        assert en_rubric and boilerplate_hdr not in en_rubric, (
+            f"Boilerplate or missing .. rubric:: in {uid}/index.rst: {en_rubric!r}"
+        )
         assert sum_heads[0][0].endswith(" — Summary"), f"Unexpected summary H1 in {uid}"
         assert sum_rubric, f"Missing .. rubric:: in {uid}/summary.rst"
         assert not_heads[0][0].endswith(" — Notes"), f"Unexpected notes H1 in {uid}"

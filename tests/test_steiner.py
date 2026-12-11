@@ -15,10 +15,14 @@ from geometor.steiner import (
     exact_line_meet,
     pappus_steiner_star_points,
     run,
+    steiner_center_indispensability_theorem,
     steiner_centers_of_similitude,
+    steiner_circle_circle_intersection,
     steiner_harmonic_conjugate,
+    steiner_line_circle_intersection,
     steiner_parallel_through_point,
     steiner_perpendicular_to_diameter,
+    steiner_polar_tangents,
     steiner_radical_axis,
 )
 
@@ -132,6 +136,86 @@ def test_steiner_radical_axis() -> None:
     assert rad.contains(spg.Point(3, 5))
 
 
+def test_steiner_polar_tangents_exact_radical_field() -> None:
+    """Verify straightedge polar tangents to fixed circle Omega over Q and Q(sqrt(d))."""
+    res = steiner_polar_tangents((0, 0), 5, (7, 2))
+    t1, t2 = res.tangent_points
+    assert res.circle.encloses_point(t1) is False
+    # Exact tangency on circle of radius 5 -> x^2 + y^2 == 25
+    assert sp.simplify(t1.x**2 + t1.y**2 - 25) == 0
+    assert sp.simplify(t2.x**2 + t2.y**2 - 25) == 0
+    # Pole (7, 2) at distance sqrt(53) gives tangent coordinates in Q(sqrt(7)) without sp.Float
+    assert any(pt.x.has(sp.Pow) or pt.y.has(sp.Pow) for pt in (t1, t2))
+    for pt in res.model.points:
+        assert not isinstance(pt.x, sp.Float)
+        assert not isinstance(pt.y, sp.Float)
+    assert res.model.steps[-1].kind == "conclude"
+
+
+def test_steiner_line_circle_intersection_via_fixed_circle() -> None:
+    """Verify Problem 7: line meet with un-drawn virtual circle via Omega homothety."""
+    # Fixed circle M=(0,0), R=2; virtual circle M1=(6, 4), a1=(9, 4) -> R1=3
+    # Target line y = 4 passes through M1 -> meets (M1, R1) at (3, 4) and (9, 4)
+    res = steiner_line_circle_intersection(
+        fixed_center=(0, 0),
+        fixed_radius=2,
+        virtual_center=(6, 4),
+        virtual_radius_pt=(9, 4),
+        line_pts=((0, 4), (10, 4)),
+    )
+    g, h = res.intersections
+    assert sp.simplify((g.x - 6) ** 2 + (g.y - 4) ** 2 - 9) == 0
+    assert sp.simplify((h.x - 6) ** 2 + (h.y - 4) ** 2 - 9) == 0
+    assert {sp.simplify(g.x), sp.simplify(h.x)} == {sp.Integer(3), sp.Integer(9)}
+    # Virtual circle itself must NOT be added to model.structs (only fixed circle Omega)
+    circles = [el for el in res.model.structs if isinstance(el, spg.Circle)]
+    assert len(circles) == 1
+
+    # Irrational Q(sqrt(d)) meet: y = 5 with (6, 4), R1 = 3 at x = 6 +- 2*sqrt(2)
+    res_sqrt = steiner_line_circle_intersection(
+        fixed_center=(0, 0),
+        fixed_radius=2,
+        virtual_center=(6, 4),
+        virtual_radius_pt=(9, 4),
+        line_pts=((0, 5), (10, 5)),
+    )
+    gs, hs = res_sqrt.intersections
+    assert sp.simplify((gs.x - 6) ** 2 + (gs.y - 4) ** 2 - 9) == 0
+    assert sp.simplify((hs.x - 6) ** 2 + (hs.y - 4) ** 2 - 9) == 0
+    assert sp.simplify(gs.y - 5) == 0
+    assert sp.simplify(hs.y - 5) == 0
+
+
+def test_steiner_circle_circle_intersection_via_fixed_circle() -> None:
+    """Verify Problem 8: intersection of two un-drawn virtual circles over Q(sqrt(d))."""
+    res = steiner_circle_circle_intersection(
+        fixed_center=(-4, -2),
+        fixed_radius=2,
+        center_1=(0, 0),
+        radius_1_pt=(3, 0),
+        center_2=(4, 0),
+        radius_2_pt=(6, 0),
+    )
+    p1, p2 = res.intersections
+    # Exact meets of x^2 + y^2 = 9 and (x - 4)^2 + y^2 = 4: x = 21/8, y = +- sqrt(135)/8
+    assert sp.simplify(p1.x - sp.Rational(21, 8)) == 0
+    assert sp.simplify(p2.x - sp.Rational(21, 8)) == 0
+    assert sp.simplify(p1.x**2 + p1.y**2 - 9) == 0
+    assert sp.simplify((p1.x - 4) ** 2 + p1.y**2 - 4) == 0
+    for pt in res.model.points:
+        assert not isinstance(pt.x, sp.Float)
+        assert not isinstance(pt.y, sp.Float)
+
+
+def test_steiner_center_indispensability_theorem() -> None:
+    """Verify § 19: projective collineation preserves Omega while moving center M."""
+    res = steiner_center_indispensability_theorem()
+    assert res.true_center.equals(spg.Point(0, 0))
+    assert res.transformed_center.equals(spg.Point(0, sp.Rational(-4, 5)))
+    assert sp.simplify(res.displacement_quadrance - sp.Rational(16, 25)) == 0
+    assert res.model.steps[-1].action == "qed"
+
+
 def test_pappus_steiner_star_points() -> None:
     """Verify Pappus S3 permutation family generates Steiner Star points S+, S-."""
     a_pts = (spg.Point(0, 0), spg.Point(1, 0), spg.Point(3, 0))
@@ -183,13 +267,9 @@ def test_all_rst_apparatus_roles_resolve() -> None:
                     f"Unresolved :person:`{raw_val}` -> '{slug}' in {rst_path}"
                 )
             elif role == "cite":
-                assert slug in cite_slugs, (
-                    f"Unresolved :cite:`{raw_val}` -> '{slug}' in {rst_path}"
-                )
+                assert slug in cite_slugs, f"Unresolved :cite:`{raw_val}` -> '{slug}' in {rst_path}"
             elif role == "term":
-                assert slug in term_slugs, (
-                    f"Unresolved :term:`{raw_val}` -> '{slug}' in {rst_path}"
-                )
+                assert slug in term_slugs, f"Unresolved :term:`{raw_val}` -> '{slug}' in {rst_path}"
 
 
 def test_codex_leaf_partition_and_plates() -> None:

@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Tangenten aus einem Punkt an einen durch fünf Tangenten bestimmten Kegelschnitt
 :canonical_id: Prob. 3
 :order: 4
 :folio: 0072

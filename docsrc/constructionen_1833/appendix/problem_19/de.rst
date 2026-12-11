@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Gemeinschaftliche Tangenten zweier Kegelschnitte aus zwei gemeinsamen Tangenten und je drei Punkten
 :canonical_id: Prob. 19
 :order: 20
 :folio: 0080
@@ -12,7 +13,9 @@
 Aufgabe 19
 ==========
 
-»Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«
+.. enunciation::
+
+   »Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«
 
 U. s. w.
 

@@ -13,14 +13,18 @@
 Aufgabe 18.
 -----------
 
-»Wenn von zwei Kegelschnitten zwei [105] gemeinschaftliche Punkte und nebstdem von jedem insbesondere irgend drei Tangenten gegeben sind, so soll man ihre übrigen gemeinschaftlichen Punkte, sowie ihre gemeinschaftlichen Tangenten finden.«
+.. enunciation::
+
+   »Wenn von zwei Kegelschnitten zwei [105] gemeinschaftliche Punkte und nebstdem von jedem insbesondere irgend drei Tangenten gegeben sind, so soll man ihre übrigen gemeinschaftlichen Punkte, sowie ihre gemeinschaftlichen Tangenten finden.«
 
 .. unit-break:: appendix/problem_19
 
 Aufgabe 19.
 -----------
 
-»Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«
+.. enunciation::
+
+   »Wenn von zwei Kegelschnitten zwei gemeinschaftliche Tangenten und nebstdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen gemeinschaftlichen Tangenten, sowie ihre gemeinschaftlichen Punkte finden.«
 
 U. s. w.
 
@@ -33,13 +37,17 @@ Von den Aufgaben über Kegelschnitte will ich hier nur noch das folgende Paar hi
 Aufgabe 20.
 -----------
 
-»In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung, durch :math:`n` beliebige gegebene Punkte gehen).«
+.. enunciation::
+
+   »In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung, durch :math:`n` beliebige gegebene Punkte gehen).«
 
 .. unit-break:: appendix/problem_21
 
 [106] Aufgabe 21.
 -----------------
 
-»Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
+.. enunciation::
+
+   »Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
 
 Von diesen zwei Aufgaben hat die erste, oder vielmehr nur ein besonderer Fall derselben, eine seltene Berühmtheit erlangt, indem nämlich die bedeutendsten Mathematiker sich

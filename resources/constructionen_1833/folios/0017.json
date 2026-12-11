@@ -9,10 +9,17 @@
       "type": "diagram",
       "size": [
         715,
-        475
+        415
       ],
       "unit": "chapter_01/sec_06",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        460,
+        1300,
+        715,
+        415
+      ],
+      "white_point": 255
     }
   ]
 }

@@ -13,7 +13,7 @@
 :folio: 0005
 :kicker: Berlin · 1833 · 3 Chapters + Appendix · 4 Synchronized Tracks
 :description: Steiner's 1833 treatise proving that an unmarked straightedge plus a single fixed circle and its center suffices for every Euclidean construction.
-:excerpt: The 1833 treatise demonstrating that every Euclidean construction can be performed using only a straightedge, given a single fixed circle and its center.
+:excerpt: Every geometric problem of elementary geometry can be solved using only the straightedge, provided that a single fixed auxiliary circle together with its center is drawn in the plane.
 :card_image: constructionen_1833/chapter_02/sec_13/0045.g1.svg
 :media_style: vector
 

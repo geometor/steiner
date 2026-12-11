@@ -20,17 +20,12 @@ I. Von harmonischen Eigenschaften.\ [*]_
 § 10.
 ^^^^^
 
-I. Sind :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` Fig. 12 irgend vier harmonische Punkte, so sind jede vier Strahlen :math:`a, b, c, d`, welche von irgend einem Punkte :math:`B` aus durch dieselben gehen, ebenfalls harmonisch (§ 3). Werden die vier Punkte als fest angenommen und sollen von den Strahlen zwei zugeordnete, etwa :math:`a` und :math:`c`, zu einander rechtwinklig sein, mithin die von den zwei übrigen eingeschlossenen Winkel hälften, sodass Winkel :math:`(ab) = (ad)` und :math:`(cb) = (cd)` (§ 3, IV.), so ist offenbar der Ort des Punktes :math:`B` ein Kreis :math:`M`, welcher die Strecke :math:`\mathfrak{ac}` zum Durchmesser hat.
+I. Sind :g:`a, b, c, d <0027.g1:a; 0027.g1:b; 0027.g1:c>` Fig. 12 irgend vier harmonische Punkte, so sind jede vier Strahlen :math:`a, b, c, d`, welche von irgend einem Punkte :g:`B <0027.g1:B>` aus durch dieselben gehen, ebenfalls harmonisch (§ 3). Werden die vier Punkte als fest angenommen und sollen von den Strahlen zwei zugeordnete, etwa :math:`a` und :math:`c`, zu einander rechtwinklig sein, mithin die von den zwei übrigen eingeschlossenen Winkel hälften, sodass Winkel :math:`(ab) = (ad)` und :math:`(cb) = (cd)` (§ 3, IV.), so ist offenbar der Ort des Punktes :g:`B <0027.g1:B>` ein Kreis :g:`M <0027.g1:( M a )>`, welcher die Strecke :g:`ac <0027.g1:/ a c />` zum Durchmesser hat :just:`[Euclid III.31] <euclid:III.31>`.
 
 .. picture:: 0027.g1.svg
    :alt: Figur 12 — Kreis M mit harmonischen Punkten a, b, c, d und Strahlenbüschel aus B
    :caption: Fig. 12 — Harmonische Eigenschaften, Pol und Polare am Kreise (§ 10)
 
-.. collapse:: Archival Plate — Folio 0027, Fig. 12 (1895, S. 23)
-
-   .. picture:: 0027.g1.png
-      :alt: Archivalischer Scan von Fig. 12 (Ostwalds Klassiker Nr. 60, S. 23)
-
-Die Strahlen :math:`b, d` begegnen dem genannten Kreise :math:`M` zum zweiten Male in :math:`\mathfrak{e}, \mathfrak{f}`. Da Winkel [30] :math:`(bc) = (dc)`, so
+Die Strahlen :math:`b, d` begegnen dem genannten Kreise :g:`M <0027.g1:( M a )>` zum zweiten Male in :math:`\mathfrak{e}, \mathfrak{f}`. Da Winkel [30] :math:`(bc) = (dc)`, so
 
 .. [*] Obschon diese Eigenschaften zu dem Hauptzwecke dieser Schrift (drittes Kapitel) wenig dienlich sind, so werden sie dennoch hier kurz entwickelt, und zwar deshalb, weil sie an und für sich interessant sind, in den Lehrbüchern aber noch fast gänzlich fehlen, und weil sie sich hier aus den vorhergehenden Betrachtungen leicht und elementar ableiten lassen.

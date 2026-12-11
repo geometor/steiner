@@ -7,21 +7,21 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Second Problem
-:excerpt: Second Fundamental Problem: multiplies a bounded segment, divides it into n equal parts, and constructs arbitrary rational proportions by first drawing one auxiliary parallel via Problem 1.
+:subtitle: Multiplying and Dividing a Given Segment
+:excerpt: Let us multiply any given segment by an arbitrary integer or divide it into any number of equal parts or in any given rational ratio.
 
 .. _steiner-en-aufgabe-2:
 
 Second Problem
 ==============
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Zweite Aufgabe
 
-« *Given a bounded segment on a straight line:*
-  *a) To find another segment that is any given integer multiple of the first;*
-  *b) To divide the given segment into any given number of equal parts;*
-  *c) To construct a segment having any given rational ratio to the first.* »
+.. enunciation::
 
-By **Problem 1**, draw a straight line parallel to the given carrier line at an arbitrary distance. Because § 6 and § 8 in Chapter I already showed how to multiply any segment arbitrarily, divide a bounded segment into :math:`n` equal parts, and lay off proportional parts whenever **a parallel line is given**, all three parts (a), (b), (c) follow immediately by pure straightedge incidence (analogous to :ref:`Euclid VI.9 <euclid:vi.9>` and :ref:`VI.10 <euclid:vi.10>`).
+   When any finite segment is given in a straight line, to find: (*a*) another segment which is a given multiple of it; or (*b*) to divide the given segment into any given number of equal parts; or finally (*c*) to find another segment which has to the given one any given rational ratio. :just:`[Euclid VI.9–10] <euclid:vi.9>`
+
+Draw any parallel to the given straight line (First Problem), and the proposed problem can then immediately be solved according to the instructions of (§ 6, IV.).
 
 .. toctree::
    :hidden:

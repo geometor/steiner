@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Durchschnittspunkte einer Geraden mit einem Kegelschnitt durch vier Punkte nebst Tangente in einem derselben
 :canonical_id: Prob. 12
 :order: 13
 :folio: 0077

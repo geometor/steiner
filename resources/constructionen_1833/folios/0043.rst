@@ -12,27 +12,27 @@ beizulegen. Nämlich irgend zwei entsprechende Punkte, wie etwa :math:`\mathfrak
 
 ----
 
-2. Die Punkte :math:`a_1, b_1, c_1`, in welchen der Kreis :math:`M_1` die Strahlen :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}` schneidet, sind, vermöge des äusseren Aehnlichkeitspunktes :math:`A`, die Mitten dieser Strahlen, sodass sich verhält:
+2. Die Punkte :math:`a_1, b_1, c_1`, in welchen der Kreis :g:`M_1 <0041.g1:M1>` die Strahlen :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}` schneidet, sind, vermöge des äusseren Aehnlichkeitspunktes :math:`A`, die Mitten dieser Strahlen, sodass sich verhält:
 
 .. math::
 
    A\mathfrak{a} : Aa_1 = A\mathfrak{b} : Ab_1 = A\mathfrak{c} : Ac_1 = 2 : 1.
 
-3. Bezeichnet man die Punkte, in welchen die Kreise :math:`M` und :math:`M_1` von den drei, durch ihren inneren Aehnlichkeitspunkt :math:`I` gehenden Strahlen :math:`\mathfrak{aa}_1, \mathfrak{bb}_1, \mathfrak{cc}_1`, geschnitten werden, beziehlich durch :math:`\mathfrak{d}` und :math:`\mathfrak{d}_1`, :math:`\mathfrak{e}` und :math:`\mathfrak{e}_1`, :math:`\mathfrak{f}` und :math:`\mathfrak{f}_1`, so verhält sich:
+3. Bezeichnet man die Punkte, in welchen die Kreise :g:`M <0041.g1:M>` und :g:`M_1 <0041.g1:M1>` von den drei, durch ihren inneren Aehnlichkeitspunkt :g:`I <0041.g1:I>` gehenden Strahlen :g:`aa_1, bb_1, cc_1 <0041.g1:/ a a1 /; 0041.g1:/ b b1 /; 0041.g1:/ c c1 />`, geschnitten werden, beziehlich durch :math:`\mathfrak{d}` und :math:`\mathfrak{d}_1`, :math:`\mathfrak{e}` und :math:`\mathfrak{e}_1`, :math:`\mathfrak{f}` und :math:`\mathfrak{f}_1`, so verhält sich:
 
 .. math::
 
    I\mathfrak{d} : I\mathfrak{d}_1 = I\mathfrak{e} : I\mathfrak{e}_1 = I\mathfrak{f} : I\mathfrak{f}_1 = 2 : 1.
 
-4. Da der Punkt :math:`M_1` in der Mitte zwischen :math:`M` und :math:`A` liegt (1., 4.), und da :math:`M\mathfrak{a}_1` und :math:`Aa_1` zu :math:`\mathfrak{a}_1\alpha_1` senkrecht sind, so muss folglich der Kreis :math:`M_1` auch durch :math:`\alpha_1` gehen, weil er durch :math:`\mathfrak{a}_1` geht; ebenso muss er durch :math:`\beta_1` und :math:`\gamma_1` gehen. Oder dasselbe folgt auch daraus, dass :math:`M_1\mathfrak{a}_1` parallel :math:`M\mathfrak{a}`, vermöge des Aehnlichkeitspunktes :math:`I`, und auch :math:`M_1 a_1` parallel :math:`M\mathfrak{a}`, vermöge des Aehnlichkeitspunktes :math:`A`, dass mithin :math:`\mathfrak{a}_1 M_1 a_1` ein Durchmesser des Kreises :math:`M_1`, und folglich :math:`\mathfrak{a}_1 \alpha_1 a_1` ein rechter Winkel im Halbkreise ist u. s. w.
+4. Da der Punkt :g:`M_1 <0041.g1:M1>` in der Mitte zwischen :g:`M <0041.g1:M>` und :math:`A` liegt (1., 4.), und da :math:`M\mathfrak{a}_1` und :math:`Aa_1` zu :math:`\mathfrak{a}_1\alpha_1` senkrecht sind, so muss folglich der Kreis :g:`M_1 <0041.g1:M1>` auch durch :math:`\alpha_1` gehen, weil er durch :math:`\mathfrak{a}_1` geht; ebenso muss er durch :math:`\beta_1` und :math:`\gamma_1` gehen. Oder dasselbe folgt auch daraus, dass :g:`M_1 a_1 <0041.g1:/ a1 b1 />` parallel :math:`M\mathfrak{a}`, vermöge des Aehnlichkeitspunktes :g:`I <0041.g1:I>`, und auch :math:`M_1 a_1` parallel :math:`M\mathfrak{a}`, vermöge des Aehnlichkeitspunktes :math:`A`, dass mithin :math:`\mathfrak{a}_1 M_1 a_1` ein Durchmesser des Kreises :g:`M_1 <0041.g1:M1>`, und folglich :math:`\mathfrak{a}_1 \alpha_1 a_1` ein rechter Winkel im Halbkreise ist u. s. w.
 
-5. Werden also die Strahlen :math:`A\alpha_1, A\beta_1, A\gamma_1` verlängert, bis sie den ersten Kreis :math:`M` in :math:`\alpha, \beta, \gamma` schneiden, so verhält sich, vermöge des Aehnlichkeitspunktes :math:`A`:
+5. Werden also die Strahlen :math:`A\alpha_1, A\beta_1, A\gamma_1` verlängert, bis sie den ersten Kreis :g:`M <0041.g1:M>` in :math:`\alpha, \beta, \gamma` schneiden, so verhält sich, vermöge des Aehnlichkeitspunktes :math:`A`:
 
 .. math::
 
    A\alpha : A\alpha_1 = A\beta : A\beta_1 = A\gamma : A\gamma_1 = 2 : 1.
 
-6. Vermöge des Kreises :math:`M_1` folgt nun weiter (4.) und § 17., dass:
+6. Vermöge des Kreises :g:`M_1 <0041.g1:M1>` folgt nun weiter (4.) und § 17., dass:
 
 | Rechteck :math:`\mathfrak{ab}_1 . \mathfrak{a}\beta_1 = \mathfrak{ac}_1 . \mathfrak{a}\gamma_1`,
 | » :math:`\mathfrak{ba}_1 . \mathfrak{b}\alpha_1 = \mathfrak{bc}_1 . \mathfrak{b}\gamma_1`, und
@@ -43,13 +43,13 @@ beizulegen. Nämlich irgend zwei entsprechende Punkte, wie etwa :math:`\mathfrak
 | Rechteck :math:`A\mathfrak{a} . A\alpha_1 = A\mathfrak{b} . A\beta_1 = A\mathfrak{c} . A\gamma_1 =`
 | » :math:`A\alpha . Aa_1 = A\beta . Ab_1 = A\gamma . Ac_1`;
 
-und vermöge des Aehnlichkeitspunktes :math:`I` folgt, dass:
+und vermöge des Aehnlichkeitspunktes :g:`I <0041.g1:I>` folgt, dass:
 
 | Rechteck :math:`I\mathfrak{a} . I\mathfrak{d}_1 = I\mathfrak{b} . I\mathfrak{e}_1 = I\mathfrak{c} . I\mathfrak{f}_1 =`
 | » :math:`I\mathfrak{d} . I\mathfrak{a}_1 = I\mathfrak{e} . I\mathfrak{b}_1 = I\mathfrak{f} . I\mathfrak{c}_1`.
 
 Diese vorstehenden Sätze (1 bis 7) wird man leicht, nach gewöhnlicher Weise, in Worten abfassen können, wie z. B. folgenden Satz:
 
-»In jedem Dreieck :math:`\mathfrak{abc}` liegen die 12 Punkte — nämlich die drei Mittelpunkte :math:`\mathfrak{a}_1, \mathfrak{b}_1, \mathfrak{c}_1` der Seiten, die drei Fusspunkte :math:`\alpha_1, \beta_1, \gamma_1` der Höhen, die drei Mittelpunkte :math:`a_1, b_1, c_1` derjenigen Strecken der Höhen, welche zwischen ihrem Durchschnittspunkte :math:`A` und den Ecken des Dreiecks liegen, und endlich die drei Punkte :math:`\mathfrak{d}_1, \mathfrak{e}_1, \mathfrak{f}_1`, welche in den aus den Ecken durch die Mitten der Gegenseiten gezogenen Geraden liegen, und von deren gemeinschaftlichem Durchschnittspunkte :math:`I` halb so weit entfernt sind, als die Punkte :math:`\mathfrak{d}, \mathfrak{e}, \mathfrak{f}`, in welchen dieselben Geraden den umschriebenen Kreis :math:`M` schneiden, aber mit den letzteren nicht auf einerlei Seiten jenes Punktes :math:`I` liegen — allemal zusammen in einem und demselben Kreise :math:`M_1`.« U. s. w.
+»In jedem Dreieck :g:`abc <0041.g1:< a b c >>` liegen die 12 Punkte — nämlich die drei Mittelpunkte :g:`a_1, b_1, c_1 <0041.g1:a1; 0041.g1:b1; 0041.g1:c1>` der Seiten, die drei Fusspunkte :math:`\alpha_1, \beta_1, \gamma_1` der Höhen, die drei Mittelpunkte :math:`a_1, b_1, c_1` derjenigen Strecken der Höhen, welche zwischen ihrem Durchschnittspunkte :math:`A` und den Ecken des Dreiecks liegen, und endlich die drei Punkte :math:`\mathfrak{d}_1, \mathfrak{e}_1, \mathfrak{f}_1`, welche in den aus den Ecken durch die Mitten der Gegenseiten gezogenen Geraden liegen, und von deren gemeinschaftlichem Durchschnittspunkte :g:`I <0041.g1:I>` halb so weit entfernt sind, als die Punkte :math:`\mathfrak{d}, \mathfrak{e}, \mathfrak{f}`, in welchen dieselben Geraden den umschriebenen Kreis :g:`M <0041.g1:M>` schneiden, aber mit den letzteren nicht auf einerlei Seiten jenes Punktes :g:`I <0041.g1:I>` liegen — allemal zusammen in einem und demselben Kreise :g:`M_1 <0041.g1:M1>`.« U. s. w.
 
-III. In Folge der obigen Bemerkung (I.), dass ähnlichliegende Punkte, in Bezug auf die Dreiecke :math:`\mathfrak{abc}, \mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1`, auch zugleich
+III. In Folge der obigen Bemerkung (I.), dass ähnlichliegende Punkte, in Bezug auf die Dreiecke :g:`abc, a_1 b_1 c_1 <0041.g1:< a b c >; 0041.g1:< a1 b1 c1 >>`, auch zugleich

@@ -14,20 +14,15 @@ gegeben sind, so soll man:
 | :math:`\alpha`) nach jeder beliebigen Richtung Parallele ziehen, und
 | :math:`\beta`) jede beliebige gegebene Strecke nach jedem beliebigen rationalen Verhältniss theilen oder vervielfachen.«
 
-Fall *a*. Schneiden etwa die drei Parallelen :math:`AB, CD, EF` (Fig. 8) eine vierte Gerade :math:`AE` so, dass sich ihre Abschnitte :math:`AC, CE` verhalten wie :math:`p : q`, wo :math:`p, q` relative Primzahlen sind, so vervielfache man in der einen Parallelen, etwa in :math:`AB`, eine willkürliche Strecke, und nehme :math:`AG` gleich dem :math:`p`\ fachen und :math:`GB` gleich dem :math:`q`\ fachen dieser Strecke (§ 6, IV., *a*.), ziehe sofort die Geraden :math:`GC, BE`, so werden diese parallel sein, (weil :math:`AC : CE = AG : GB = p : q`), und dadurch ist also die vorgelegte Aufgabe auf die vorige (I.) zurückgeführt.
+Fall *a*. Schneiden etwa die drei Parallelen :g:`AB, CD, EF <0023.g1:/ A B /; 0023.g1:/ C D /; 0023.g1:/ E F />` (Fig. 8) eine vierte Gerade :g:`AE <0023.g1:/ A E />` so, dass sich ihre Abschnitte :math:`AC, CE` verhalten wie :math:`p : q`, wo :math:`p, q` relative Primzahlen sind, so vervielfache man in der einen Parallelen, etwa in :math:`AB`, eine willkürliche Strecke, und nehme :math:`AG` gleich dem :math:`p`\ fachen und :math:`GB` gleich dem :math:`q`\ fachen dieser Strecke (§ 6, IV., *a*.), ziehe sofort die Geraden :math:`GC, BE`, so werden diese parallel sein, (weil :math:`AC : CE = AG : GB = p : q`), und dadurch ist also die vorgelegte Aufgabe auf die vorige (I.) zurückgeführt.
 
 .. picture:: 0023.g1.svg
    :alt: Figur 8 — Drei Parallelen AB, CD, EF und zwei Abschnitte AB, CH im Verhältniss p : q
    :caption: Fig. 8 — Drei Parallelen AB, CD, EF und zwei Abschnitte AB, CH im Verhältniss p : q
 
-.. collapse:: Archival Plate — Folio 0023, Fig. 8 (1895, S. 19)
+Um ein anderes Paar Parallele zu erhalten, könnte man auch, zufolge (§ 7), mit der in rationalem Verhältniss getheilten Geraden :g:`AE <0023.g1:/ A E />` irgend [25] eine Parallele ziehen, was aber weitläufiger sein würde, als das erste Verfahren.
 
-   .. picture:: 0023.g1.png
-      :alt: Archivalischer Scan von Fig. 8 (Ostwalds Klassiker Nr. 60, S. 19)
-
-Um ein anderes Paar Parallele zu erhalten, könnte man auch, zufolge (§ 7), mit der in rationalem Verhältniss getheilten Geraden :math:`AE` irgend [25] eine Parallele ziehen, was aber weitläufiger sein würde, als das erste Verfahren.
-
-Fall *b*. Es seien :math:`AB, CD` (Fig. 8) die gegebenen Parallelen und etwa :math:`AB, CH` die gegebenen Strecken, welche sich verhalten wie zwei gegebene Zahlen :math:`p, q`. Man ziehe durch die Endpunkte der Strecken die Geraden :math:`AC, BH`, die sich in irgend einem Punkte :math:`E` schneiden (man könnte ebenso die Geraden :math:`AH, BC` ziehen), so wird man, vermöge der ähnlichen Dreiecke :math:`AEB, CEH`, z. B. haben
+Fall *b*. Es seien :g:`AB, CD <0023.g1:/ A B /; 0023.g1:/ C D />` (Fig. 8) die gegebenen Parallelen und etwa :math:`AB, CH` die gegebenen Strecken, welche sich verhalten wie zwei gegebene Zahlen :math:`p, q`. Man ziehe durch die Endpunkte der Strecken die Geraden :math:`AC, BH`, die sich in irgend einem Punkte :g:`E <0023.g1:E>` schneiden (man könnte ebenso die Geraden :math:`AH, BC` ziehen), so wird man, vermöge der ähnlichen Dreiecke :math:`AEB, CEH`, z. B. haben
 
 .. math::
 

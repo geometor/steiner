@@ -11,19 +11,14 @@
 | *b*) irgend einen gegebenen rechten Winkel hälften;
 | *c*) irgend einen gegebenen Winkel beliebig oft vervielfachen.«
 
-Es sei :math:`ABCD` (Fig. 11) das gegebene Quadrat, [27] und :math:`E` der Durchschnittspunkt seiner Diagonalen :math:`AC, BD`, also sein Mittelpunkt.
+Es sei :g:`ABCD <0025.g1:< A B C D >>` (Fig. 11) das gegebene Quadrat, [27] und :g:`E <0025.g1:E>` der Durchschnittspunkt seiner Diagonalen :g:`AC, BD <0025.g1:/ A C /; 0025.g1:/ B D />`, also sein Mittelpunkt.
 
 .. picture:: 0025.g1.svg
    :alt: Figur 11 — Quadrat ABCD mit Mittelpunkt E zur Construction von Senkrechten und Winkelhalbierung
    :caption: Fig. 11 — Quadrat ABCD mit Mittelpunkt E zur Construction von Senkrechten und Winkelhalbierung
 
-.. collapse:: Archival Plate — Folio 0025, Fig. 11 (1895, S. 21)
+Zieht man durch den Mittelpunkt eine beliebige Gerade :g:`GF <0025.g1:/ G F />`, so ist es leicht, diejenige Gerade :g:`IK <0025.g1:/ I K />` zu finden, welche im Mittelpunkt :g:`E <0025.g1:E>` auf ihr senkrecht steht. Nämlich man zieht aus :g:`F <0025.g1:F>` die Gerade :g:`FH <0025.g1:/ H F />` parallel der Seite :g:`BC <0025.g1:/ B C />` oder :g:`AD <0025.g1:/ D A />` (§ 6, III.), und sodann aus dem Punkt :g:`H <0025.g1:H>`, in welchem sie die Seite :g:`AB <0025.g1:/ A B />` trifft, die Gerade :g:`HI <0025.g1:/ H I />` parallel der Diagonale :g:`AEC <0025.g1:/ A C />` (§ 6, I.), so wird die Gerade :g:`IEK <0025.g1:/ I K />` zu :g:`FEG <0025.g1:/ G F />` senkrecht sein. Denn zufolge dieser Construction ist, wie leicht zu sehen, :math:`FC = HB = BI`, und ferner ist :math:`BE = CE` und Winkel :math:`EBI = ECF`, folglich die Dreiecke :math:`EBI` und :math:`ECF` einander gleich, daher Winkel :math:`BEI = CEF` und folglich Winkel :math:`BEC = IEF =` einem Rechten.
 
-   .. picture:: 0025.g1.png
-      :alt: Archivalischer Scan von Fig. 11 (Ostwalds Klassiker Nr. 60, S. 21)
+Da aus der Gleichheit der Dreiecke :math:`BEI` und :math:`CEF` ferner folgt, dass :math:`EI = EF`, mithin das Dreieck :math:`IEF` ein gleichschenkliges, so dass also die Gerade :g:`EL <0025.g1:/ E L />`, welche dessen Winkel an der Spitze :g:`E <0025.g1:E>` hälftet, auf der Grundlinie :g:`IF <0025.g1:/ I F />` senkrecht steht: so lässt sich dieser Winkel leicht hälften. Denn zu diesem Endzweck ziehe man :g:`EN <0025.g1:/ E N />` parallel :g:`IF <0025.g1:/ I F />` und :math:`GK`, und ziehe, nach der eben gezeigten Weise, :g:`MEL <0025.g1:/ M L />` rechtwinklig auf :g:`EN <0025.g1:/ E N />`, so wird :g:`EL <0025.g1:/ E L />` den rechten Winkel :math:`IEF` hälften.
 
-Zieht man durch den Mittelpunkt eine beliebige Gerade :math:`GF`, so ist es leicht, diejenige Gerade :math:`IK` zu finden, welche im Mittelpunkt :math:`E` auf ihr senkrecht steht. Nämlich man zieht aus :math:`F` die Gerade :math:`FH` parallel der Seite :math:`BC` oder :math:`AD` (§ 6, III.), und sodann aus dem Punkt :math:`H`, in welchem sie die Seite :math:`AB` trifft, die Gerade :math:`HI` parallel der Diagonale :math:`AEC` (§ 6, I.), so wird die Gerade :math:`IEK` zu :math:`FEG` senkrecht sein. Denn zufolge dieser Construction ist, wie leicht zu sehen, :math:`FC = HB = BI`, und ferner ist :math:`BE = CE` und Winkel :math:`EBI = ECF`, folglich die Dreiecke :math:`EBI` und :math:`ECF` einander gleich, daher Winkel :math:`BEI = CEF` und folglich Winkel :math:`BEC = IEF =` einem Rechten.
-
-Da aus der Gleichheit der Dreiecke :math:`BEI` und :math:`CEF` ferner folgt, dass :math:`EI = EF`, mithin das Dreieck :math:`IEF` ein gleichschenkliges, so dass also die Gerade :math:`EL`, welche dessen Winkel an der Spitze :math:`E` hälftet, auf der Grundlinie :math:`IF` senkrecht steht: so lässt sich dieser Winkel leicht hälften. Denn zu diesem Endzweck ziehe man :math:`EN` parallel :math:`IF` und :math:`GK`, und ziehe, nach der eben gezeigten Weise, :math:`MEL` rechtwinklig auf :math:`EN`, so wird :math:`EL` den rechten Winkel :math:`IEF` hälften.
-
-Wird nun verlangt, es soll auf eine beliebige gegebene Gerade :math:`gf`, aus irgend einem gegebenen Punkte :math:`i`, ein
+Wird nun verlangt, es soll auf eine beliebige gegebene Gerade :g:`gf <0025.g1:/ g f />`, aus irgend einem gegebenen Punkte :math:`i`, ein

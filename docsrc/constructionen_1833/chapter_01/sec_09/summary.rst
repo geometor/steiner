@@ -12,5 +12,6 @@
 
 .. rubric:: Orthogonal Involution from a Square — Folio 0024 (p. 20)
 
-* **Affine + Orthogonal**: A given square :math:`ABCD` supplies both :math:`\ell_\infty` (via parallels) and the circular points / right-angle involution (via :math:`\triangle EBI \cong \triangle ECF`).
-* **Limitation**: A straightedge plus a square can construct all linear and orthogonal operations (rational coordinates :math:`\mathbb{Q}`), but **cannot** extract general square roots or transfer segments of arbitrary direction without a drawn circle!
+Replacing the general parallelogram of § 8 with a single given square :math:`ABCD` adds the Euclidean metric structure needed for perpendicularity and right-angle transfer. By comparing congruent right triangles :math:`\triangle EBI \cong \triangle ECF` across the square's sides, Steiner shows how to erect or drop perpendiculars to any given line and lay off congruent segments along orthogonal directions with the straightedge alone.
+
+At the same time, Steiner carefully bounds this power: a straightedge paired with a square generates rational and orthogonal constructions (:math:`\mathbb{Q}`-affine plus circular points at infinity), yet remains unable to copy arbitrary segment lengths across tilted directions or extract general square roots without the curvature of a fixed circle.

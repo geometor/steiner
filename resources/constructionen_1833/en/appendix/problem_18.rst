@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 18
-:excerpt: Finds the common points and tangents of two conics defined by two shared points and three additional tangents each, reducing the up to sixteen conic pairs via Problem 16.
+:subtitle: Common Points and Tangents of Two Conics Sharing Two Points and Three Tangents
+:excerpt: Given two common points and three tangents of each of two conic sections, let us find their remaining common points and common tangents.
 
 Problem 18
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 18
 
-« *When two conics have two common points given, and in addition any three tangents of each are given, to find their remaining common points and common tangents.* »
+.. enunciation::
 
-Because each conic is specified by two points and three tangents (Problem 7, yielding 4 conics each), Problem 18 admits in general :math:`4 \times 4 = 16` solution combinations, each resolved directly by **Problem 16** (p. 76 / ``[105]``).
+   When of two conic sections two common points, and in addition of each in particular any three tangents, are given, to find their remaining common points as well as their common tangents.
 
 .. toctree::
    :hidden:

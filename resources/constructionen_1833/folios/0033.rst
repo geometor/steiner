@@ -8,19 +8,14 @@
 :kind: body
 :status: ok
 
-betrachten, also als :math:`\mathfrak{c}`, und dann entspricht ihm der Punkt :math:`\mathfrak{c}_1`, oder man kann ihn als der Ebene :math:`E_1` angehörend ansehen, das ist als :math:`\mathfrak{c}_1`, und dann entspricht ihm der Punkt :math:`\mathfrak{c}`.
+betrachten, also als :g:`c <0033.g1:c>`, und dann entspricht ihm der Punkt :g:`c_1 <0033.g1:c1>`, oder man kann ihn als der Ebene :math:`E_1` angehörend ansehen, das ist als :g:`c_1 <0033.g1:c1>`, und dann entspricht ihm der Punkt :g:`c <0033.g1:c>`.
 
-Lässt man in Gedanken den Punkt :math:`\mathfrak{a}` sich so bewegen, dass er dem Punkte :math:`A` näher rückt, so [38] muss nothwendiger Weise auch der ihm entsprechende Punkt :math:`\mathfrak{a}_1` gleichzeitig dem festen Punkte :math:`A` sich nähern, bis zuletzt beide zugleich sich mit :math:`A` vereinigen. Demnach kann man sagen, es seien in :math:`A` zwei entsprechende Punkte vereinigt, und es ist klar, dass diese Eigenschaft nur diesem Punkte allein zukommen kann (ausgenommen bei dem besonderen Beziehungssystem, wo das genannte Verhältniss :math:`n : n_1 = 1` ist, in welchem Falle jeder Punkt mit seinem entsprechenden zusammenfällt).
+Lässt man in Gedanken den Punkt :g:`a <0033.g1:a>` sich so bewegen, dass er dem Punkte :g:`A <0033.g1:A>` näher rückt, so [38] muss nothwendiger Weise auch der ihm entsprechende Punkt :g:`a_1 <0033.g1:a1>` gleichzeitig dem festen Punkte :g:`A <0033.g1:A>` sich nähern, bis zuletzt beide zugleich sich mit :g:`A <0033.g1:A>` vereinigen. Demnach kann man sagen, es seien in :g:`A <0033.g1:A>` zwei entsprechende Punkte vereinigt, und es ist klar, dass diese Eigenschaft nur diesem Punkte allein zukommen kann (ausgenommen bei dem besonderen Beziehungssystem, wo das genannte Verhältniss :math:`n : n_1 = 1` ist, in welchem Falle jeder Punkt mit seinem entsprechenden zusammenfällt).
 
 .. picture:: 0033.g1.svg
    :alt: Figur 13 — Strahlenbüschel aus dem Aehnlichkeitspunkt A und entsprechende Dreiecke abc, a₁b₁c₁
    :caption: Fig. 13 — Aehnlichkeitspunkt A und entsprechende Figuren in den Ebenen E, E₁ (§ 11)
 
-.. collapse:: Archival Plate — Folio 0033, Fig. 13 (1895, S. 29)
-
-   .. picture:: 0033.g1.png
-      :alt: Archivalischer Scan von Fig. 13 (Ostwalds Klassiker Nr. 60, S. 29)
-
 Aus dem einfachen Gesetz, durch welches die entsprechenden Punkte der zwei Ebenen :math:`E, E_1` bestimmt sind, folgt nun auch unmittelbar die gegenseitige Beziehung, welche irgend ein System von Punkten in der einen Ebene zu dem ihm entsprechenden System von Punkten in der andern Ebene hat; d. h. wenn in der einen Ebene irgend eine Figur gegeben ist, so lässt sich leicht angeben, was für eine Figur ihr in der anderen Ebene entspricht, und welche gegenseitige Beziehung irgend zwei solche entsprechende Figuren zu einander haben. Nämlich die Haupteigenschaften oder Hauptsätze über diese Beziehung gründen sich auf Folgendes:
 
-Es ist zunächst klar, dass die Gerade :math:`\mathfrak{ab}`, welche durch irgend zwei Punkte :math:`\mathfrak{a}, \mathfrak{b}` der einen Ebene :math:`E` geht, mit denjenigen Geraden :math:`\mathfrak{a}_1\mathfrak{b}_1`, welche durch die entsprechenden zwei Punkte :math:`\mathfrak{a}_1, \mathfrak{b}_1` der anderen Ebene :math:`E_1` geht, parallel ist, und
+Es ist zunächst klar, dass die Gerade :g:`ab <0033.g1:/ a b />`, welche durch irgend zwei Punkte :g:`a, b <0033.g1:a; 0033.g1:b>` der einen Ebene :math:`E` geht, mit denjenigen Geraden :g:`a_1 b_1 <0033.g1:/ a1 b1 />`, welche durch die entsprechenden zwei Punkte :g:`a_1, b_1 <0033.g1:a1; 0033.g1:b1>` der anderen Ebene :math:`E_1` geht, parallel ist, und

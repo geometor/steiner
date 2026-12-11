@@ -7,31 +7,41 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 1
-:excerpt: States Steiner's fundamental thesis: every ruler-and-compass problem of elementary geometry can be executed with an unmarked straightedge alone once a single fixed circle and its center M are drawn in the plane.
+:subtitle: Statement of the Fixed-Circle Theorem
+:excerpt: Every geometric problem of elementary geometry can be solved using only the straightedge, once a single fixed circle together with its center is drawn in the plane.
 
 .. _steiner-en-s01:
 
 § 1
 ===
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: § 1 — Einleitende Uebersicht
 
-All construction problems in elementary Euclidean geometry—traditionally requiring both the ungraduated straightedge and the movable compass (:cite:`euclid-elements`)—can be executed using **only the straightedge**, provided that a single :term:`fixed auxiliary circle <fester-huelfskreis>` :math:`\Omega` together with its center :math:`M` is permanently drawn in the plane.
+Geometry, strictly taken, requires two instruments for its constructions: the compass and the straightedge. An Italian mathematician, :person:`Mascheroni <mascheroni>`, showed in an ingenious manner [#s01_1]_ that all geometric problems can be solved by means of the compass alone (:cite:`mascheroni-1797`). On the other hand, in most recent times several French mathematicians have drawn attention to numerous problems whose solution requires only the aid of the straightedge, or the drawing of straight lines between given points. Indeed, some have already voiced the conjecture that by means of the straightedge all constructions can be executed as soon as any fixed auxiliary circle is given in the plane. The present little treatise has for its purpose to confirm this conjecture. And indeed this purpose is achieved more easily than I at first believed, and than appeared likely from the compass of the subject. For if one casts a strict glance at the totality of constructions as they occur in ordinary geometry with free use of compass and straightedge, one sees that—setting aside the cases where the straightedge alone suffices—they rest at bottom upon only the following two chief constructions:
 
-In strict geometry, every ruler-and-compass construction ultimately reduces to determining the mutual intersections of straight lines and circles—specifically to two fundamental operations: (a) finding the intersections of a straight line and a circle, and (b) finding the intersections of two circles.
+| a) "to find the intersections of a straight line and a circle," and
+| b) "to find the intersections of two circles,"
 
-The entire reduction rests upon solving eight fundamental auxiliary problems (*Fundamental-Aufgaben*, executed in full in Chapter III):
+however complicated they may otherwise be. For our present more restricted aids, it turns out that of these two problems the first alone asserts itself as chief problem—that is, the solutions of all problems rest upon the single chief problem:
 
-1. **First Problem**: Through a given point, to draw a straight line parallel to a given straight line.
-2. **Second Problem**: Given a bounded segment, to multiply it, divide it into :math:`n` equal parts, or construct a segment having any given rational ratio to it.
-3. **Third Problem**: Through a given point, to drop a perpendicular onto a given straight line.
-4. **Fourth Problem**: At a given point on a given straight line, to lay off an angle equal to a given angle.
-5. **Fifth Problem**: To bisect a given angle, or to multiply it by any integer.
-6. **Sixth Problem**: From a given point along a given ray, to lay off a segment equal in length to a given segment.
-7. **Seventh Problem**: To find the mutual intersection points of a given straight line and a given (un-drawn, virtual) circle :math:`(M_1, r_1)`.
-8. **Eighth Problem**: To find the mutual intersection points of two given (un-drawn, virtual) circles :math:`(M_1, r_1)` and :math:`(M_2, r_2)`.
+| A) "to find the intersections of a straight line and a circle,"
 
-Once these eight problems are mastered, any composite construction involving line–line, line–circle, or circle–circle intersections reduces strictly to line–line intersections drawn with the straightedge alone!
+inasmuch as the preceding second problem (b) also must and can be reduced to this one. Yet the circumstance that the intersections of a straight line and the given :term:`fixed auxiliary circle <fester-huelfskreis>` are immediately given causes us first to be able to solve with ease the following frequently occurring auxiliary problems, which in their essence embrace most of the elementary problems:
+
+| c) "to draw parallel straight lines";
+| d) "to multiply straight lines given in magnitude arbitrarily, or to divide them into arbitrarily many equal parts";
+| e) "to draw straight lines perpendicular to one another";
+| f) "to draw through a given point a straight line which encloses with a given straight line an angle equal to an angle given in magnitude and position";
+| g) "to bisect a given angle, or to multiply it arbitrarily many times";
+| h) "to lay off from a given point, in an arbitrary direction, a straight line equal to a straight line given in magnitude and position."
+
+The manner in which these problems are solved naturally deviates altogether from that customary in geometry, and indeed in such a way that here several of these problems serve to solve the above two chief problems (a), (b)—or rather the single chief problem (A)—under all circumstances, thus also to find the intersections of a straight line and a circle given only in position and magnitude (i.e., only the center and the radius are given, the circle itself not drawn); whereas there, the former are solved by means of the latter.
+
+Whether I have succeeded in attaining the intended end in the simplest manner I cannot decide, nor am I even convinced whether, along the path I have taken, the most convenient constructions have everywhere been employed or not. Should, however, the subject excite some interest, what is lacking will soon be supplied by others amid the zealous cultivation of geometry in our time, and I might then well count upon some indulgence.
+
+If :person:`Mascheroni's <mascheroni>` constructions are of great advantage to mechanicians and especially for the making of astronomical instruments, as he asserts, then the present ones may on the other hand be of no less utility to engineers and surveyors—on which matter, however, I would await the expert judgment of these latter themselves.
+
+.. [#s01_1] :person:`Mascheroni's <mascheroni>` *Gebrauch des Zirkels*, translated from the Italian into French by *Carette* and into German by :person:`Grüson <grueson>`, Berlin 1825 (:cite:`grueson-1825`).
 
 .. toctree::
    :hidden:

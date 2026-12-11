@@ -12,4 +12,6 @@ Problem 14 — Summary
 
 .. rubric:: Line Cuts with a Conic from Three Points and Two Contact Tangents · Chord-of-Contact Linear Case — Folio 0077 (p. 73)
 
-* **Uniqueness**: Limiting case of Problem 10 where two given points coincide with the two tangent contacts.
+Appendix Problem 14 specializes Problem 10 to the limiting case where a conic passes through three given points and touches two given tangents *at two of those given points*—fixing both tangents and the chord of contact between them.
+
+Because the conic is uniquely determined by the chord of contact plus one fifth point, intersecting any straight line with it simplifies cleanly via Pascal/Desargues collinear projections to Problem 2.

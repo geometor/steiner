@@ -8,14 +8,16 @@
 :kind: body
 :status: ok
 
-2\) Sollten mit mehreren gegebenen Geraden durch gegebene Punkte Parallele gezogen werden, so würde man am zweckmässigsten verfahren, wenn man irgend einen Durchmesser :math:`ab`, und sofort zwei gleichweit von ihm abstehende und mit ihm parallele Sehnen :math:`cd`, :math:`c_1 d_1` zöge, weil alsdann diese drei Parallelen offenbar in jeder Geraden (mit welcher sie nicht etwa zufällig parallel wären) drei Punkte, wie etwa :math:`e`, :math:`g` und :math:`f`, bestimmten, wovon der eine, :math:`g`, in der Mitte zwischen den zwei übrigen läge.
+2\) Sollten mit mehreren gegebenen Geraden durch gegebene Punkte Parallele gezogen werden, so würde man am zweckmässigsten verfahren, wenn man irgend einen Durchmesser :g:`ab <0055.g1:/ a b />`, und sofort zwei gleichweit von ihm abstehende und mit ihm parallele Sehnen :g:`cd <0055.g1:/ c d />`, :g:`c_1 d_1 <0055.g1:/ c1 d1 />` zöge, weil alsdann diese drei Parallelen offenbar in jeder Geraden (mit welcher sie nicht etwa zufällig parallel wären) drei Punkte, wie etwa :g:`e <0055.g1:e>`, :g:`g <0055.g1:g>` und :g:`f <0055.g1:f>`, bestimmten, wovon der eine, :g:`g <0055.g1:g>`, in der Mitte zwischen den zwei übrigen läge.
 
 .. unit-break:: chapter_03/problem_02
 
 Zweite Aufgabe.
 ^^^^^^^^^^^^^^^
 
-»Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
+.. enunciation::
+
+   »Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
 
 Man ziehe mit der gegebenen Geraden irgend eine Parallele (erste Aufgabe), so kann sofort die vorgelegte Aufgabe, nach Anleitung von (§ 6, IV.), gelöst werden.
 
@@ -24,11 +26,13 @@ Man ziehe mit der gegebenen Geraden irgend eine Parallele (erste Aufgabe), so ka
 Dritte Aufgabe.
 ^^^^^^^^^^^^^^^
 
-»Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen.«
+.. enunciation::
+
+   »Auf eine gegebene Gerade, durch irgend einen gegebenen Punkt, eine andere Gerade rechtwinklig zu ziehen.«
 
 A. Mittelst Paralleler.
 ***********************
 
-a\. Wenn die gegebene Gerade irgend ein Durchmesser des Hülfskreises ist, wie etwa :math:`ab` (Fig. 19). — Man ziehe irgend eine mit dem gegebenen Durchmesser :math:`ab` parallele Sehne :math:`cd` (§ 6, I.), ziehe sodann den Durchmesser :math:`dMd_1`, und ferner die Sehne :math:`cd_1`, so wird diese zu dem gegebenen Durchmesser :math:`ab` rechtwinklig sein und von ihm im Punkte :math:`k` gehälftet werden; man hat daher sofort nur nöthig, durch den gegebenen Punkt mit der Sehne :math:`ckd_1` eine Parallele zu ziehen (§ 6, I.), um der Aufgabe zu genügen.
+a\. Wenn die gegebene Gerade irgend ein Durchmesser des Hülfskreises ist, wie etwa :g:`ab <0055.g1:/ a b />` (Fig. 19). — Man ziehe irgend eine mit dem gegebenen Durchmesser :g:`ab <0055.g1:/ a b />` parallele Sehne :g:`cd <0055.g1:/ c d />` (§ 6, I.), ziehe sodann den Durchmesser :g:`dMd_1 <0055.g1:/ d d1 />`, und ferner die Sehne :math:`cd_1`, so wird diese zu dem gegebenen Durchmesser :g:`ab <0055.g1:/ a b />` rechtwinklig sein und von ihm im Punkte :math:`k` gehälftet werden; man hat daher sofort nur nöthig, durch den gegebenen Punkt mit der Sehne :math:`ckd_1` eine Parallele zu ziehen (§ 6, I.), um der Aufgabe zu genügen.
 
-Um insbesondere denjenigen Durchmesser zu finden, welcher auf dem gegebenen :math:`ab` senkrecht steht, denke man sich die Geraden :math:`ac`, :math:`bd` gezogen (nachdem man zuvor :math:`cd` mit :math:`ab` parallel gelegt hat), lege durch ihren Durchschnittspunkt
+Um insbesondere denjenigen Durchmesser zu finden, welcher auf dem gegebenen :g:`ab <0055.g1:/ a b />` senkrecht steht, denke man sich die Geraden :math:`ac`, :math:`bd` gezogen (nachdem man zuvor :g:`cd <0055.g1:/ c d />` mit :g:`ab <0055.g1:/ a b />` parallel gelegt hat), lege durch ihren Durchschnittspunkt

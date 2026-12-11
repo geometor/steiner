@@ -7,18 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: § 20
-:excerpt: Introduces § 20's twenty-two miscellaneous constructions, grounding all quadratic projective problems in finding the double points of two superposed projective ranges via the fixed circle.
+:subtitle: Introduction to Higher Projective and Conic Applications
+:excerpt: To show how simply many seemingly difficult problems can be solved by the straightedge alone when a fixed circle M is given, I add a number of instructive examples on polygons and conic sections.
 
 § 20
 ====
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · § 20 — Vermischte Aufgaben
 
-**Appendix: Miscellaneous Constructions, Partly Concerning Conic Sections (§ 20, p. 66 / ``[90]``–``[92]``).**
+To show how simply many seemingly difficult problems can be solved merely by means of the straightedge when any fixed circle :math:`M` is given in the plane, I add here several suitable examples. The grounds upon which several of the solutions indicated herein rest will be found in the first part of the :cite:`Systematische Entwickelung etc. <steiner-1832>`, and those upon which the remaining ones rest will be developed in the later parts of the same work. Moreover, the same work will contain many other problems of this kind, just as several already occur in the first part, all of which it seemed unnecessary to repeat here. —
 
-We now apply the straightedge together with the single fixed auxiliary circle to twenty-two further constructive problems, chiefly concerning conic sections (Problems 1–21), concluding with a practical surveying construction with staves and measuring chain over terrain obstacles (Problem 22).
-
-The fundamental operation underlying Problems 1–21 is the **determination of the double points of two projective ranges on a straight line** :math:`A`: given three pairs of homologous points :math:`(a, \alpha)`, :math:`(b, \beta)`, :math:`(c, \gamma)` on line :math:`A`, take an arbitrary pole :math:`P` on the fixed auxiliary circle :math:`\Omega`, project the six points onto circle points :math:`(a_0, \alpha_0), (b_0, \beta_0), (c_0, \gamma_0)`, form the cross-intersections :math:`\mathfrak{p} = a_0\beta_0 \cap \alpha_0 b_0` and :math:`\mathfrak{q} = a_0\gamma_0 \cap \alpha_0 c_0` (line :math:`\mathfrak{pq}`), let this line cut :math:`\Omega` at :math:`r, s`, and project back from :math:`P` to obtain the exact double points :math:`\mathfrak{r}, \mathfrak{s}` on :math:`A`.
+With respect to the following solutions, I must preface the remark that the reader—should he wish actually to see the described constructions upon paper—may draw for himself the requisite figures (*Bilder*) according to the direction of the solution.
 
 .. toctree::
    :hidden:

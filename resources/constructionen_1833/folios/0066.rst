@@ -8,11 +8,11 @@
 :kind: body
 :status: ok
 
-:math:`M`, :math:`M_1`. Die Gründe, auf welchen die Richtigkeit dieses Verfahrens beruht, sind leicht aufzufinden (2. Kapit.).
+:g:`M <0065.g1:( M a )>`, :g:`M_1 <0065.g1:( M1 a1 )>`. Die Gründe, auf welchen die Richtigkeit dieses Verfahrens beruht, sind leicht aufzufinden (2. Kapit.).
 
-2\. Wenn die gefundene Gerade :math:`\mathfrak{rs}` den Kreis :math:`M` nur berührt, oder ihn gar nicht trifft, so zeigt dies an, dass auch der Kreis :math:`M_1` ihn berührt, oder ihn gar nicht trifft.
+2\. Wenn die gefundene Gerade :g:`rs <0065.g1:/ r s />` den Kreis :g:`M <0065.g1:( M a )>` nur berührt, oder ihn gar nicht trifft, so zeigt dies an, dass auch der Kreis :g:`M_1 <0065.g1:( M1 a1 )>` ihn berührt, oder ihn gar nicht trifft.
 
-Zweiter Fall. Wenn die zwei Kreise bloss der Grösse und Lage nach gegeben sind. Es seien z. B. :math:`M_1`, :math:`M_2` (Fig. 24) die Mittelpunkte, und etwa :math:`M_1 a_1`, :math:`M_2 c_2` die Radien der zwei gegebenen Kreise.
+Zweiter Fall. Wenn die zwei Kreise bloss der Grösse und Lage nach gegeben sind. Es seien z. B. :g:`M_1 <0066.g1:( M1 a1 )>`, :g:`M_2 <0066.g1:( M2 c2 )>` (Fig. 24) die Mittelpunkte, und etwa :g:`M_1 a_1 <0066.g1:/ M1 a1 />`, :math:`M_2 c_2` die Radien der zwei gegebenen Kreise.
 
 Dieser Fall kann unter andern dadurch gelöst werden, dass man die gemeinschaftliche Secante der beiden gegebenen Kreise construirt, und sodann die gegenseitigen Durchschnittspunkte dieser Secante und eines der beiden Kreise sucht. Dieses kann z. B. wie folgt geschehen.
 
@@ -20,9 +20,4 @@ Dieser Fall kann unter andern dadurch gelöst werden, dass man die gemeinschaftl
    :alt: Figur 24 — Hülfskreis M und zwei gegebene Kreise M_1, M_2 (Achte Aufgabe, Zweiter Fall)
    :caption: Fig. 24 — Durchschnittspunkte zweier bloss der Grösse und Lage nach gegebenen Kreise M_1, M_2 (Achte Aufgabe)
 
-.. collapse:: Archival Plate — Folio 0066, Fig. 24 (1895, S. 62)
-
-   .. picture:: 0066.g1.png
-      :alt: Archivalischer Scan von Fig. 24 (Ostwalds Klassiker Nr. 60, S. 62)
-
-Man ziehe im Hülfskreise :math:`M` die Durchmesser :math:`ab`, :math:`cd` den gegebenen Radien :math:`M_1 a_1`, :math:`M_2 c_2` parallel, und suche sofort die Aehnlichkeitspunkte :math:`A_2` und :math:`I_2`, :math:`A_1` und :math:`I_1` der Kreispaare :math:`M` und :math:`M_1`, :math:`M` und :math:`M_2`. Hierauf construire man, durch Hülfe der Aehnlichkeitspunkte :math:`A_2` und :math:`I_2`, den mit :math:`cd` und also auch mit :math:`c_2 M_2`, parallelen Durchmesser [85] :math:`c_1 d_1` des Kreises :math:`M_1` (§ 12, III.), und bestimme gleicherweise den zweiten Endpunkt :math:`d_2` des Durchmessers :math:`c_2 M_2`. Sodann ziehe man die Geraden :math:`c_2 c_1`, :math:`d_1 d_2`, welche den Radius :math:`a_1 M_1` in :math:`e_1`, :math:`f_1` schneiden, und ziehe ferner die Strahlen :math:`A_2 e_1`, :math:`A_2 f_1`, welche dem Durchmesser :math:`aMb` in :math:`e`, :math:`f` begegnen, und wo :math:`e` und :math:`e_1`, :math:`f` und :math:`f_1` ähnlichliegende Punkte zu den Kreisen
+Man ziehe im Hülfskreise :g:`M <0066.g1:( M )>` die Durchmesser :g:`ab <0066.g1:/ a b />`, :g:`cd <0066.g1:/ c d />` den gegebenen Radien :g:`M_1 a_1 <0066.g1:/ M1 a1 />`, :math:`M_2 c_2` parallel, und suche sofort die Aehnlichkeitspunkte :g:`A_2 <0066.g1:A2>` und :math:`I_2`, :g:`A_1 <0066.g1:A1>` und :math:`I_1` der Kreispaare :g:`M <0066.g1:( M )>` und :g:`M_1 <0066.g1:( M1 a1 )>`, :g:`M <0066.g1:( M )>` und :g:`M_2 <0066.g1:( M2 c2 )>`. Hierauf construire man, durch Hülfe der Aehnlichkeitspunkte :g:`A_2 <0066.g1:A2>` und :math:`I_2`, den mit :g:`cd <0066.g1:/ c d />` und also auch mit :math:`c_2 M_2`, parallelen Durchmesser [85] :g:`c_1 d_1 <0066.g1:/ c1 d1 />` des Kreises :g:`M_1 <0066.g1:( M1 a1 )>` (§ 12, III.), und bestimme gleicherweise den zweiten Endpunkt :g:`d_2 <0066.g1:d2>` des Durchmessers :math:`c_2 M_2`. Sodann ziehe man die Geraden :g:`c_2 c_1 <0066.g1:/ c2 c1 />`, :g:`d_1 d_2 <0066.g1:/ d1 d2 />`, welche den Radius :math:`a_1 M_1` in :math:`e_1`, :math:`f_1` schneiden, und ziehe ferner die Strahlen :math:`A_2 e_1`, :math:`A_2 f_1`, welche dem Durchmesser :math:`aMb` in :math:`e`, :math:`f` begegnen, und wo :math:`e` und :math:`e_1`, :math:`f` und :math:`f_1` ähnlichliegende Punkte zu den Kreisen

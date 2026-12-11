@@ -8,11 +8,18 @@
       "svg_file": "0055.g1.svg",
       "type": "diagram",
       "size": [
-        545,
-        695
+        533,
+        615
       ],
       "unit": "chapter_03/problem_01",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        652,
+        815,
+        533,
+        615
+      ],
+      "white_point": 255
     }
   ]
 }

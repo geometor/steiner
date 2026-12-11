@@ -7,29 +7,19 @@
 
 mithin ist auch das Verhältniss der Strecken :math:`AC : CE` gegeben, nämlich :math:`= (p - q) : q`, sodass also dadurch der gegenwärtige Fall auf den vorigen (*a*) gebracht ist. Es ist dabei nicht nöthig die dritte Parallele :math:`EF` zu ziehen, was leicht zu sehen ist.
 
-Fall *c*. Sind etwa :math:`A, B` (Fig. 9) die gegebenen Parallelen und :math:`CE` die gegebene Strecke, welche in :math:`D` so getheilt ist, dass die Abschnitte :math:`CD, DE` sich verhalten wie zwei gegebene Zahlen :math:`p, q`. Man ziehe durch die Punkte :math:`C, D, E` drei Gerade, welche den Geraden :math:`A, B` parallel sind (§ 6, III.), so hat man alsdann den ersten Fall (*a*).
+Fall *c*. Sind etwa :g:`A, B <0024.g1:/ A1 A2 /; 0024.g1:/ B1 B2 />` (Fig. 9) die gegebenen Parallelen und :g:`CE <0024.g1:/ C E />` die gegebene Strecke, welche in :g:`D <0024.g1:D>` so getheilt ist, dass die Abschnitte :math:`CD, DE` sich verhalten wie zwei gegebene Zahlen :math:`p, q`. Man ziehe durch die Punkte :g:`C, D, E <0024.g1:C; 0024.g1:D; 0024.g1:E>` drei Gerade, welche den Geraden :g:`A, B <0024.g1:/ A1 A2 /; 0024.g1:/ B1 B2 />` parallel sind (§ 6, III.), so hat man alsdann den ersten Fall (*a*).
 
 .. picture:: 0024.g1.svg
    :alt: Figur 9 — Zwei Parallelen A, B und getheilte Strecke CE in D
    :caption: Fig. 9 — Zwei Parallelen A, B und getheilte Strecke CE in D
 
-.. collapse:: Archival Plate — Folio 0024, Fig. 9 (1895, S. 20)
+Oder, man ziehe durch irgend einen beliebigen Punkt eine Parallele mit :g:`CE <0024.g1:/ C E />` (§ 7), so hat man die Aufgabe auf die obige (I.) gebracht.
 
-   .. picture:: 0024.g1.png
-      :alt: Archivalischer Scan von Fig. 9 (Ostwalds Klassiker Nr. 60, S. 20)
-
-Oder, man ziehe durch irgend einen beliebigen Punkt eine Parallele mit :math:`CE` (§ 7), so hat man die Aufgabe auf die obige (I.) gebracht.
-
-Fall *d*. Sind etwa :math:`AC, DF` (Fig. 10) die gegebenen Strecken, welche durch die Punkte :math:`B, E` in gegebenem Verhältniss getheilt sind, sodass [26] :math:`AB : BC = p : q` und :math:`DE : EF = r : s`, wo :math:`p, q, r, s` gegebene Zahlen sind, so ziehe man durch irgend einen Punkt eine Parallele mit :math:`AC` und durch (denselben oder irgend einen andern Punkt) eine Parallele mit :math:`DF` (§ 7); so hat man die Aufgabe auf die obige (I.) zurückgeführt. Oder man ziehe durch zwei Punkte der einen Geraden, etwa durch :math:`F, E`, mit der andern Geraden :math:`AC` Parallele (§ 7.), so hat man die Aufgabe auf den Fall *a* gebracht, und die Construction wird, in den meisten Fällen, im Ganzen etwas kürzer sein als die vorige.
+Fall *d*. Sind etwa :g:`AC, DF <0024.g2:/ A C /; 0024.g2:/ D F />` (Fig. 10) die gegebenen Strecken, welche durch die Punkte :g:`B, E <0024.g2:B; 0024.g2:E>` in gegebenem Verhältniss getheilt sind, sodass [26] :math:`AB : BC = p : q` und :math:`DE : EF = r : s`, wo :math:`p, q, r, s` gegebene Zahlen sind, so ziehe man durch irgend einen Punkt eine Parallele mit :g:`AC <0024.g2:/ A C />` und durch (denselben oder irgend einen andern Punkt) eine Parallele mit :g:`DF <0024.g2:/ D F />` (§ 7); so hat man die Aufgabe auf die obige (I.) zurückgeführt. Oder man ziehe durch zwei Punkte der einen Geraden, etwa durch :math:`F, E`, mit der andern Geraden :g:`AC <0024.g2:/ A C />` Parallele (§ 7.), so hat man die Aufgabe auf den Fall *a* gebracht, und die Construction wird, in den meisten Fällen, im Ganzen etwas kürzer sein als die vorige.
 
 .. picture:: 0024.g2.svg
    :alt: Figur 10 — Zwei nicht parallele, in B und E rational getheilte Strecken AC, DF
    :caption: Fig. 10 — Zwei nicht parallele, in B und E rational getheilte Strecken AC, DF
-
-.. collapse:: Archival Plate — Folio 0024, Fig. 10 (1895, S. 20)
-
-   .. picture:: 0024.g2.png
-      :alt: Archivalischer Scan von Fig. 10 (Ostwalds Klassiker Nr. 60, S. 20)
 
 .. unit-break:: chapter_01/sec_09
 

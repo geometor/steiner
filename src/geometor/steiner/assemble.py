@@ -309,9 +309,37 @@ def _strip_heading_punct(text: str) -> str:
     return m.group(2).strip() if m else cleaned
 
 
+_COLLAPSE_HEAD_RE = re.compile(r"^\.\.\s+collapse::\s+.*$")
+
+
+def _strip_empty_collapse_blocks(rst_text: str) -> str:
+    """Remove orphaned ``.. collapse::`` directives that contain no indented body."""
+    lines = rst_text.splitlines()
+    out: list[str] = []
+    i = 0
+    n = len(lines)
+    while i < n:
+        if _COLLAPSE_HEAD_RE.match(lines[i].strip()):
+            j = i + 1
+            while j < n and not lines[j].strip():
+                j += 1
+            if j >= n or not lines[j].startswith(("   ", "\t")):
+                i = j
+                continue
+        out.append(lines[i])
+        i += 1
+    cleaned = "\n".join(out)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).rstrip()
+    return cleaned + "\n"
+
+
 def _clean_de_body_blocks(blocks: list[str], heading: str) -> list[str]:
-    """Remove leading body headings that duplicate H1 and demote body ``=`` headings."""
-    out = list(blocks)
+    """Remove leading body headings that duplicate H1, empty collapse stubs, and demote H1."""
+    out = [
+        b
+        for b in blocks
+        if not (_COLLAPSE_HEAD_RE.match(b.strip()) and "\n" not in b.strip())
+    ]
     heading_parts = [_strip_heading_punct(p) for p in heading.split("—")]
     pending_marker = ""
 
@@ -331,7 +359,17 @@ def _clean_de_body_blocks(blocks: list[str], heading: str) -> list[str]:
         break
 
     if pending_marker and out:
-        out[0] = f"{pending_marker} {out[0]}"
+        placed = False
+        for idx, blk in enumerate(out):
+            s = blk.lstrip()
+            if s.startswith("..") or _is_two_line_heading(blk):
+                continue
+            lead = blk[: len(blk) - len(s)]
+            out[idx] = f"{lead}{pending_marker} {s}"
+            placed = True
+            break
+        if not placed:
+            out.insert(0, pending_marker)
 
     # Ensure strictly one H1 (`=`) per compiled de.rst: demote any body heading hierarchy
     # that still contains an `=` underline by one level.
@@ -359,6 +397,7 @@ def _compile_unit_de(
 ) -> str:
     """Compile a leaf unit's ``de.rst`` purely from vetted folios and ``structure_map.json``."""
     heading = str(unit_spec["de_title"])
+    subtitle = str(unit_spec.get("de_subtitle") or "")
     order_val = int(unit_spec["order"])
     canonical_id = str(unit_spec["canonical_id"])
     breadcrumb_title = str(unit_spec["de_breadcrumb_title"])
@@ -370,6 +409,7 @@ def _compile_unit_de(
         folios,
         edition_slug="",
         heading=heading,
+        subtitle=subtitle,
         canonical_id=canonical_id,
         order=order_val,
         track_type="de",
@@ -550,9 +590,11 @@ def assemble_edition(
                 edition_dir / "en" / f"{rel_unit}.rst",
                 f"English track ({rel_unit})",
             )
-            en_compiled = migrate_inline_folios_to_frontmatter(
-                strip_superseded_png_pictures(en_raw, folios),
-                explicit_folios=folio_ids,
+            en_compiled = _strip_empty_collapse_blocks(
+                migrate_inline_folios_to_frontmatter(
+                    strip_superseded_png_pictures(en_raw, folios),
+                    explicit_folios=folio_ids,
+                )
             )
             en_changed = _sync_text_file(
                 unit_dir / "index.rst",

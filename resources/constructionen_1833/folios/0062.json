@@ -9,10 +9,17 @@
       "type": "diagram",
       "size": [
         590,
-        790
+        665
       ],
       "unit": "chapter_03/problem_07",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        175,
+        555,
+        590,
+        665
+      ],
+      "white_point": 255
     }
   ]
 }

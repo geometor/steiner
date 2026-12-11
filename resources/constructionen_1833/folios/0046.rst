@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-linie der Kreise :math:`M_2` und :math:`M_3` sein, und als solche durch ihren äusseren Aehnlichkeitspunkt :math:`A_1` gehen. Oder, um sich hiervon augenscheinlicher zu überzeugen, denke man sich aus den Mittelpunkten :math:`M_1, M_2, M_3` der Kreise, nach irgend einer beliebigen Richtung, bis an die Gerade :math:`A_3 A_2` Parallele :math:`M_1 N_1, M_2 N_2, M_3 N_3` gezogen, so verhalten sich diese, vermöge der Aehnlichkeitspunkte :math:`A_3` und :math:`A_2`, wie die Radien der Kreise; also, wenn diese Radien durch :math:`R_1, R_2, R_3` vorgestellt werden, so verhält sich:
+linie der Kreise :g:`M_2 <0045.g1:( M2 )>` und :g:`M_3 <0045.g1:( M3 )>` sein, und als solche durch ihren äusseren Aehnlichkeitspunkt :g:`A_1 <0045.g1:A1>` gehen. Oder, um sich hiervon augenscheinlicher zu überzeugen, denke man sich aus den Mittelpunkten :g:`M_1, M_2, M_3 <0045.g1:M1; 0045.g1:M2; 0045.g1:M3>` der Kreise, nach irgend einer beliebigen Richtung, bis an die Gerade :g:`A_3 A_2 <0045.g1:/ A1 A3 />` Parallele :math:`M_1 N_1, M_2 N_2, M_3 N_3` gezogen, so verhalten sich diese, vermöge der Aehnlichkeitspunkte :g:`A_3 <0045.g1:A3>` und :g:`A_2 <0045.g1:A2>`, wie die Radien der Kreise; also, wenn diese Radien durch :math:`R_1, R_2, R_3` vorgestellt werden, so verhält sich:
 
 .. math::
 
@@ -21,7 +21,7 @@ daher verhält sich auch
 
    M_2 N_2 : M_3 N_3 = R_2 : R_3,
 
-woraus denn folgt (§ 11, IV., dass die Gerade :math:`N_2 N_3` oder :math:`A_3 A_2` durch den Aehnlichkeitspunkt :math:`A_1` der Kreise :math:`M_2, M_3` geht.
+woraus denn folgt (§ 11, IV., dass die Gerade :math:`N_2 N_3` oder :g:`A_3 A_2 <0045.g1:/ A1 A3 />` durch den Aehnlichkeitspunkt :g:`A_1 <0045.g1:A1>` der Kreise :math:`M_2, M_3` geht.
 
 Aehnlicherweise folgen die übrigen drei Fälle. Also:
 
@@ -29,4 +29,4 @@ Aehnlicherweise folgen die übrigen drei Fälle. Also:
 
 2. Wenn die drei Kreise insbesondere alle ausser einander liegen, so schneiden sich ihre gemeinschaftlichen Tangenten in ihren sechs Aehnlichkeitspunkten (§ 12, I., 1., sodass also der vorstehende Satz sich auf die Durchschnittspunkte der sechs Paar Tangenten, welche die Kreise, paarweise genommen, gemein haben, übertragen lässt.
 
-3. Wenn insbesondere der eine Kreis, etwa :math:`M_3`, die beiden übrigen berührt, so sind die zwei Berührungspunkte zugleich entweder (§ 12, I., 2. u. 4., *a* die Aehnlichkeitspunkte :math:`A_1` und :math:`A_2`, oder :math:`I_1` und :math:`I_2`, oder *b*) die Aehnlichkeitspunkte :math:`A_1` und :math:`I_2`, oder :math:`A_2` und :math:`I_1`, je nachdem er sie nämlich *a*) gleichartig, oder *b*) ungleichartig berührt (d. h. in Rücksicht auf äusserlich und innerlich berühren); daher kann man auch sagen 1.): »Wenn irgend zwei Kreise :math:`M_1, M_2` von einem beliebigen dritten Kreise :math:`M_3`
+3. Wenn insbesondere der eine Kreis, etwa :g:`M_3 <0045.g1:( M3 )>`, die beiden übrigen berührt, so sind die zwei Berührungspunkte zugleich entweder (§ 12, I., 2. u. 4., *a* die Aehnlichkeitspunkte :g:`A_1 <0045.g1:A1>` und :g:`A_2 <0045.g1:A2>`, oder :g:`I_1 <0045.g1:I1>` und :g:`I_2 <0045.g1:I2>`, oder *b*) die Aehnlichkeitspunkte :g:`A_1 <0045.g1:A1>` und :g:`I_2 <0045.g1:I2>`, oder :g:`A_2 <0045.g1:A2>` und :g:`I_1 <0045.g1:I1>`, je nachdem er sie nämlich *a*) gleichartig, oder *b*) ungleichartig berührt (d. h. in Rücksicht auf äusserlich und innerlich berühren); daher kann man auch sagen 1.): »Wenn irgend zwei Kreise :math:`M_1, M_2` von einem beliebigen dritten Kreise :g:`M_3 <0045.g1:( M3 )>`

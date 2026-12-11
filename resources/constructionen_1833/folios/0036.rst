@@ -30,9 +30,4 @@ I. Aus den vorstehenden allgemeinen Gesetzen über den Aehnlichkeitspunkt folgen
    :alt: Figur 14 — Zwei Kreise M, M₁ mit äusserem (A) und innerem (I) Aehnlichkeitspunkt auf der Axe MM₁
    :caption: Fig. 14 — Aehnlichkeitspunkte A und I zweier Kreise M, M₁ (§ 12)
 
-.. collapse:: Archival Plate — Folio 0036, Fig. 14 (1895, S. 32)
-
-   .. picture:: 0036.g1.png
-      :alt: Archivalischer Scan von Fig. 14 (Ostwalds Klassiker Nr. 60, S. 32)
-
-Es seien :math:`M, M_1` (Fig. 14 die Mittelpunkte der Kreise und etwa :math:`\mathfrak{ab}, \mathfrak{a}_1\mathfrak{b}_1` irgend zwei parallele Durchmesser derselben, so werden, wenn man durch die Mittelpunkte die Gerade :math:`MM_1` zieht, die fortan »Axe heissen soll, die auf einerlei Seite der Axe liegenden Endpunkte der Durchmesser mit dem äusseren, und die auf entgegengesetzten Seiten derselben liegenden Endpunkte mit dem inneren Aehnlichkeitspunkt in
+Es seien :g:`M, M_1 <0036.g1:M; 0036.g1:M1>` (Fig. 14 die Mittelpunkte der Kreise und etwa :g:`ab, a_1 b_1 <0036.g1:/ a b /; 0036.g1:/ a1 b1 />` irgend zwei parallele Durchmesser derselben, so werden, wenn man durch die Mittelpunkte die Gerade :g:`MM_1 <0036.g1:/ M M1 />` zieht, die fortan »Axe heissen soll, die auf einerlei Seite der Axe liegenden Endpunkte der Durchmesser mit dem äusseren, und die auf entgegengesetzten Seiten derselben liegenden Endpunkte mit dem inneren Aehnlichkeitspunkt in

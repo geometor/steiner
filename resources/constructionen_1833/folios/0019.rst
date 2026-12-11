@@ -17,16 +17,11 @@ vermöge des vollständigen Vierseits :math:`Aced` (dessen drei Diagonalen :math
 
    CE = \frac{1}{3} CB.
 
-Auf ähnliche Weise folgt, dass, wenn man weiter :math:`cE` zieht, die die :math:`Cb` in :math:`f` schneidet, und sodann :math:`AfF`, dass dann :math:`CF = \frac{1}{4} CB` sei; und dass durch dasselbe Verfahren man zu :math:`CG = \frac{1}{5} CB` gelangt u. s. w.
+Auf ähnliche Weise folgt, dass, wenn man weiter :math:`cE` zieht, die die :g:`Cb <0019.g1:/ C b />` in :math:`f` schneidet, und sodann :g:`AfF <0019.g1:/ A F />`, dass dann :math:`CF = \frac{1}{4} CB` sei; und dass durch dasselbe Verfahren man zu :math:`CG = \frac{1}{5} CB` gelangt u. s. w.
 
 .. picture:: 0019.g1.svg
    :alt: Figur 5 — Wiederholte harmonische Theilung einer Strecke CB nach Brianchon
    :caption: Fig. 5 — Wiederholte harmonische Theilung einer Strecke CB nach Brianchon
-
-.. collapse:: Archival Plate — Folio 0019, Fig. 5 (1895, S. 15)
-
-   .. picture:: 0019.g1.png
-      :alt: Archivalischer Scan von Fig. 5 (Ostwalds Klassiker Nr. 60, S. 15)
 
 Dieses sinnreiche Verfahren scheint von einem französischen Artillerie-Capitain, *Brianchon*, zuerst angewendet worden zu sein (*Application de la Théorie des Transversales, Paris 1818, p. 37*). Derselbe behandelt auch mehrere der vorhergehenden Aufgaben, und zeigt besonders, welche vortheilhafte Anwendungen auf dem Felde, im Kriege u. s. w. sich von solchen Aufgaben machen lassen, weshalb ich Militärs und Feldmesser auf seine Arbeit verweise.
 
@@ -35,15 +30,12 @@ Dieses sinnreiche Verfahren scheint von einem französischen Artillerie-Capitain
 § 7.
 ----
 
-»Wenn in einer Geraden zwei neben einander liegende Strecken :math:`BD, DC` (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt mit der gegebenen Geraden eine Parallele ziehen.«
+.. enunciation::
+
+   »Wenn in einer Geraden zwei neben einander liegende Strecken :g:`BD, DC <0019.g2:/ B D />` (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt mit der gegebenen Geraden eine Parallele ziehen.«
 
 .. picture:: 0019.g2.svg
    :alt: Figur 6 — In rationalem Verhältniss getheilte Strecke BD, DC und Construction einer Parallelen
    :caption: Fig. 6 — In rationalem Verhältniss getheilte Strecke BD, DC und Construction einer Parallelen
-
-.. collapse:: Archival Plate — Folio 0019, Fig. 6 (1895, S. 15)
-
-   .. picture:: 0019.g2.png
-      :alt: Archivalischer Scan von Fig. 6 (Ostwalds Klassiker Nr. 60, S. 15)
 
 Da diese Aufgabe wohl mehr theoretisches Interesse als praktischen Nutzen haben mag, so will ich hier die Möglichkeit ihrer Lösung nur

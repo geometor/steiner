@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Parallele aus einer in rationalem Verhältniss getheilten Strecke
 :canonical_id: § 7
 :order: 5
 :folio: 0019
@@ -12,13 +13,13 @@
 § 7
 ===
 
-»Wenn in einer Geraden zwei neben einander liegende Strecken :math:`BD, DC` (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt mit der gegebenen Geraden eine Parallele ziehen.«
+.. enunciation::
+
+   »Wenn in einer Geraden zwei neben einander liegende Strecken :g:`BD, DC <0019.g2:/ B D />` (Fig. 6) gegeben sind, die irgend ein gegebenes rationales Verhältniss zu einander haben, so soll man (mittelst des Lineals allein) durch irgend einen beliebigen Punkt mit der gegebenen Geraden eine Parallele ziehen.«
 
 .. picture:: 0019.g2.svg
    :alt: Figur 6 — In rationalem Verhältniss getheilte Strecke BD, DC und Construction einer Parallelen
    :caption: Fig. 6 — In rationalem Verhältniss getheilte Strecke BD, DC und Construction einer Parallelen
-
-.. collapse:: Archival Plate — Folio 0019, Fig. 6 (1895, S. 15)
 
 Da diese Aufgabe wohl mehr theoretisches Interesse als praktischen Nutzen haben mag, so will ich hier die Möglichkeit ihrer Lösung nur kurz andeuten, und das Auffinden der leichtesten und bequemsten Auflösung Andern überlassen.
 

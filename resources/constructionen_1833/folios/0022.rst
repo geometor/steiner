@@ -5,22 +5,17 @@
 :language: de
 :status: ok
 
-Es seien :math:`AB` und :math:`DC`, :math:`AD` und :math:`BC` (Fig. 7) die gegebenen Parallelen und mithin :math:`ABCD` das gegebene Parallelogramm, dessen Diagonalen :math:`AC, BD` sich in :math:`E` schneiden.
+Es seien :g:`AB <0022.g1:/ A B />` und :g:`DC <0022.g1:/ D C />`, :g:`AD <0022.g1:/ A D />` und :g:`BC <0022.g1:/ B C />` (Fig. 7) die gegebenen Parallelen und mithin :g:`ABCD <0022.g1:< A B C D >>` das gegebene Parallelogramm, dessen Diagonalen :g:`AC, BD <0022.g1:/ A C /; 0022.g1:/ B D />` sich in :g:`E <0022.g1:E>` schneiden.
 
 .. picture:: 0022.g1.svg
    :alt: Figur 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF
    :caption: Fig. 7 — Parallelogramm ABCD mit Diagonalen-Schnittpunkt E und dritter Parallele EF
 
-.. collapse:: Archival Plate — Folio 0022, Fig. 7 (1895, S. 18)
+Durch den Punkt :g:`E <0022.g1:E>` lege man mit einem der zwei Paar Parallelen, etwa mit :math:`AD, BC`, eine dritte Parallele :g:`EF <0022.g1:/ E F />`, so befindet sich diese offenbar in der Mitte zwischen [23] jenen zweien, d. h. sie ist von beiden gleich weit entfernt, so dass also diese drei Parallelen jede andere Gerade (die nicht mit ihnen parallel ist) in drei solchen Punkten schneiden, wovon der eine in der Mitte zwischen den zwei übrigen liegt.
 
-   .. picture:: 0022.g1.png
-      :alt: Archivalischer Scan von Fig. 7 (Ostwalds Klassiker Nr. 60, S. 18)
+Ist nun eine Gerade, etwa :g:`GK <0022.g1:/ G K />`, gegeben, so wird dieselbe von den drei Parallelen in den drei Punkten :math:`G, F, H` geschnitten, wovon der eine, :g:`F <0022.g1:F>`, in der Mitte zwischen den zwei übrigen, :g:`G <0022.g1:G>` und :g:`H <0022.g1:H>`, liegt, und wodurch also der Forderung *a*): »durch jeden willkürlichen Punkt mit der Geraden :g:`GK <0022.g1:/ G K />` eine Parallele zu ziehen«, zufolge (§ 6, I.), genügt werden kann.
 
-Durch den Punkt :math:`E` lege man mit einem der zwei Paar Parallelen, etwa mit :math:`AD, BC`, eine dritte Parallele :math:`EF`, so befindet sich diese offenbar in der Mitte zwischen [23] jenen zweien, d. h. sie ist von beiden gleich weit entfernt, so dass also diese drei Parallelen jede andere Gerade (die nicht mit ihnen parallel ist) in drei solchen Punkten schneiden, wovon der eine in der Mitte zwischen den zwei übrigen liegt.
-
-Ist nun eine Gerade, etwa :math:`GK`, gegeben, so wird dieselbe von den drei Parallelen in den drei Punkten :math:`G, F, H` geschnitten, wovon der eine, :math:`F`, in der Mitte zwischen den zwei übrigen, :math:`G` und :math:`H`, liegt, und wodurch also der Forderung *a*): »durch jeden willkürlichen Punkt mit der Geraden :math:`GK` eine Parallele zu ziehen«, zufolge (§ 6, I.), genügt werden kann.
-
-Oder, anstatt die dritte Parallele :math:`EF` zu ziehen, kann man auch wie folgt verfahren. Durch die Punkte :math:`I, K`, in welchen die gegebene Gerade :math:`GK` die Parallelen :math:`AB, DC` schneidet, ziehe man die Geraden :math:`IE, KE`, welche diesen Parallelen in :math:`L, M` begegnen, so wird die Gerade :math:`LM` offenbar der :math:`IK` parallel sein, und sodann kann durch jeden beliebigen Punkt, zufolge (§ 6, III.), mit :math:`IK` eine Parallele gezogen werden.
+Oder, anstatt die dritte Parallele :g:`EF <0022.g1:/ E F />` zu ziehen, kann man auch wie folgt verfahren. Durch die Punkte :math:`I, K`, in welchen die gegebene Gerade :g:`GK <0022.g1:/ G K />` die Parallelen :math:`AB, DC` schneidet, ziehe man die Geraden :math:`IE, KE`, welche diesen Parallelen in :math:`L, M` begegnen, so wird die Gerade :math:`LM` offenbar der :math:`IK` parallel sein, und sodann kann durch jeden beliebigen Punkt, zufolge (§ 6, III.), mit :math:`IK` eine Parallele gezogen werden.
 
 Die zweite Forderung (*b*) wird durch Hülfe der ersten und nach Anleitung von (§ 6, II.) erledigt.
 

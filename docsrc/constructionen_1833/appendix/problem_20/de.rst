@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: In einen Kegelschnitt ein n-Eck einzuschreiben, dessen Seiten durch n gegebene Punkte gehen
 :canonical_id: Prob. 20
 :order: 21
 :folio: 0080
@@ -12,4 +13,6 @@
 Aufgabe 20
 ==========
 
-»In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung, durch :math:`n` beliebige gegebene Punkte gehen).«
+.. enunciation::
+
+   »In einen durch irgend fünf Punkte oder durch irgend fünf Bedingungen gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Eck umschrieben ist (d. h., dessen Seiten zugleich, nach bestimmter Ordnung, durch :math:`n` beliebige gegebene Punkte gehen).«

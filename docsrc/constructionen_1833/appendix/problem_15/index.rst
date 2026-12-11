@@ -7,16 +7,19 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 15
-:excerpt: Constructs the tangents from a point to the unique conic determined by three tangents together with the contact points on two of them, completing the single-conic taxonomy.
+:subtitle: Tangents from a Point to a Conic Given by Three Tangents and Two Contact Points
+:excerpt: Given three tangents to a conic together with the points of contact of two of them, let us find the tangents from a given point; all double problems 8–15 reduce immediately to Problems 2–7.
 
 Problem 15
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 15
 
-« *To find the straight lines through a given point touching a conic given by (a) three tangents and the contact points of two of them, or (b) three points and the tangents at two of them.* »
+.. enunciation::
 
-Dual of Problem 14, reducing directly to **Problem 3**. Steiner adds (p. 74) that this composition rule immediately reveals the exact number of solutions (1, 2, or 4) across Problems 8–15!
+   To find those straight lines which pass through a given point and touch a conic section given by *a*) three tangents and the points of contact of two of them, or *b*) three points and the tangents at two of them.
+
+As one sees, Problems (8 and 9) can be reduced, for instance, by means of Problems (4 and 5) to Problems (2 and 3); likewise Problems (10 and 11) by means of Problems (6 and 7) to Problems (2 and 3), and so forth—whence the number of solutions that can possibly belong to each of the present problems is easily found.
 
 .. toctree::
    :hidden:

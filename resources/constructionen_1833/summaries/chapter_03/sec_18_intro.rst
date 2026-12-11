@@ -14,6 +14,6 @@
 
 .. rubric:: Reduction of All Constructions to Eight Fundamental Problems · Complete Poncelet–Steiner Reduction Schema — Folio 0054 (p. 50)
 
-1. **Problems 1–5 (Affine & Angular Operations)**: Parallels, rational segment ratios, perpendiculars, angle copy, and angle bisection (:math:`m_1 = m_2 = m_3 = 0`).
-2. **Problems 6–8 (Metric Transfer & Quadratic Oracles)**: Segment transfer by centers of similitude, line–circle intersection by homothety onto :math:`\Omega`, and circle–circle intersection by the radical axis.
-3. **Total Classical Comparison**: While Euclid uses :math:`C_1, C_3` compass steps freely, every operation in Steiner's program maintains :math:`N_{\text{circles}} = 0` throughout.
+In § 18, Steiner executes his central constructive proof of the Poncelet–Steiner theorem: given only a straightedge and a single fixed circle :math:`\Omega` together with its center :math:`M`, every ruler-and-compass construction reduces systematically to eight ordered fundamental problems. Because the center :math:`M` bisects every diameter of :math:`\Omega`, the affine and orthogonal machinery of Chapter I activates immediately on any diameter without auxiliary squares or parallelograms.
+
+Problems 1–5 supply all linear, rational, and angular operations (parallels, rational division, perpendiculars, angle copy, and angle bisection) with zero compass strokes (:math:`N_C = 0`), while Problems 6–8 transfer arbitrary lengths and solve all quadratic intersections via homothety and the radical axis onto :math:`\Omega`.

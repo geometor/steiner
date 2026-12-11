@@ -16,13 +16,8 @@ IV. Wenn insbesondere das Dreieck :math:`ABC` gleichschenklig ist, nämlich :mat
 § 4.
 ----
 
-Irgend vier Gerade :math:`a, c, a_1, c_1` (Fig. 2) in einer Ebene, die einander, im Allgemeinen, paarweise in sechs Punkten :math:`A, C, F, G, H, I` schneiden, heissen »vollständiges Vierseit«. Ein solches Vierseit hat, wie man sieht, drei Diagonalen :math:`AC, GF, HI`, die sich in den drei Punkten :math:`B, D, E` schneiden. Es lässt sich leicht zeigen, dass diese drei Diagonalen einander harmonisch schneiden, nämlich wie folgt.\ :sup:`1`
+Irgend vier Gerade :math:`a, c, a_1, c_1` (Fig. 2) in einer Ebene, die einander, im Allgemeinen, paarweise in sechs Punkten :math:`A, C, F, G, H, I` schneiden, heissen »vollständiges Vierseit«. Ein solches Vierseit hat, wie man sieht, drei Diagonalen :g:`AC, GF, HI <0012.g1:/ A C /; 0012.g1:/ G F /; 0012.g1:/ H I />`, die sich in den drei Punkten :math:`B, D, E` schneiden. Es lässt sich leicht zeigen, dass diese drei Diagonalen einander harmonisch schneiden, nämlich wie folgt.\ :sup:`1`
 
 .. picture:: 0012.g1.svg
    :alt: Figur 2 — Vollständiges Vierseit mit den drei Diagonalen AC, GF, HI
    :caption: Fig. 2 — Vollständiges Vierseit mit den drei Diagonalen AC, GF, HI
-
-.. collapse:: Archival Plate — Folio 0012, Fig. 2 (1895, S. 8)
-
-   .. picture:: 0012.g1.png
-      :alt: Archivalischer Scan von Fig. 2 (Ostwalds Klassiker Nr. 60, S. 8)

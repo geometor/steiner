@@ -9,10 +9,17 @@
       "type": "diagram",
       "size": [
         650,
-        550
+        500
       ],
       "unit": "chapter_01/sec_06",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        535,
+        425,
+        650,
+        500
+      ],
+      "white_point": 255
     },
     {
       "id": "g2",
@@ -21,10 +28,17 @@
       "type": "diagram",
       "size": [
         640,
-        415
+        370
       ],
       "unit": "chapter_01/sec_07",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        535,
+        1430,
+        640,
+        370
+      ],
+      "white_point": 255
     }
   ]
 }

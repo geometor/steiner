@@ -12,26 +12,9 @@
 
 .. rubric:: Polar Involution & Straightedge Tangents — Folio 0027 (p. 23)
 
-.. list-table:: Projective Straightedge Primitives in § 10
-   :header-rows: 1
-   :widths: 25 35 20 20
+Turning to the circle in Chapter II, Steiner derives pole–polar duality from inscribed complete quadrilaterals and harmonic ranges on secants. For any external or internal pole :math:`P` with respect to a drawn circle, two arbitrary secants produce diagonal joins whose line is the polar of :math:`P`—constructed by straightedge alone in :math:`12R_1 + 7R_2` operations (:math:`S = 19`), and yielding the tangents from :math:`P` in :math:`16R_1 + 9R_2` (:math:`S = 25`) wherever the polar cuts the circle.
 
-   * - Primitive
-     - Construction Method
-     - Operation Symbol
-     - Simplicity (:math:`S, E`)
-   * - **Harmonic Fourth Point**
-     - Complete quadrangle diagonals (§ 6)
-     - :math:`9R_1 + 6R_2`
-     - :math:`S = 15, E = 9`
-   * - **Polar of Pole** :math:`P`
-     - Two secants + diagonal join (§ 10)
-     - :math:`12R_1 + 7R_2`
-     - :math:`S = 19, E = 12`
-   * - **Tangents to Drawn Circle**
-     - Polar intersection points with circle
-     - :math:`16R_1 + 9R_2`
-     - :math:`S = 25, E = 16`
+Steiner also collects the reciprocity theorems governing conjugate points, envelopes of chords subtending constant or right angles, and inscribed quadrangles, turning the single circle into a complete projective involution carrier.
 
 .. picture:: /_static/figures/pappus_steiner.svg
    :alt: The Six Pappus Lines and Two Steiner Star Points (S+, S-)

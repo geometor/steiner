@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Tangenten an einen durch vier Tangenten und einen Punkt bestimmten Kegelschnitt
 :canonical_id: Prob. 9
 :order: 10
 :folio: 0076

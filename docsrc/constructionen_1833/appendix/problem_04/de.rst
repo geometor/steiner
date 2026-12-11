@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Berührungspunkte der Kegelschnitte durch vier Punkte an einer fünften Geraden
 :canonical_id: Prob. 4
 :order: 5
 :folio: 0073

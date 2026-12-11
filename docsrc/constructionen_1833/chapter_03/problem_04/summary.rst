@@ -12,8 +12,9 @@ Fourth Problem — Summary
 
 .. rubric:: Laying Off an Angle Equal to a Given Angle · Angle Copy via Central Diameters — Folio 0059 (p. 55)
 
-* **Mechanism**: Parallel transport of both rays to center :math:`M` via Problem 1, preserving central angles identically.
-* **Geometrographic Cost**: :math:`14R_1 + 8R_2` (:math:`S = 22, E = 14, N_C = 0`).
+Steiner's Fourth Problem copies a given angle onto a prescribed ray at a new vertex using the straightedge alone and fixed circle :math:`\Omega` (:math:`14R_1 + 8R_2`, :math:`S = 22, N_C = 0`). Using Problem 1, Steiner transports both arms of the given angle by parallels passing through the center :math:`M` of :math:`\Omega`, and then reflects or transfers the resulting central chords to any desired vertex and orientation.
+
+Because parallel transport through :math:`M` leaves the angular opening unchanged and chords of equal length on :math:`\Omega` subtend equal central angles, angular congruence reduces cleanly to straightedge parallel and symmetric chord transfer.
 
 .. picture:: /_static/figures/pappus_parallel_steiner.svg
    :alt: Exact symbolic construction of Steiner parallel & angle transfer

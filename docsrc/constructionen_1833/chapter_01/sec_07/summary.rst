@@ -12,5 +12,6 @@
 
 .. rubric:: Parallels from Rational Segment Ratios · Euclidean Descent to Ratio 1 : 1 — Folio 0019 (p. 15)
 
-* **Harmonic Ratio Identity**: If :math:`(B, D; C, E) = -1` and :math:`BD : DC = a : b`, then :math:`CE = \frac{b(a+b)}{a-b}` and :math:`BC : CE = (a - b) : b`.
-* **Termination**: Repeated harmonic conjugation implements the Euclidean algorithm on :math:`(a, b)`, reaching :math:`1 : 1` in finitely many steps (e.g., 1 step for :math:`a=2, b=1` or :math:`a=3, b=1`).
+Steiner generalizes § 6 from a given midpoint to any known rational ratio :math:`BD : DC = a : b` on a line segment. Whenever :math:`(B, D; C, E) = -1`, harmonic algebra shifts the ratio by :math:`BC : CE = (a - b) : b`, enacting one step of the Euclidean subtraction algorithm purely through straightedge quadrangle joins.
+
+Because repeated harmonic conjugation continually reduces :math:`(a, b)` until reaching :math:`1 : 1` in finitely many steps, any single commensurable segment ratio in a line immediately yields the midpoint of that segment and hence every parallel to that line throughout the plane.

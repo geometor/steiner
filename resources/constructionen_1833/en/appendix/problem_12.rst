@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 12
-:excerpt: Finds the intersections of a straight line with the unique conic determined by four points together with the tangent at one of them.
+:subtitle: Line Intersections with a Conic Given by Four Points and Tangent at One
+:excerpt: Given four points on a conic together with the tangent at one of them, let us find the points where a given straight line meets the conic.
 
 Problem 12
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 12
 
-« *To find the mutual intersection points of a given straight line and a conic section given by (a) four points together with the tangent at one of them, or (b) four tangents together with the contact point of one of them.* »
+.. enunciation::
 
-Because the point of tangency counts as a *known* doubled element, only a single conic exists; it is uniquely resolved linearly and cut via **Problem 2**.
+   To find the mutual intersection points of a given straight line and a conic section given by *a*) four points and the tangent at one of them, or *b*) four tangents and the point of contact of one of them.
 
 .. toctree::
    :hidden:

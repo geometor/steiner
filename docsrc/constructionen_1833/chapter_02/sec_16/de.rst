@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Punkt der gleichen Potenzen dreier Kreise
 :canonical_id: § 16
 :order: 7
 :folio: 0050

@@ -8,6 +8,6 @@
 :kind: body
 :status: ok
 
-dieselben von der Seite her, wie etwa aus :math:`B`, sichtbar sind\ [*]_. Gleiches gilt von den übrigen Seitenpaaren :math:`ae` und :math:`a_1 e_1`, :math:`de` und :math:`d_1 e_1`. Die einander ähnlichen Dreiecke :math:`a_1 d_1 e_1`, :math:`ade` sind alsdann entweder gleichliegend oder ungleiehliegend; im ersten Falle, welcher in der gegenwärtigen Figur stattfindet, schneiden sich die Geraden, welche durch die entsprechenden Ecken der Dreiecke gehen, wie etwa die Geraden :math:`a_1 a` und :math:`d_1 d`, im äusseren Aehnlichkeitspunkte :math:`A`, u. s. w. —
+dieselben von der Seite her, wie etwa aus :math:`B`, sichtbar sind\ [*]_. Gleiches gilt von den übrigen Seitenpaaren :math:`ae` und :math:`a_1 e_1`, :math:`de` und :math:`d_1 e_1`. Die einander ähnlichen Dreiecke :math:`a_1 d_1 e_1`, :math:`ade` sind alsdann entweder gleichliegend oder ungleiehliegend; im ersten Falle, welcher in der gegenwärtigen Figur stattfindet, schneiden sich die Geraden, welche durch die entsprechenden Ecken der Dreiecke gehen, wie etwa die Geraden :g:`a_1 a <0082.g1:/ A a1 />` und :math:`d_1 d`, im äusseren Aehnlichkeitspunkte :g:`A <0082.g1:A>`, u. s. w. —
 
 .. [*] Man sehe »Handbuch des Feldmessens und Nivellirens« von *Crelle*, Berlin 1826, § 67, S. 116, wo unter anderen auch diese Aufgabe mit Umsicht behandelt wird.

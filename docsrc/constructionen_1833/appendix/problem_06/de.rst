@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Berührungspunkte der Kegelschnitte durch drei Punkte an zwei Geraden
 :canonical_id: Prob. 6
 :order: 7
 :folio: 0074

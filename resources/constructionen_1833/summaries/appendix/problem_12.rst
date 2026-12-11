@@ -12,4 +12,6 @@ Problem 12 — Summary
 
 .. rubric:: Line Cuts with a Conic from Four Points and One Contact Tangent · Degenerate Linear Conic Case — Folio 0077 (p. 73)
 
-* **Uniqueness**: Giving an incident point–tangent pair plus 3 additional constraints determines a unique linear pencil/conic.
+Appendix Problem 12 treats the degenerate linear case where a conic passes through four given points and touches a given tangent *at one of those four given points*. Because an incident point–tangent pair consumes two degrees of freedom and anchors the polar directly, the configuration determines a single unique conic without quadratic branching.
+
+By Pascal's hexagon theorem (with two vertices coalesced at the contact point), any arbitrary line :math:`G` intersects the conic through linear straightedge joins alone—or, when generalized back to five-point input, directly via Problem 2.

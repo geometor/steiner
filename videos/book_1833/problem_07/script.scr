@@ -1,0 +1,113 @@
+prop: § 18 • PROBLEM 7
+title: line intersection with a virtual circle via fixed circle Omega
+g_id: Ch.III.7
+folio: Folio 0062 • p. 58
+enunciation: Given only the center M1 and radial point a1 of an un-drawn circle, find with straightedge and fixed circle Omega the points where a given line G1 meets that circle.
+svg: ../../../resources/constructionen_1833/folios/0062.g1.svg
+next: § 18 • Prob. 8 | Circle–circle intersection via radical axis
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO]
+show: *
+active: ( M a ), [ G1 ], g1, h1
+symbolic: Ch.III.7 • G1 ∩ (M1, a1) → {g1, h1}
+say: Steiner's Seventh Problem. <pause> Intersect a given line with an un-drawn circle using only a straightedge and one fixed circle. <pause>
+
+=== enunciation ===
+[style:brisk]
+
+[screen: GIVEN]
+show: ( M a ), M, M1, a1, / M1 a1 /, [ G1 ]
+active: ( M a ), M, M1, a1
+symbolic: given: Ω = ( M a ), virtual center M1, radius / M1 a1 /, line [ G1 ]
+clause: given: ( M a ) | M1 | / M1 a1 / | [ G1 ]
+just: § 18 • Given | fixed circle ( M a ) & virtual ( M1 a1 )
+say: [sfx:circle] Given the permanently traced circle Omega with center M, <pause> together with center M1, radial point a1 of an un-drawn circle, and line G1. <pause>
+
+[screen: GOAL]
+show: ( M a ), ( M1 a1 ), M, M1, a1, / M1 a1 /, [ G1 ], g1, h1
+active: g1, h1, ( M1 a1 )
+symbolic: goal: [ G1 ] ∩ ( M1 a1 ) → g1, h1
+clause: goal: [ G1 ] ∩ ( M1 a1 ) → g1, h1
+just: § 18 • Prob. 7 | find g1, h1 without tracing ( M1 a1 )
+say: [sfx:point] We must locate the intersection points g1 and h1 of line G1 with the virtual circle without ever setting compass to paper. <pause>
+
+=== construction ===
+[bell:construction]
+[style:brisk]
+
+[screen: CONSTRUCT]
+show: ( M a ), M, M1, a1, / M1 a1 /, / a b /, [ M M1 ], [ G1 ]
+active: / a b /, a, b
+symbolic: parallel(M, / M1 a1 /) ∩ ( M a ) → a, b
+clause: parallel(M, / M1 a1 /) → / a b /
+just: § 18 • Prob. 1 | parallel diameter a b through M
+say: [sfx:segment] By Problem One, draw diameter a b through M parallel to radius M1 a1. <pause>
+
+[screen: INTERSECT]
+show: ( M a ), M, M1, a1, a, b, / M1 a1 /, / a b /, [ M M1 ], / A a1 /, A, I, [ G1 ]
+active: A, / A a1 /, [ M M1 ]
+symbolic: [ M M1 ] ∩ / A a1 / → A
+clause: [ M M1 ] ∩ [ a a1 ] → A
+just: § 12 • Similitude | external center of similitude A
+say: [sfx:intersect] Join M to M1 and a to a1 to locate the external center of similitude A. <pause>
+
+[screen: CONSTRUCT]
+show: ( M a ), M, M1, a1, c1, / A c1 /, c, / a b /, [ M M1 ], A, [ G1 ], [ G ]
+active: [ G ], / A c1 /, c1, c
+symbolic: homothety(A, [ G1 ]) → [ G ]
+clause: parallel(c, [ G1 ]) → [ G ]
+just: § 18 • Prob. 1 & § 12 | homothetic line G via c1 → c
+say: [sfx:segment] Project a point c1 of G1 along ray A c1 onto c by parallel transfer, and draw the homothetic line G parallel to G1. <pause>
+
+[screen: INTERSECT]
+show: ( M a ), M, M1, a1, A, / a b /, [ M M1 ], [ G1 ], [ G ], g, h, / g h /
+active: g, h, / g h /
+symbolic: [ G ] ∩ ( M a ) → g, h
+clause: [ G ] ∩ ( M a ) → g, h
+just: ∩ • FIXED CIRCLE | quadratic oracle on ( M a )
+say: [sfx:intersect] Read the intersections g and h directly off the fixed circle Omega. <pause>
+
+[screen: INTERSECT]
+show: *
+active: / A g1 /, / A h1 /, g1, h1, / g1 h1 /
+symbolic: [ A g ] ∩ [ G1 ] → g1 | [ A h ] ∩ [ G1 ] → h1
+clause: [ A g ] ∩ [ G1 ] → g1 | [ A h ] ∩ [ G1 ] → h1
+just: § 18 • Prob. 7 | straightedge projection back to G1
+say: [sfx:intersect] Draw rays A g and A h back to line G1 to snap the exact intersections g1 and h1. <pause>
+
+=== demonstration ===
+[bell:insight]
+[style:brisk]
+
+[screen: ASSERT]
+show: *
+active: A, ( M a ), ( M1 a1 ), / M1 a1 /, / a b /
+symbolic: ( A, M, a ) ∼ ( A, M1, a1 )
+clause: Δ(A, M, g) ∼ Δ(A, M1, g1)
+just: § 12 • Homothety | ratio A M1 : A M = M1 a1 : M a
+say: [sfx:equal] By similitude from center A, triangles A M g and A M1 g1 are similar in the exact ratio of the two radii. <pause>
+
+[screen: ASSERT]
+show: *
+active: g1, h1, / g1 h1 /, ( M1 a1 )
+symbolic: | M1 g1 | = | M1 h1 | = | M1 a1 | ∴ g1, h1 ∈ [ G1 ] ∩ ( M1 a1 )
+clause: | M1 g1 | = | M1 a1 | ∴ g1, h1 ∈ [ G1 ] ∩ ( M1 a1 )
+just: Q.E.F. • § 18 Prob. 7 | every quadratic step runs on Omega
+say: [sfx:qed] Therefore g1 and h1 lie at distance M1 a1 from M1 on line G1, completing the straightedge reduction. <pause>
+
+=== review ===
+[style:brisk]
+[screen: REVIEW_AUTO]
+pace: 0.85
+
+=== outro ===
+[bell:outro]
+[screen: OUTRO]
+show: *
+active: ( M a ), g1, h1, / g1 h1 /
+symbolic: Ch.III.7 • Q.E.F.
+say:

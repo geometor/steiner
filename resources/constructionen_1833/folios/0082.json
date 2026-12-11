@@ -9,10 +9,17 @@
       "type": "diagram",
       "size": [
         890,
-        630
+        555
       ],
       "unit": "appendix/problem_22",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        230,
+        735,
+        890,
+        555
+      ],
+      "white_point": 255
     }
   ]
 }

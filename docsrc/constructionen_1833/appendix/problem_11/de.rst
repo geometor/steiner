@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Tangenten an Kegelschnitte durch drei Tangenten und zwei Punkte
 :canonical_id: Prob. 11
 :order: 12
 :folio: 0077

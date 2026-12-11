@@ -17,7 +17,23 @@
       "publisher": "Wilhelm Engelmann (Ostwalds Klassiker Nr. 60), Leipzig",
       "holding_institution": "University of Toronto",
       "rights": "Public Domain (1833 / 1895)",
+      "scan_witness_status": "archive-bitonal-waiver",
+      "scan_notes": "Internet Archive DjVu/MRC pre-binarized scan drops 80-95% of fine hairlines and circular arcs to white (p5-p85 = 253-255, 0.2%-1.1% pixels < 240). All 26 SVGs are calibrated directly to surviving vertex dots/labels with 0.0% aspect delta under Wave 1 archival-scan waiver.",
       "excerpt": "Ostwalds Klassiker Nr. 60 (1895), 94 pp., University of Toronto copy on Internet Archive."
+    },
+    {
+      "id": "steiner-1833-duemmler-target",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises (First Edition, Kupfertafeln)",
+      "author": "Jakob Steiner",
+      "year": "1833",
+      "era": "Post-Wave-1 Upgrade Target",
+      "languages": [
+        "German"
+      ],
+      "publisher": "Ferdinand Dümmler, Berlin",
+      "rights": "Public Domain (1833)",
+      "scan_witness_status": "planned-upgrade",
+      "excerpt": "Planned post-Wave-1 unbinarized grayscale witness of the 1833 Dümmler first edition and folding Kupfertafeln plates for full >=95% stroke-level SVG verification."
     }
   ]
 }

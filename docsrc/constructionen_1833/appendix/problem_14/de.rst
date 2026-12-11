@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Durchschnittspunkte einer Geraden mit einem Kegelschnitt durch drei Punkte nebst Tangenten in zweien
 :canonical_id: Prob. 14
 :order: 15
 :folio: 0077

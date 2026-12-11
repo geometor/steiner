@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 13
-:excerpt: Constructs the tangents from a point to the unique conic determined by four tangents together with the contact point on one of them—the projective dual of Problem 12.
+:subtitle: Tangents from a Point to a Conic Given by Four Tangents and Contact Point
+:excerpt: Given four tangents to a conic together with the point of contact of one of them, let us find the straight lines passing through a given point and touching the conic.
 
 Problem 13
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 13
 
-« *To find the straight lines through a given point touching a conic given by (a) four tangents together with the contact point of one of them, or (b) four points together with the tangent at one of them.* »
+.. enunciation::
 
-Dual of Problem 12: five linear conditions uniquely specify the conic, allowing direct tangent construction via **Problem 3**.
+   To find those straight lines which pass through a given point and touch a conic section given by *a*) four tangents and the point of contact of one of them, or *b*) four points and the tangent at one of them.
 
 .. toctree::
    :hidden:

@@ -8,11 +8,11 @@
 :kind: body
 :status: ok
 
-im äusseren :math:`A`-, und ihre inneren 45 gemeinschaftlichen Tangenten schneiden sich im inneren :math:`I`-Aehnlichkeitspunkte, sodass also beide Aehnlichkeitspunkte ausserhalb beider Kreise liegen.
+im äusseren :g:`A <0036.g1:A>`-, und ihre inneren 45 gemeinschaftlichen Tangenten schneiden sich im inneren :g:`I <0036.g1:I>`-Aehnlichkeitspunkte, sodass also beide Aehnlichkeitspunkte ausserhalb beider Kreise liegen.
 
 2) Lässt man in der Vorstellung die Kreise einander näher rücken, oder, wenn die Mittelpunkte und Aehnlichkeitspunkte fest bleiben sollen, in gleichem Verhältniss grösser werden, bis sie sich berühren, d. h. äusserlich berühren, so ist ihr Berührungspunkt zugleich ihr innerer Aehnlichkeitspunkt.
 
-3) Bewegt man auf dieselbe Weise die Kreise weiter, bis sie einander schneiden, so liegt der innere Aehnlichkeitspunkt :math:`I` innerhalb beider Kreise.
+3) Bewegt man auf dieselbe Weise die Kreise weiter, bis sie einander schneiden, so liegt der innere Aehnlichkeitspunkt :g:`I <0036.g1:I>` innerhalb beider Kreise.
 
 4) Dringt der kleinere Kreis so tief in den grösseren, dass er ihn nur noch berührt, d. h. innerlich berührt, so ist ihr Berührungspunkt zugleich ihr äusserer Aehnlichkeitspunkt.
 
@@ -20,10 +20,10 @@ im äusseren :math:`A`-, und ihre inneren 45 gemeinschaftlichen Tangenten schnei
 
 6) Werden endlich die Kreise concentrisch, so fallen beide Aehnlichkeitspunkte mit ihrem gemeinschaftlichen Mittelpunkte zusammen.
 
-7) Sind insbesondere die Kreise einander gleich, gleichviel ob sie einander schneiden oder ausser einander liegen, so liegt der innere Aehnlichkeitspunkt :math:`I` in der Mitte zwischen ihren Mittelpunkten, und der äussere Aehnlichkeitspunkt :math:`A` ist unendlich entfernt.
+7) Sind insbesondere die Kreise einander gleich, gleichviel ob sie einander schneiden oder ausser einander liegen, so liegt der innere Aehnlichkeitspunkt :g:`I <0036.g1:I>` in der Mitte zwischen ihren Mittelpunkten, und der äussere Aehnlichkeitspunkt :g:`A <0036.g1:A>` ist unendlich entfernt.
 
 Von der Richtigkeit dieser Angaben wird man sich, durch Hülfe der obigen Betrachtungen, sehr leicht überzeugen können.
 
-[46] II. Nach vorstehender Betrachtung liegen die Endpunkte irgend zweier parallelen Radien der zwei Kreise mit dem äusseren oder inneren Aehnlichkeitspunkt in einer Geraden, je nachdem sie auf einerlei oder auf verschiedenen Seiten der Axe :math:`MM_1` liegen. Daher muss nothwendiger Weise auch das Umgekehrte stattfinden, nämlich:
+[46] II. Nach vorstehender Betrachtung liegen die Endpunkte irgend zweier parallelen Radien der zwei Kreise mit dem äusseren oder inneren Aehnlichkeitspunkt in einer Geraden, je nachdem sie auf einerlei oder auf verschiedenen Seiten der Axe :g:`MM_1 <0036.g1:/ M M1 />` liegen. Daher muss nothwendiger Weise auch das Umgekehrte stattfinden, nämlich:
 
-»Zieht man durch einen der beiden Aehnlichkeitspunkte :math:`A, I` zweier gegebenen Kreise :math:`M, M_1` irgend eine Gerade, welche den einen Kreis schneidet, so schneidet sie nothwendiger Weise auch den anderen Kreis, und zwar in entsprechenden Punkten,
+»Zieht man durch einen der beiden Aehnlichkeitspunkte :g:`A, I <0036.g1:A; 0036.g1:I>` zweier gegebenen Kreise :g:`M, M_1 <0036.g1:M; 0036.g1:M1>` irgend eine Gerade, welche den einen Kreis schneidet, so schneidet sie nothwendiger Weise auch den anderen Kreis, und zwar in entsprechenden Punkten,

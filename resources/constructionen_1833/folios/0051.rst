@@ -30,9 +30,4 @@ B. Von der gemeinschaftlichen Potenz.
    :alt: Figur 18 — Zwei Kreise M, M_1, Aehnlichkeitspunkt A und schneidende Gerade Ab_1 (§ 17)
    :caption: Fig. 18 — Aehnlichkeitspunkt A und ähnlichliegende Schneidepunkte zweier Kreise (§ 17)
 
-.. collapse:: Archival Plate — Folio 0051, Fig. 18 (1895, S. 47)
-
-   .. picture:: 0051.g1.png
-      :alt: Archivalischer Scan von Fig. 18 (Ostwalds Klassiker Nr. 60, S. 47)
-
-I. Zieht man aus einem der beiden Aehnlichkeitspunkte zweier Kreise :math:`M`, :math:`M_1` (Fig. 18), etwa aus dem äusseren Aehnlichkeitspunkte :math:`A`, irgend eine die Kreise schneidende Gerade :math:`Ab_1`, so sind von den vier Schneidepunkten zwei und zwei, nämlich :math:`a` und :math:`a_1`, :math:`b` und :math:`b_1`, ähnlichliegende Punkte (§ 12, III.). Die zwei Schneidepunkte des einen Kreises
+I. Zieht man aus einem der beiden Aehnlichkeitspunkte zweier Kreise :g:`M <0051.g1:( M a )>`, :g:`M_1 <0051.g1:( M1 a1 )>` (Fig. 18), etwa aus dem äusseren Aehnlichkeitspunkte :g:`A <0051.g1:A>`, irgend eine die Kreise schneidende Gerade :g:`Ab_1 <0051.g1:/ A b1 />`, so sind von den vier Schneidepunkten zwei und zwei, nämlich :g:`a <0051.g1:a>` und :g:`a_1 <0051.g1:a1>`, :g:`b <0051.g1:b>` und :g:`b_1 <0051.g1:b1>`, ähnlichliegende Punkte (§ 12, III.). Die zwei Schneidepunkte des einen Kreises

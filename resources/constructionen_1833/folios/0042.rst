@@ -12,15 +12,15 @@
 
 ----
 
-Gegenseiten dieses Dreiecks senkrechten, Geraden :math:`\mathfrak{a}A, \mathfrak{b}A, \mathfrak{c}A` einander in einem bestimmten Punkte :math:`A` treffen, und zwar in demjenigen Punkte, welcher jenem Punkte :math:`M` entspricht, sodass folglich die drei Punkte :math:`M, I, A` in einer Geraden (Projectionsstrahl liegen, und sich verhält
+Gegenseiten dieses Dreiecks senkrechten, Geraden :math:`\mathfrak{a}A, \mathfrak{b}A, \mathfrak{c}A` einander in einem bestimmten Punkte :math:`A` treffen, und zwar in demjenigen Punkte, welcher jenem Punkte :g:`M <0041.g1:M>` entspricht, sodass folglich die drei Punkte :g:`M, I, A <0041.g1:/ H M />` in einer Geraden (Projectionsstrahl liegen, und sich verhält
 
 .. math::
 
    2.\quad IA : IM = 2 : 1.
 
-Zugleich folgt zunächst aus dieser Betrachtung auf doppelte Weise der bekannte Satz: »Dass die aus den Ecken auf die Gegenseiten eines Dreiecks (:math:`\mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1` oder :math:`\mathfrak{abc}` gefällten Lothe (:math:`\mathfrak{a}_1 M, \mathfrak{b}_1 M, \mathfrak{c}_1 M`, oder :math:`\mathfrak{a}A, \mathfrak{b}A, \mathfrak{c}A` allemal einander in einem und demselben Punkte (:math:`M` oder :math:`A` treffen.«
+Zugleich folgt zunächst aus dieser Betrachtung auf doppelte Weise der bekannte Satz: »Dass die aus den Ecken auf die Gegenseiten eines Dreiecks (:g:`a_1 b_1 c_1 <0041.g1:< a1 b1 c1 >>` oder :g:`abc <0041.g1:< a b c >>` gefällten Lothe (:math:`\mathfrak{a}_1 M, \mathfrak{b}_1 M, \mathfrak{c}_1 M`, oder :math:`\mathfrak{a}A, \mathfrak{b}A, \mathfrak{c}A` allemal einander in einem und demselben Punkte (:g:`M <0041.g1:M>` oder :math:`A` treffen.«
 
-Es folgt weiter, wenn man nämlich den Punkt :math:`M` als der ersten Ebene :math:`E` angehörend ansieht, und zwar als Mittelpunkt des dem Dreieck :math:`\mathfrak{abc}` umschriebenen Kreises, dass ihm dann der Mittelpunkt :math:`M_1` des dem Dreieck :math:`\mathfrak{a}_1\mathfrak{b}_1\mathfrak{c}_1` umschriebenen Kreises entspricht, und dass folglich dieser letztere Punkt :math:`M_1` ebenfalls in dem vorgenannten Projectionsstrahl :math:`MIA` liegen muss, und zwar so liegen muss, dass sich verhält
+Es folgt weiter, wenn man nämlich den Punkt :g:`M <0041.g1:M>` als der ersten Ebene :math:`E` angehörend ansieht, und zwar als Mittelpunkt des dem Dreieck :g:`abc <0041.g1:< a b c >>` umschriebenen Kreises, dass ihm dann der Mittelpunkt :g:`M_1 <0041.g1:M1>` des dem Dreieck :g:`a_1 b_1 c_1 <0041.g1:< a1 b1 c1 >>` umschriebenen Kreises entspricht, und dass folglich dieser letztere Punkt :g:`M_1 <0041.g1:M1>` ebenfalls in dem vorgenannten Projectionsstrahl :g:`MIA <0041.g1:/ H M />` liegen muss, und zwar so liegen muss, dass sich verhält
 
 .. math::
 
@@ -32,17 +32,17 @@ Aus diesem und dem vorigen (2.) Verhältniss folgt, wie man in der Figur sieht, 
 
    4.\quad AM : AM_1 = 2 : 1
 
-sodass also der Punkt :math:`A` offenbar der äussere Aehnlichkeitspunkt der zwei Kreise :math:`M, M_1` ist.
+sodass also der Punkt :math:`A` offenbar der äussere Aehnlichkeitspunkt der zwei Kreise :g:`M, M_1 <0041.g1:( M a ); 0041.g1:( M1 a1 )>` ist.
 
-Demnach hat man, zusammengenommen, den folgenden Satz. »Bei jedem beliebigen Dreieck :math:`\mathfrak{abc}` liegen die zwei Punkte, :math:`A` und :math:`I`, wovon der eine :math:`A` der Durchschnittspunkt der drei Höhen und der andere :math:`I` der Durchschnittspunkt der drei aus den Ecken nach den Mitten der Gegenseiten gezogenen Geraden ist, mit den Mittelpunkten, :math:`M` und :math:`M_1`, der zwei Kreise, wovon der eine dem Dreieck umschrieben und der andere durch die Mitten der Seiten desselben geht, allemal in einer und derselben Geraden, und zwar sind die erstgenannten zwei Punkte die Aehnlichkeitspunkte der zwei Kreise, sodass also die vier genannten Punkte harmonisch liegen (§ 12, I.), wobei sowohl das erste wie das zweite Punktenpaar zugeordnete harmonische Punkte sind; und ferner sind die Abstände der vier Punkte von einander namentlich so beschaffen, dass sich verhält
+Demnach hat man, zusammengenommen, den folgenden Satz. »Bei jedem beliebigen Dreieck :g:`abc <0041.g1:< a b c >>` liegen die zwei Punkte, :math:`A` und :g:`I <0041.g1:I>`, wovon der eine :math:`A` der Durchschnittspunkt der drei Höhen und der andere :g:`I <0041.g1:I>` der Durchschnittspunkt der drei aus den Ecken nach den Mitten der Gegenseiten gezogenen Geraden ist, mit den Mittelpunkten, :g:`M <0041.g1:M>` und :g:`M_1 <0041.g1:M1>`, der zwei Kreise, wovon der eine dem Dreieck umschrieben und der andere durch die Mitten der Seiten desselben geht, allemal in einer und derselben Geraden, und zwar sind die erstgenannten zwei Punkte die Aehnlichkeitspunkte der zwei Kreise, sodass also die vier genannten Punkte harmonisch liegen (§ 12, I.), wobei sowohl das erste wie das zweite Punktenpaar zugeordnete harmonische Punkte sind; und ferner sind die Abstände der vier Punkte von einander namentlich so beschaffen, dass sich verhält
 
 .. math::
 
    5.\quad IM_1 : IM : AM_1 : AM = 1 : 2 : 3 : 6.\text{«}
 
-II. Vermöge der Kreise :math:`M, M_1` und ihrer Aehnlichkeitspunkte :math:`A, I` folgert man unmittelbar noch mehr Eigenschaften, als z. B. nachstehende:
+II. Vermöge der Kreise :g:`M, M_1 <0041.g1:( M a ); 0041.g1:( M1 a1 )>` und ihrer Aehnlichkeitspunkte :math:`A, I` folgert man unmittelbar noch mehr Eigenschaften, als z. B. nachstehende:
 
-1. Die Strecken :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}`, in :math:`E`, entsprechen in Ansehung des inneren Aehnlichkeitspunktes :math:`I` den Strecken :math:`M\mathfrak{a}_1, M\mathfrak{b}_1, M\mathfrak{c}_1` in :math:`E_1`; daher verhält sich
+1. Die Strecken :math:`A\mathfrak{a}, A\mathfrak{b}, A\mathfrak{c}`, in :math:`E`, entsprechen in Ansehung des inneren Aehnlichkeitspunktes :g:`I <0041.g1:I>` den Strecken :math:`M\mathfrak{a}_1, M\mathfrak{b}_1, M\mathfrak{c}_1` in :math:`E_1`; daher verhält sich
 
 .. math::
 

@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: I. Harmonische Strahlen und Punkte, Transversalen
 :canonical_id: § 3
 :order: 1
 :folio: 0010
@@ -26,13 +27,11 @@ I. Harmonische Strahlen und Punkte, Transversalen.
 § 3.
 ++++
 
-I. Es sei :math:`ABC` (Fig. 1) ein beliebiges Dreieck; aus der Spitze :math:`B` gehe der Strahl :math:`b` durch die Mitte :math:`\mathfrak{b}` und der Strahl :math:`d` parallel der Grundlinie :math:`AC`. Zieht man durch die Mitte :math:`\mathfrak{b}` der Grundlinie irgend eine Gerade, oder Transversale :math:`\mathfrak{ad}`, so wird diese von den zwei Seiten :math:`a, c` und von den Strahlen :math:`b, d` in den vier Punkten :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` so geschnitten, dass
+I. Es sei :g:`ABC <0010.g1:< A B C >>` (Fig. 1) ein beliebiges Dreieck; aus der Spitze :g:`B <0010.g1:B>` gehe der Strahl :g:`b <0010.g1:/ B b />` durch die Mitte :g:`b <0010.g1:b>` und der Strahl :g:`d <0010.g1:/ B d />` parallel der Grundlinie :g:`AC <0010.g1:/ A C />`. Zieht man durch die Mitte :g:`b <0010.g1:b>` der Grundlinie irgend eine Gerade, oder Transversale :g:`ad <0010.g1:/ a d />`, so wird diese von den zwei Seiten :math:`a, c` und von den Strahlen :math:`b, d` in den vier Punkten :math:`\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}` so geschnitten, dass
 
 .. picture:: 0010.g1.svg
    :alt: Figur 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd
    :caption: Fig. 1 — Dreieck ABC mit harmonischen Strahlen a, b, c, d und Transversale abcd
-
-.. collapse:: Archival Plate — Folio 0010, Fig. 1 (1895, S. 6)
 
 .. math::
 

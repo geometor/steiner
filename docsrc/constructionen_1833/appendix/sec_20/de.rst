@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Anhang: Anwendung auf vermischte Aufgaben über Kegelschnitte
 :canonical_id: § 20
 :order: 1
 :folio: 0070

@@ -8,11 +8,18 @@
       "svg_file": "0025.g1.svg",
       "type": "diagram",
       "size": [
-        460,
-        715
+        452,
+        668
       ],
       "unit": "chapter_01/sec_09",
-      "publish_png": false
+      "publish_png": false,
+      "bbox": [
+        723,
+        700,
+        452,
+        668
+      ],
+      "white_point": 255
     }
   ]
 }

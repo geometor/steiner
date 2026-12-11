@@ -5,7 +5,7 @@
 :language: de
 :status: ok
 
-man mit jenen Endpunkten durch Gerade :math:`HF, IG`, die sich in irgend einem Punkte :math:`C` schneiden; durch diesen und durch jenen angenommenen Punkt :math:`A` lege man endlich die Gerade [16] :math:`ACD`, so wird diese durch die Mitte :math:`D` der gegebenen Strecke :math:`GF` gehen.
+man mit jenen Endpunkten durch Gerade :math:`HF, IG`, die sich in irgend einem Punkte :g:`C <0016.g1:C>` schneiden; durch diesen und durch jenen angenommenen Punkt :g:`A <0016.g1:A>` lege man endlich die Gerade [16] :g:`ACD <0016.g1:/ A D />`, so wird diese durch die Mitte :g:`D <0016.g1:D>` der gegebenen Strecke :g:`GF <0016.g1:/ F G />` gehen.
 
 III. »Wenn irgend zwei parallele Gerade gegeben sind, so soll durch irgend einen gegebenen Punkt eine dritte Parallele gezogen werden.«
 
@@ -21,9 +21,4 @@ IV. »Wenn zwei parallele Gerade und in der einen irgend eine begrenzte Strecke 
    :alt: Figur 4 — Parallelen BF, bf und dritte Parallele AG zur Vervielfachung und Theilung von BC
    :caption: Fig. 4 — Parallelen BF, bf und dritte Parallele AG zur Vervielfachung und Theilung von BC
 
-.. collapse:: Archival Plate — Folio 0017, Fig. 4 (1895, S. 13)
-
-   .. picture:: 0017.g1.png
-      :alt: Archivalischer Scan von Fig. 4 (Ostwalds Klassiker Nr. 60, S. 13)
-
-Es seien :math:`BF, bf` (Fig. 4) die gegebenen Parallelen, und etwa :math:`BC` die gegebene Strecke. Man ziehe durch einen beliebigen Punkt :math:`A` eine dritte Parallele :math:`AG` (III.), und nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche [17] die zweite Parallele in :math:`b, c` schneiden; sofort ziehe man die Gerade :math:`Cb`, die der dritten Parallelen in :math:`G` begegnet, und ziehe :math:`GcD`, so wird, wie leicht zu sehen, :math:`DC = BC`, und folglich :math:`BD` doppelt so gross als die gegebene Strecke :math:`BC` sein. Zieht man nun weiter die Gerade :math:`AD` und sodann :math:`GdE`; dann ferner :math:`AE` und darauf
+Es seien :g:`BF, bf <0017.g1:/ B Z /; 0017.g1:/ b f />` (Fig. 4) die gegebenen Parallelen, und etwa :g:`BC <0017.g1:/ B C />` die gegebene Strecke. Man ziehe durch einen beliebigen Punkt :g:`A <0017.g1:A>` eine dritte Parallele :g:`AG <0017.g1:/ A G />` (III.), und nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche [17] die zweite Parallele in :math:`b, c` schneiden; sofort ziehe man die Gerade :math:`Cb`, die der dritten Parallelen in :g:`G <0017.g1:G>` begegnet, und ziehe :math:`GcD`, so wird, wie leicht zu sehen, :math:`DC = BC`, und folglich :math:`BD` doppelt so gross als die gegebene Strecke :g:`BC <0017.g1:/ B C />` sein. Zieht man nun weiter die Gerade :math:`AD` und sodann :math:`GdE`; dann ferner :math:`AE` und darauf

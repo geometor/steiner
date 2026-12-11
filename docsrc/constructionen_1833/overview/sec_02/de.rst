@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Geschichtlicher Ueberblick: Mascheroni, Poncelet, Lambert, Brianchon
 :canonical_id: § 2
 :order: 2
 :folio: 0009

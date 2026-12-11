@@ -32,4 +32,4 @@ Erste Aufgabe.
 
 »Mit irgend einer gegebenen Geraden, durch jeden beliebigen Punkt, eine Parallele zu ziehen
 
-*a.* Wenn die gegebene Gerade durch den Mittelpunkt des Hülfskreises geht, wie etwa :math:`aMb` (Fig. 19). — In diesem Falle [69] hat man in der Geraden unmittelbar drei Punkte, nämlich die zwei Punkte :math:`a` und :math:`b`, in welchen
+*a.* Wenn die gegebene Gerade durch den Mittelpunkt des Hülfskreises geht, wie etwa :g:`aMb <0055.g1:/ a b />` (Fig. 19). — In diesem Falle [69] hat man in der Geraden unmittelbar drei Punkte, nämlich die zwei Punkte :g:`a <0055.g1:a>` und :g:`b <0055.g1:b>`, in welchen

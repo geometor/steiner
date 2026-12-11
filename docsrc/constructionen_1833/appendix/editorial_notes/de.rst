@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Anmerkungen des Herausgebers A. J. von Oettingen (1895) und Inhalt
 :canonical_id: Annotations
 :order: 24
 :folio: 0085

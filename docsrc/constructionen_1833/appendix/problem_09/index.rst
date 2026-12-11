@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 9
-:excerpt: Constructs the tangents from a given point to a conic determined by four tangents and one point (or four points and one tangent) by reducing via Problems 4–5 to Problem 3.
+:subtitle: Tangents from a Point to a Conic Given by Four Tangents and One Point
+:excerpt: Given four tangents and one point determining a conic section, let us find the straight lines passing through a given point and touching it.
 
 Problem 9
 =========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 9
 
-« *To find the straight lines passing through a given point and touching a conic section of which (a) four tangents and one point, or (b) four points and one tangent are given.* »
+.. enunciation::
 
-Dual of Problem 8: invoke **Problem 5** (Case a) or **Problem 4** (Case b) to obtain five defining tangents or points, and then apply **Problem 3**.
+   To find those straight lines which pass through a given point and touch a conic section of which *a*) four tangents and one point, or *b*) four points and one tangent are given.
 
 .. toctree::
    :hidden:

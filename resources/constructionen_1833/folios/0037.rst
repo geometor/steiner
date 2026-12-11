@@ -8,22 +8,22 @@
 :kind: body
 :status: ok
 
-Geraden liegen; d. h., die Geraden oder Strahlen :math:`\mathfrak{aa}_1, \mathfrak{bb}_1` begegnen der Axe in irgend einem und demselben festen Punkte :math:`A`, und die Strahlen :math:`\mathfrak{ab}_1, \mathfrak{ba}_1` begegnen ihr in einem festen Punkte :math:`I`. Denn vermöge der Parallelität der Durchmesser sind offenbar die Dreiecke :math:`AM\mathfrak{a}` und :math:`AM_1\mathfrak{a}_1`, sowie die Dreiecke :math:`IM\mathfrak{a}` und :math:`IM_1\mathfrak{b}_1`, ähnlich, woraus folgt, dass:
+Geraden liegen; d. h., die Geraden oder Strahlen :g:`aa_1, bb_1 <0036.g1:/ A a1 /; 0036.g1:/ A b1 />` begegnen der Axe in irgend einem und demselben festen Punkte :g:`A <0036.g1:A>`, und die Strahlen :g:`ab_1, ba_1 <0036.g1:/ a b1 /; 0036.g1:/ b a1 />` begegnen ihr in einem festen Punkte :g:`I <0036.g1:I>`. Denn vermöge der Parallelität der Durchmesser sind offenbar die Dreiecke :math:`AM\mathfrak{a}` und :math:`AM_1\mathfrak{a}_1`, sowie die Dreiecke :math:`IM\mathfrak{a}` und :math:`IM_1\mathfrak{b}_1`, ähnlich :just:`[Euclid VI.4] <euclid:VI.4>`, woraus folgt, dass:
 
 .. math::
 
    a)\quad AM : AM_1 &= M\mathfrak{a} : M_1\mathfrak{a}_1, \text{ und} \\
    b)\quad IM : IM_1 &= M\mathfrak{a} : M_1\mathfrak{b}_1,
 
-was, wie man sieht, dem Princip des Aehnlichkeitspunktes genügt; denn da nämlich die Verhältnisse rechts, die aus den Radien der Kreise gebildet sind, constant bleiben, welche parallele Richtung diese Radien immerhin haben mögen, so müssen auch die Verhältnisse links, also :math:`AM : AM_1` und :math:`IM : IM_1`, denselben beständigen Werth haben, etwa :math:`n : n_1`, und daher müssen folglich (da die Mittelpunkte :math:`M, M_1` fest sind): 44] »alle Geraden oder Strahlen, welche durch die auf einerlei Seite der Axe :math:`MM_1` liegenden Endpunkte paralleler Durchmeser gehen, der Axe in einem und demselben festen Punkte :math:`A`, und die Strahlen, welche durch die auf entgegengesetzten Seiten der Axe liegenden Endpunkte gehen, müssen ihr in einem und demselben festen Punkte :math:`I` begegnen, und diese zwei festen Punkte sind die Aehnlichkeitspunkte der gegebenen Kreise.«
+was, wie man sieht, dem Princip des Aehnlichkeitspunktes genügt; denn da nämlich die Verhältnisse rechts, die aus den Radien der Kreise gebildet sind, constant bleiben, welche parallele Richtung diese Radien immerhin haben mögen, so müssen auch die Verhältnisse links, also :math:`AM : AM_1` und :math:`IM : IM_1`, denselben beständigen Werth haben, etwa :math:`n : n_1`, und daher müssen folglich (da die Mittelpunkte :g:`M, M_1 <0036.g1:M; 0036.g1:M1>` fest sind): 44] »alle Geraden oder Strahlen, welche durch die auf einerlei Seite der Axe :g:`MM_1 <0036.g1:/ M M1 />` liegenden Endpunkte paralleler Durchmeser gehen, der Axe in einem und demselben festen Punkte :g:`A <0036.g1:A>`, und die Strahlen, welche durch die auf entgegengesetzten Seiten der Axe liegenden Endpunkte gehen, müssen ihr in einem und demselben festen Punkte :g:`I <0036.g1:I>` begegnen, und diese zwei festen Punkte sind die Aehnlichkeitspunkte der gegebenen Kreise.«
 
-Da :math:`M_1\mathfrak{a}_1 = M_1\mathfrak{b}_1`, als Halbmesser des Kreises :math:`M_1`, so sind die zwei Verhältnisse rechts (in (:math:`a`) und :math:`b`)) einander gleich, daher ist auch
+Da :math:`M_1\mathfrak{a}_1 = M_1\mathfrak{b}_1`, als Halbmesser des Kreises :g:`M_1 <0036.g1:( M1 a1 )>`, so sind die zwei Verhältnisse rechts (in (:math:`a`) und :math:`b`)) einander gleich, daher ist auch
 
 .. math::
 
    c)\quad AM : AM_1 = IM : IM_1;
 
-das heisst: »Die zwei Mittelpunkte :math:`M, M_1` der Kreise und die zwei Aehnlichkeitspunkte :math:`A, I` derselben sind allemal zusammen vier harmonische Punkte, und zwar sind sowohl jene zwei, wie diese zwei, zugeordnete harmonische Punkte.«
+das heisst: »Die zwei Mittelpunkte :g:`M, M_1 <0036.g1:M; 0036.g1:M1>` der Kreise und die zwei Aehnlichkeitspunkte :g:`A, I <0036.g1:A; 0036.g1:I>` derselben sind allemal zusammen vier harmonische Punkte, und zwar sind sowohl jene zwei, wie diese zwei, zugeordnete harmonische Punkte.«
 
 Auch kann bemerkt werden, dass die Mittelpunkte der Kreise nothwendiger Weise immer auf einerlei Seite des äusseren Aehnlichkeitspunktes liegen, dagegen der innere Aehnlichkeitspunkt immer zwischen ihnen liegen muss.
 

@@ -17,6 +17,8 @@ Man bezeichne die gegebenen Tangenten durch :math:`B, C`, und irgend zwei der dr
 [99] Aufgabe 7.
 ---------------
 
-»Wenn drei Tangenten und zwei Punkte eines Kegelschnittes gegeben sind, so soll man die Tangenten finden, welche denselben in jenen Punkten berühren.«
+.. enunciation::
+
+   »Wenn drei Tangenten und zwei Punkte eines Kegelschnittes gegeben sind, so soll man die Tangenten finden, welche denselben in jenen Punkten berühren.«
 
 Man bezeichne die gegebenen drei Tangenten durch :math:`B, C, D` und die gegebenen zwei Punkte durch :math:`\mathfrak{a}, \alpha`, und ferner die gegenseitigen Durchschnittspunkte der Tangenten-

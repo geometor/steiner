@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Construction des vierten harmonischen Punktes mittelst des Lineals allein
 :canonical_id: § 5
 :order: 3
 :folio: 0013
