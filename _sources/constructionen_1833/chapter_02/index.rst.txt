@@ -1,20 +1,21 @@
 :layout: book
+:canonical_id: Chapter II
 :order: 3
 :breadcrumb_title: Chapter II
-:title: Chapter II: On Some Properties of the Circle
+:title: Chapter II
+:subtitle: On Some Properties of the Circle
 :folio: 0027
-:excerpt: Chapter II (§§ 10–17) constructs the synthetic geometry of the circle needed to replace the compass: pole-polar harmonic involution, centers and axes of similitude, power of a point, radical axes, and radical centers.
+:excerpt: From harmonic pole-polar involution, centers and axes of similitude, and the power of a point, I derive the synthetic properties of the circle required to dispense with the compass.
 :card_image: sec_17/0051.g1.svg
 :media_style: vector
-:canonical_id: Chapter II
 
 .. _steiner-03-en:
 .. _steiner-03-de:
 .. _steiner-03-summary:
 .. _steiner-03-notes:
 
-Chapter II: On Some Properties of the Circle
-============================================
+Chapter II
+==========
 
 .. rubric:: Zweites Kapitel — Ueber einige Eigenschaften des Kreises (§§ 10–17, pp. 23–50 / [29]–[67])
 

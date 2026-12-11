@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: II. A. Parallele und Theilung bei gegebenen Parallelen oder gehälfteten Strecken
 :canonical_id: § 6
 :order: 4
 :folio: 0015
@@ -25,23 +26,21 @@ A. Wenn Parallele, oder rational getheilte Strecken gegeben sind.
 
 In Ansehung der obigen Aufgabe (§ 5, I.) findet ein wichtiger besonderer Fall statt, der näher betrachtet werden muss.
 
-Tritt nämlich der besondere Fall ein, dass bei den drei gegebenen Punkten :math:`G, D, F` der Punkt :math:`D` gerade in der Mitte zwischen den Punkten :math:`G` und :math:`F` liegt, so wird der vierte, ihm zugeordnete, harmonische Punkt :math:`E` sich in's Unendliche entfernen, d. h., so muss die Gerade :math:`HI`, durch welche er gefunden wird, mit der gegebenen Geraden :math:`GDF` parallel sein. Und umgekehrt: Schneidet man zwei Seiten :math:`AG, AF` eines beliebigen Dreiecks :math:`GAF` durch irgend eine, der Grundlinie :math:`GF` parallele, Gerade :math:`HI` (Fig. 3), verbindet die Durchschnittspunkte :math:`H, I` mit den gegenüberliegenden Ecken an der Grundlinie durch Gerade :math:`FH, GI`, welche sich im Punkte :math:`C` kreuzen, und zieht durch diesen und durch die Spitze :math:`A` des Dreiecks die Gerade :math:`ACD`, so geht diese allemal durch die Mitte :math:`D` der Grundlinie.
+Tritt nämlich der besondere Fall ein, dass bei den drei gegebenen Punkten :math:`G, D, F` der Punkt :g:`D <0016.g1:D>` gerade in der Mitte zwischen den Punkten :g:`G <0016.g1:G>` und :g:`F <0016.g1:F>` liegt, so wird der vierte, ihm zugeordnete, harmonische Punkt :math:`E` sich in's Unendliche entfernen, d. h., so muss die Gerade :g:`HI <0016.g1:/ I H />`, durch welche er gefunden wird, mit der gegebenen Geraden :g:`GDF <0016.g1:/ F G />` parallel sein. Und umgekehrt: Schneidet man zwei Seiten :math:`AG, AF` eines beliebigen Dreiecks :g:`GAF <0016.g1:< A F G >>` durch irgend eine, der Grundlinie :g:`GF <0016.g1:/ F G />` parallele, Gerade :g:`HI <0016.g1:/ I H />` (Fig. 3), verbindet die Durchschnittspunkte :math:`H, I` mit den gegenüberliegenden Ecken an der Grundlinie durch Gerade :math:`FH, GI`, welche sich im Punkte :g:`C <0016.g1:C>` kreuzen, und zieht durch diesen und durch die Spitze :g:`A <0016.g1:A>` des Dreiecks die Gerade :g:`ACD <0016.g1:/ A D />`, so geht diese allemal durch die Mitte :g:`D <0016.g1:D>` der Grundlinie.
 
 .. picture:: 0016.g1.svg
    :alt: Figur 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D
    :caption: Fig. 3 — Dreieck GAF mit Parallele HI und Halbierung der Grundlinie GF in D
 
-.. collapse:: Archival Plate — Folio 0016, Fig. 3 (1895, S. 12)
-
 [15] Hierauf gründen sich die Auflösungen folgender Aufgaben.
 
-I. »Wenn in einer Geraden drei Punkte :math:`G, D, F` (Fig. 3) gegeben sind, wovon der eine, :math:`D`, in der Mitte zwischen den zwei übrigen liegt, so soll (mittelst des Lineals allein) durch irgend einen beliebigen Punkt :math:`H` mit jener Geraden eine Parallele gezogen werden.«
+I. »Wenn in einer Geraden drei Punkte :math:`G, D, F` (Fig. 3) gegeben sind, wovon der eine, :g:`D <0016.g1:D>`, in der Mitte zwischen den zwei übrigen liegt, so soll (mittelst des Lineals allein) durch irgend einen beliebigen Punkt :g:`H <0016.g1:H>` mit jener Geraden eine Parallele gezogen werden.«
 
-Man ziehe die Geraden :math:`GH, FH`, nehme in :math:`GH` einen willkürlichen Punkt :math:`A`, und ziehe :math:`AD, AF`; durch den Durchschnitt :math:`C`, der :math:`FH` und :math:`AD`, ziehe man aus :math:`G` die Gerade :math:`GCI`, welche die :math:`AF` in :math:`I` schneidet, so ist endlich :math:`HI` die geforderte Parallele.
+Man ziehe die Geraden :math:`GH, FH`, nehme in :math:`GH` einen willkürlichen Punkt :g:`A <0016.g1:A>`, und ziehe :math:`AD, AF`; durch den Durchschnitt :g:`C <0016.g1:C>`, der :g:`FH <0016.g1:/ F H />` und :math:`AD`, ziehe man aus :g:`G <0016.g1:G>` die Gerade :g:`GCI <0016.g1:/ G I />`, welche die :g:`AF <0016.g1:/ A F />` in :g:`I <0016.g1:I>` schneidet, so ist endlich :g:`HI <0016.g1:/ I H />` die geforderte Parallele.
 
-II. »Wenn irgend zwei parallele Gerade :math:`GF, HI` (Fig. 3) gegeben sind, so soll irgend eine gegebene Strecke in der einen oder andern, etwa die Strecke :math:`GF`, gehälftet werden.«
+II. »Wenn irgend zwei parallele Gerade :math:`GF, HI` (Fig. 3) gegeben sind, so soll irgend eine gegebene Strecke in der einen oder andern, etwa die Strecke :g:`GF <0016.g1:/ F G />`, gehälftet werden.«
 
-Man ziehe aus einem willkürlichen Punkte :math:`A` nach den Endpunkten :math:`G, F` der gegebenen Strecke Gerade :math:`AG, AF`, welche die andere Parallele in :math:`H, I` schneiden (im Falle der Punkt :math:`A` zwischen den Parallelen läge, wie :math:`C`, oder jenseits :math:`GF`, müsste man die Geraden :math:`AG, AF` verlängern, bis sie :math:`HI` schnitten); diese Durchschnittspunkte verbinde man mit jenen Endpunkten durch Gerade :math:`HF, IG`, die sich in irgend einem Punkte :math:`C` schneiden; durch diesen und durch jenen angenommenen Punkt :math:`A` lege man endlich die Gerade [16] :math:`ACD`, so wird diese durch die Mitte :math:`D` der gegebenen Strecke :math:`GF` gehen.
+Man ziehe aus einem willkürlichen Punkte :g:`A <0016.g1:A>` nach den Endpunkten :math:`G, F` der gegebenen Strecke Gerade :math:`AG, AF`, welche die andere Parallele in :math:`H, I` schneiden (im Falle der Punkt :g:`A <0016.g1:A>` zwischen den Parallelen läge, wie :g:`C <0016.g1:C>`, oder jenseits :g:`GF <0016.g1:/ F G />`, müsste man die Geraden :math:`AG, AF` verlängern, bis sie :g:`HI <0016.g1:/ I H />` schnitten); diese Durchschnittspunkte verbinde man mit jenen Endpunkten durch Gerade :math:`HF, IG`, die sich in irgend einem Punkte :g:`C <0016.g1:C>` schneiden; durch diesen und durch jenen angenommenen Punkt :g:`A <0016.g1:A>` lege man endlich die Gerade [16] :g:`ACD <0016.g1:/ A D />`, so wird diese durch die Mitte :g:`D <0016.g1:D>` der gegebenen Strecke :g:`GF <0016.g1:/ F G />` gehen.
 
 III. »Wenn irgend zwei parallele Gerade gegeben sind, so soll durch irgend einen gegebenen Punkt eine dritte Parallele gezogen werden.«
 
@@ -57,9 +56,7 @@ IV. »Wenn zwei parallele Gerade und in der einen irgend eine begrenzte Strecke 
    :alt: Figur 4 — Parallelen BF, bf und dritte Parallele AG zur Vervielfachung und Theilung von BC
    :caption: Fig. 4 — Parallelen BF, bf und dritte Parallele AG zur Vervielfachung und Theilung von BC
 
-.. collapse:: Archival Plate — Folio 0017, Fig. 4 (1895, S. 13)
-
-Es seien :math:`BF, bf` (Fig. 4) die gegebenen Parallelen, und etwa :math:`BC` die gegebene Strecke. Man ziehe durch einen beliebigen Punkt :math:`A` eine dritte Parallele :math:`AG` (III.), und nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche [17] die zweite Parallele in :math:`b, c` schneiden; sofort ziehe man die Gerade :math:`Cb`, die der dritten Parallelen in :math:`G` begegnet, und ziehe :math:`GcD`, so wird, wie leicht zu sehen, :math:`DC = BC`, und folglich :math:`BD` doppelt so gross als die gegebene Strecke :math:`BC` sein. Zieht man nun weiter die Gerade :math:`AD` und sodann :math:`GdE`; dann ferner :math:`AE` und darauf :math:`GeF`, u. s. w., so werden offenbar die Strecken :math:`BC, CD, DE, EF, \dots` gleich gross sein, sodass man auf diese Weise jedes beliebige Vielfache der Strecke :math:`BC` erhält, wie zum Beispiel :math:`BF` ihr Vierfaches ist.
+Es seien :g:`BF, bf <0017.g1:/ B Z /; 0017.g1:/ b f />` (Fig. 4) die gegebenen Parallelen, und etwa :g:`BC <0017.g1:/ B C />` die gegebene Strecke. Man ziehe durch einen beliebigen Punkt :g:`A <0017.g1:A>` eine dritte Parallele :g:`AG <0017.g1:/ A G />` (III.), und nach den Endpunkten der Strecke die Geraden :math:`AB, AC`, welche [17] die zweite Parallele in :math:`b, c` schneiden; sofort ziehe man die Gerade :math:`Cb`, die der dritten Parallelen in :g:`G <0017.g1:G>` begegnet, und ziehe :math:`GcD`, so wird, wie leicht zu sehen, :math:`DC = BC`, und folglich :math:`BD` doppelt so gross als die gegebene Strecke :g:`BC <0017.g1:/ B C />` sein. Zieht man nun weiter die Gerade :math:`AD` und sodann :math:`GdE`; dann ferner :math:`AE` und darauf :math:`GeF`, u. s. w., so werden offenbar die Strecken :math:`BC, CD, DE, EF, \dots` gleich gross sein, sodass man auf diese Weise jedes beliebige Vielfache der Strecke :math:`BC` erhält, wie zum Beispiel :math:`BF` ihr Vierfaches ist.
 
 *a*) Soll nun ein solches Vielfache von irgend einem gegebenen Punkte :math:`X` an abgeschnitten werden, so ziehe man die Gerade :math:`Xb` (oder :math:`Xf`), verlängere sie, wenn es nöthig ist, bis sie die :math:`AG` in :math:`Y` schneidet, und ziehe :math:`YfZ`, so wird :math:`XZ` die verlangte :math:`n`\ fache (hier vierfache) Strecke sein.
 
@@ -85,12 +82,10 @@ Wird nun ferner die Gerade :math:`cD`, die der :math:`Cb` in :math:`e` begegnet,
 
    CE = \frac{1}{3} CB.
 
-Auf ähnliche Weise folgt, dass, wenn man weiter :math:`cE` zieht, die die :math:`Cb` in :math:`f` schneidet, und sodann :math:`AfF`, dass dann :math:`CF = \frac{1}{4} CB` sei; und dass durch dasselbe Verfahren man zu :math:`CG = \frac{1}{5} CB` gelangt u. s. w.
+Auf ähnliche Weise folgt, dass, wenn man weiter :math:`cE` zieht, die die :g:`Cb <0019.g1:/ C b />` in :math:`f` schneidet, und sodann :g:`AfF <0019.g1:/ A F />`, dass dann :math:`CF = \frac{1}{4} CB` sei; und dass durch dasselbe Verfahren man zu :math:`CG = \frac{1}{5} CB` gelangt u. s. w.
 
 .. picture:: 0019.g1.svg
    :alt: Figur 5 — Wiederholte harmonische Theilung einer Strecke CB nach Brianchon
    :caption: Fig. 5 — Wiederholte harmonische Theilung einer Strecke CB nach Brianchon
-
-.. collapse:: Archival Plate — Folio 0019, Fig. 5 (1895, S. 15)
 
 Dieses sinnreiche Verfahren scheint von einem französischen Artillerie-Capitain, *Brianchon*, zuerst angewendet worden zu sein (*Application de la Théorie des Transversales, Paris 1818, p. 37*). Derselbe behandelt auch mehrere der vorhergehenden Aufgaben, und zeigt besonders, welche vortheilhafte Anwendungen auf dem Felde, im Kriege u. s. w. sich von solchen Aufgaben machen lassen, weshalb ich Militärs und Feldmesser auf seine Arbeit verweise.

@@ -12,6 +12,6 @@
 
 .. rubric:: The Complete Quadrilateral and Harmonic Diagonals · Diagonal Harmony in the Complete Quadrilateral — Folio 0012 (p. 8)
 
-* **Vertices (6)**: :math:`A, C, F, G, H, I` formed by 4 lines in general position.
-* **Diagonals (3)**: :math:`AC, GF, HI` intersecting in :math:`B = AC \cap HI`, :math:`D = AC \cap GF`, :math:`E = GF \cap HI`.
-* **Harmonic Ranges**: :math:`(A, C; B, D) = -1`, :math:`(G, F; D, E) = -1`, :math:`(H, I; B, E) = -1`.
+Introducing the complete quadrilateral formed by four general lines in the plane, Steiner proves that each of its three diagonals—joining opposite pairs among the six vertices—is divided harmonically by the remaining two diagonals. Every quadrilateral diagonal therefore carries an exact harmonic range :math:`(A, C; B, D) = -1` determined solely by line incidences.
+
+This theorem supplies the geometric engine behind pure straightedge arithmetic: because opposite sides of any complete quadrilateral intersect on harmonic pencils through the three diagonal vertices, midpoint and parallel configurations can be constructed and iterated without compasses or graduated scales.

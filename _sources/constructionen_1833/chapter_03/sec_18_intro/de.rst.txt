@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Lösung aller geometrischen Aufgaben mittelst eines festen Hülfskreises
 :canonical_id: § 18
 :order: 1
 :folio: 0054

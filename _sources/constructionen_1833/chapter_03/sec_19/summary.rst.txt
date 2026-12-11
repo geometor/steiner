@@ -12,5 +12,6 @@
 
 .. rubric:: Why Center M Cannot Be Reconstructed — Folio 0067 (p. 63)
 
-* **Negative Theorem**: Given an empty circle :math:`\Omega` without its center :math:`M`, no finite straightedge construction can locate :math:`M`.
-* **Minimal Condition**: One circle :math:`\Omega` **plus** its center :math:`M` (or any two intersecting circles, whose line of centers supplies centers by Problem 1/3) is both necessary and sufficient.
+In § 19, Steiner proves the sharp converse boundary of his theorem: if a single fixed circle :math:`\Omega` is drawn *without* its center :math:`M`, no finite straightedge construction can locate :math:`M`. Any central projective collineation that preserves :math:`\Omega` as a conic while moving the line at infinity displaces the Euclidean center :math:`M` to an arbitrary interior pole :math:`M' \ne M` while leaving every straightedge incidence on :math:`\Omega` completely invariant.
+
+Steiner further catalogs the minimal geometric data sufficient to break this projective ambiguity and recover :math:`M` cleanly: a single diameter, two parallel chords, two equal circles, or any two intersecting/tangent circles supply centers or axes of symmetry that restore full Euclidean constructibility via § 18.

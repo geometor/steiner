@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 11
-:excerpt: Constructs the tangents from a given point to each of the (up to four) conics determined by three tangents and two points by reducing via Problems 6–7 to Problem 3.
+:subtitle: Tangents from a Point to Conics Given by Three Tangents and Two Points
+:excerpt: Given three tangents and two points determining a conic section, let us find the straight lines passing through a given point and touching it.
 
 Problem 11
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 11
 
-« *To find the straight lines through a given point touching a conic section of which (a) three tangents and two points, or (b) three points and two tangents are given.* »
+.. enunciation::
 
-Dual of Problem 10: invoke **Problem 7** (Case a) or **Problem 6** (Case b) to complete the 5-element specification, and execute **Problem 3**.
+   To find those straight lines which pass through a given point and touch a conic section of which *a*) three tangents and two points, or *b*) three points and two tangents are given.
 
 .. toctree::
    :hidden:

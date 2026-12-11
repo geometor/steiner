@@ -12,19 +12,6 @@
 
 .. rubric:: Straightedge Construction of the Fourth Harmonic Point · Fundamental Straightedge Tasks I–VI — Folio 0013 (p. 9)
 
-.. list-table:: Straightedge Primitives in § 5
-   :header-rows: 1
-   :widths: 30 40 30
+Steiner compiles six foundational straightedge tasks (Tasks I–VI) built directly from the complete quadrilateral of § 4. Given three collinear points or three concurrent rays, Tasks I and II construct the fourth harmonic conjugate using only straight lines (:math:`9R_1 + 6R_2`, Lemoine simplicity :math:`S = 15`), without measuring a single segment.
 
-   * - Task
-     - Method
-     - Geometrographic Cost
-   * - **Task I: Fourth Harmonic Point**
-     - Complete quadrilateral diagonals
-     - :math:`9R_1 + 6R_2, S = 15, E = 9`
-   * - **Task II: Fourth Harmonic Ray**
-     - Dual transversal on three rays
-     - :math:`9R_1 + 6R_2, S = 15, E = 9`
-   * - **Task VI: Inaccessible Meet**
-     - Perspective complete quadrangle
-     - Pure incidence (:math:`N_C = 0`)
+Tasks III–VI extend this harmonic machinery to arbitrary perspective pencils, showing how to draw lines through inaccessible intersection points and how to divide segments in harmonic proportion purely by linear incidence (:math:`N_C = 0`).

@@ -12,5 +12,6 @@ Problem 4 — Summary
 
 .. rubric:: Contact Point Given Four Points and One Tangent · Desargues Involution Method — Folio 0073 (p. 69)
 
-* **Theorem Invoked**: Desargues's Involution Theorem on a transversal cutting a pencil of conics.
-* **Solutions**: 0, 1, or 2 conics passing through 4 points and touching 1 line.
+Appendix Problem 4 determines the contact point(s) on a given tangent :math:`T` for the conic(s) passing through four given points :math:`A, B, C, D` and touching :math:`T`. By Desargues's involution theorem, the pencil of conics through :math:`A, B, C, D` cuts :math:`T` in pairs of an involution determined by the opposite side pairs :math:`(AB, CD)` and :math:`(AC, BD)`.
+
+The sought contact points are the double points of that involution on :math:`T`, extracted directly via § 20 on :math:`\Omega` and yielding 0, 1, or 2 distinct conics according as the double points are imaginary, coincident, or real.

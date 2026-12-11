@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Einschreibung und Umschreibung zweier Dreiecke
 :canonical_id: Prob. 1
 :order: 2
 :folio: 0071
@@ -12,7 +13,9 @@
 Aufgabe 1
 =========
 
-»Wenn in einer Ebene zwei beliebige Dreiecke gegeben sind, so soll man ein drittes finden, welches zugleich dem ersten um- und dem zweiten eingeschrieben ist.«
+.. enunciation::
+
+   »Wenn in einer Ebene zwei beliebige Dreiecke gegeben sind, so soll man ein drittes finden, welches zugleich dem ersten um- und dem zweiten eingeschrieben ist.«
 
 Es seien :math:`B, B_1, B_2` die Eckpunkte des ersten, und :math:`A, A_1, A_2` die Seiten, und zwar die unbegrenzt verlängerten Seiten des zweiten Dreiecks.
 

@@ -12,6 +12,6 @@
 
 .. rubric:: Anti-Homologous Points & Power Invariant — Folio 0051 (p. 47)
 
-* **Common Power Invariant**: :math:`Aa \cdot Ab_1 = Ac \cdot Ad_1 = P_{A}(M, M_1)`.
-* **Consequence**: Four anti-homologous points :math:`a, b_1, c, d_1` are concyclic, so cross-chords meet directly on the radical axis :math:`rs`.
-* **Geometrographic Cost**: :math:`11R_1 + 6R_2` (:math:`S = 17, E = 11`).
+Completing the circle apparatus of Chapter II, Steiner studies *anti-homologous points*—the points where a ray through a center of similitude :math:`A` or :math:`I` cuts two circles in opposite order relative to homologous radii. Every pair of anti-homologous points maintains the constant power invariant :math:`Aa \cdot Ab_1 = Ac \cdot Ad_1 = P_A(M, M_1)` and lies concyclically on a common circle.
+
+Because opposite cross-chords connecting four anti-homologous points :math:`a, b_1, c, d_1` meet directly on the radical axis :math:`rs`, Steiner obtains an elementary straightedge construction (:math:`11R_1 + 6R_2`, :math:`S = 17`) of the radical axis between a drawn circle and an un-drawn virtual circle.

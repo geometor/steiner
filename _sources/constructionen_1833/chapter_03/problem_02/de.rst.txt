@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Vervielfachung und rationelle Theilung einer Strecke
 :canonical_id: Prob. 2
 :order: 3
 :folio: 0056
@@ -14,6 +15,8 @@
 Zweite Aufgabe
 ==============
 
-»Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
+.. enunciation::
+
+   »Wenn in einer Geraden irgend eine begrenzte Strecke gegeben ist, so soll man a eine andere Strecke finden, welche ein gegebenes Vielfaches von jener ist; oder b die gegebene Strecke in irgend eine gegebene Anzahl gleicher Theile theilen; oder endlich c eine andere Strecke finden, welche zu der gegebenen [71] irgend ein gegebenes rationales Verhältniss hat.«
 
 Man ziehe mit der gegebenen Geraden irgend eine Parallele (erste Aufgabe), so kann sofort die vorgelegte Aufgabe, nach Anleitung von (§ 6, IV.), gelöst werden.

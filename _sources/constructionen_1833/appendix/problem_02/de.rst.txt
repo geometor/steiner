@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Durchschnittspunkte einer Geraden und eines durch fünf Punkte bestimmten Kegelschnittes
 :canonical_id: Prob. 2
 :order: 3
 :folio: 0072

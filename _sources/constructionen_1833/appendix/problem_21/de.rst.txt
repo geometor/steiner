@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Um einen Kegelschnitt ein n-Eck zu umschreiben, dessen Ecken in n gegebenen Geraden liegen
 :canonical_id: Prob. 21
 :order: 22
 :folio: 0080
@@ -12,7 +13,9 @@
 Aufgabe 21
 ==========
 
-[106] »Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
+.. enunciation::
+
+   [106] »Um einen durch irgend fünf Tangenten gegebenen Kegelschnitt ein :math:`n`\ Eck zu beschreiben, welches zugleich irgend einem gegebenen :math:`n`\ Seit eingeschrieben ist (d. h., dessen Ecken zugleich, nach der Reihe, in :math:`n` beliebigen gegebenen Geraden liegen).«
 
 Von diesen zwei Aufgaben hat die erste, oder vielmehr nur ein besonderer Fall derselben, eine seltene Berühmtheit erlangt, indem nämlich die bedeutendsten Mathematiker sich damit beschäftigt haben.\ [*]_ Das Verfahren, durch welches dieselbe mittelst der hier gestatteten Hülfsmittel gelöst werden kann, besteht der Hauptsache nach z. B. in folgendem.
 

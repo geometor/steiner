@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" class="euclid-graphic" data-graphic-id="0023.g1" data-folio="0023" data-graphic="g1" width="400" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 535 445" width="535" height="445" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0023.g1" data-folio="0023" data-graphic="g1">
   <title>Fig. 8 — Three Parallels Dividing a Line in Ratio p:q (§ 8, II)</title>
-  <desc>Three parallels AB, CD, EF cutting transversal AE with AC:CE = AG:GB = p:q.</desc>
+  <desc>Three parallel lines AB, CD, EF cut by transversal ACE and proportional segments.</desc>
   <style>
     :root {
       --geom-fg: #18181b;
@@ -9,6 +9,7 @@
       --geom-poly-fill: #000000;
       --geom-accent: #c88a1e;
       --geom-assert: #16a34a;
+      --geom-coincide: #2563eb;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -18,47 +19,43 @@
         --geom-poly-fill: #d6cfc5;
         --geom-accent: #e8b85a;
         --geom-assert: #5ec27e;
+        --geom-coincide: #60a5fa;
       }
     }
     .euclid-graphic {
       font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
       font-style: normal;
       font-weight: 700;
-      background-color: #ffffff;
       background-color: var(--geom-bg);
     }
     .geom-line {
-      stroke: #18181b;
       stroke: var(--geom-fg);
-      stroke-width: 1.8;
+      stroke-width: 1.9;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
       transition: stroke 0.15s, stroke-width 0.15s;
     }
     .geom-bold {
-      stroke: #18181b;
       stroke: var(--geom-fg);
-      stroke-width: 2.3;
+      stroke-width: 2.5;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
       transition: stroke 0.15s, stroke-width 0.15s;
     }
     .geom-circle {
-      stroke: #18181b;
       stroke: var(--geom-fg);
-      stroke-width: 1.8;
+      stroke-width: 1.9;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
       transition: stroke 0.15s, stroke-width 0.15s;
     }
     .geom-dashed {
-      stroke: #18181b;
       stroke: var(--geom-fg);
-      stroke-width: 1.4;
-      stroke-dasharray: 5, 4;
+      stroke-width: 1.5;
+      stroke-dasharray: 6, 4;
       stroke-linecap: round;
       stroke-linejoin: round;
       fill: none;
@@ -66,9 +63,8 @@
       transition: stroke 0.15s, stroke-width 0.15s;
     }
     .geom-ray {
-      stroke: #18181b;
       stroke: var(--geom-fg);
-      stroke-width: 1.3;
+      stroke-width: 1.4;
       stroke-linecap: round;
       fill: none;
       opacity: 0.85;
@@ -87,36 +83,30 @@
       stroke-linecap: round;
     }
     .geom-polygon {
-      fill: #000000;
       fill: var(--geom-poly-fill);
       fill-opacity: 0.04;
       stroke: none;
       transition: fill-opacity 0.15s, stroke 0.15s;
     }
     .wedge, .angle {
-      fill: #c88a1e;
       fill: var(--geom-accent);
       fill-opacity: 0.24;
-      stroke: #c88a1e;
       stroke: var(--geom-accent);
       stroke-width: 2;
       stroke-linejoin: round;
       transition: opacity 0.12s ease, fill-opacity 0.12s ease;
     }
     .geom-point {
-      fill: #18181b;
       fill: var(--geom-fg);
-      stroke: #ffffff;
       stroke: var(--geom-point-stroke);
       stroke-width: 1.2;
       transition: fill 0.15s, r 0.15s;
     }
     .geom-label {
       font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
-      font-size: 13.5px;
+      font-size: 16px;
       font-weight: 700;
       font-style: normal;
-      fill: #18181b;
       fill: var(--geom-fg);
       user-select: none;
     }
@@ -189,48 +179,52 @@
       <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
     </marker>
   </defs>
-  <g id="elements">
-    <path id="line-A-B" data-ref="[ A B ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 60 250 L 200 250 L 340 250" />
-    <path id="line-C-D" data-ref="[ C D ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 85 155 L 212.5 155 L 340 155" />
-    <path id="line-E-F" data-ref="[ E F ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 110 60 L 212.5 60 L 315 60" />
-    <path id="line-A-E" data-ref="[ A E ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 60 250 L 85 155 L 110 60" />
-    <path id="line-G-C" data-ref="[ G C ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 200 250 L 142.5 202.5 L 85 155" />
-    <path id="line-B-E" data-ref="[ B E ]" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 340 250 L 225 155 L 110 60" />
+  <g data-layer="graphics" id="graphics">
+    <path data-ref="/ E F /" class="geom-line" d="M 123 82 L 245.5 82 L 368 82" />
+    <path data-ref="/ C D /" class="geom-line" d="M 101 184 L 249.5 184 L 398 184" />
+    <path data-ref="/ A B /" class="geom-line" d="M 71.02 323 L 237.51 323 L 404 323" />
+    <path data-ref="/ A E /" class="geom-line" d="M 123 82 L 97.01 202.5 L 71.02 323" />
+    <path data-ref="/ G C /" class="geom-dashed" d="M 263 323 L 182 253.5 L 101 184" />
+    <path data-ref="/ B E /" class="geom-dashed" d="M 404 323 L 263.5 202.5 L 123 82" />
   </g>
-  <g id="graphics">
-    <path id="seg-A-B" data-ref="/ A B /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 60 250 L 200 250 L 340 250" />
-    <path id="seg-C-D" data-ref="/ C D /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 85 155 L 212.5 155 L 340 155" />
-    <path id="seg-E-F" data-ref="/ E F /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 110 60 L 212.5 60 L 315 60" />
-    <path id="seg-A-E" data-ref="/ A E /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 60 250 L 85 155 L 110 60" />
-    <path id="seg-G-C" data-ref="/ G C /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 200 250 L 142.5 202.5 L 85 155" />
-    <path id="seg-B-E" data-ref="/ B E /" class="geom-line" fill="none" stroke="#18181b" stroke-width="1.8" stroke-linecap="round" d="M 340 250 L 225 155 L 110 60" />
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;" opacity="0">
+    <path data-ref="/ E F /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 123 82 L 245.5 82 L 368 82" />
+    <path data-ref="[ E F ]" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 108 82 L 245.5 82 L 383 82" />
+    <path data-ref="/ C D /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 101 184 L 249.5 184 L 398 184" />
+    <path data-ref="[ C D ]" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 46 184 L 237 184 L 428 184" />
+    <path data-ref="/ A B /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 71.02 323 L 237.51 323 L 404 323" />
+    <path data-ref="[ A B ]" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 6.02 323 L 232.51 323 L 459 323" />
+    <path data-ref="/ A E /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 123 82 L 97.01 202.5 L 71.02 323" />
+    <path data-ref="[ A E ]" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 128.9 54.63 L 93.11 220.58 L 57.32 386.54" />
+    <path data-ref="/ G C /" class="geom-dashed geom-overlay" fill="none" stroke="none" opacity="0" d="M 263 323 L 182 253.5 L 101 184" />
+    <path data-ref="/ B E /" class="geom-dashed geom-overlay" fill="none" stroke="none" opacity="0" d="M 404 323 L 263.5 202.5 L 123 82" />
   </g>
-  <g id="highlights" style="pointer-events: none;" opacity="0">
-    <path id="hl-A-B" data-ref="/ A B /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 60 250 L 200 250 L 340 250" />
-    <path id="hl-C-D" data-ref="/ C D /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 85 155 L 212.5 155 L 340 155" />
-    <path id="hl-E-F" data-ref="/ E F /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 110 60 L 212.5 60 L 315 60" />
-    <path id="hl-A-E" data-ref="/ A E /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 60 250 L 85 155 L 110 60" />
-    <path id="hl-G-C" data-ref="/ G C /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 200 250 L 142.5 202.5 L 85 155" />
-    <path id="hl-B-E" data-ref="/ B E /" class="geom-line geom-overlay" fill="none" stroke="none" opacity="0" d="M 340 250 L 225 155 L 110 60" />
+  <g data-layer="elements" id="elements">
+    <path data-ref="[ E F ]" class="geom-line" d="M 108 82 L 245.5 82 L 383 82" />
+    <path data-ref="[ C D ]" class="geom-line" d="M 46 184 L 237 184 L 428 184" />
+    <path data-ref="[ A B ]" class="geom-line" d="M 6.02 323 L 232.51 323 L 459 323" />
+    <path data-ref="[ A E ]" class="geom-line" d="M 128.9 54.63 L 93.11 220.58 L 57.32 386.54" />
   </g>
-  <g id="points">
-    <circle id="pt-A" data-ref="A" class="geom-point" cx="60" cy="250" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-G" data-ref="G" class="geom-point" cx="200" cy="250" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-B" data-ref="B" class="geom-point" cx="340" cy="250" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-C" data-ref="C" class="geom-point" cx="85" cy="155" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-H" data-ref="H" class="geom-point" cx="185" cy="155" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-D" data-ref="D" class="geom-point" cx="340" cy="155" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-E" data-ref="E" class="geom-point" cx="110" cy="60" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
-    <circle id="pt-F" data-ref="F" class="geom-point" cx="315" cy="60" r="3.2" fill="#18181b" stroke="#ffffff" stroke-width="1.2" />
+  <g data-layer="points" id="points">
+    <circle id="pt-E" data-ref="E" class="geom-point" cx="123" cy="82" r="3.2" />
+    <circle id="pt-C" data-ref="C" class="geom-point" cx="101" cy="184" r="3.2" />
+    <circle id="pt-A" data-ref="A" class="geom-point" cx="79" cy="323" r="3.2" />
+    <circle id="pt-A" data-ref="A" class="geom-point" cx="71.02" cy="323" r="3.2" />
+    <circle id="pt-F" data-ref="F" class="geom-point" cx="368" cy="82" r="3.2" />
+    <circle id="pt-H" data-ref="H" class="geom-point" cx="245" cy="184" r="3.2" />
+    <circle id="pt-D" data-ref="D" class="geom-point" cx="398" cy="184" r="3.2" />
+    <circle id="pt-G" data-ref="G" class="geom-point" cx="263" cy="323" r="3.2" />
+    <circle id="pt-B" data-ref="B" class="geom-point" cx="404" cy="323" r="3.2" />
   </g>
-  <g id="labels">
-    <text id="label-A" data-ref="A" class="geom-label" x="46" y="262" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">A</text>
-    <text id="label-G" data-ref="G" class="geom-label" x="196" y="266" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">G</text>
-    <text id="label-B" data-ref="B" class="geom-label" x="346" y="262" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">B</text>
-    <text id="label-C" data-ref="C" class="geom-label" x="71" y="151" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">C</text>
-    <text id="label-H" data-ref="H" class="geom-label" x="181" y="169" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">H</text>
-    <text id="label-D" data-ref="D" class="geom-label" x="348" y="151" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">D</text>
-    <text id="label-E" data-ref="E" class="geom-label" x="96" y="54" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">E</text>
-    <text id="label-F" data-ref="F" class="geom-label" x="323" y="54" fill="#18181b" font-family="sans-serif" font-size="13.5" font-weight="700">F</text>
+  <g data-layer="labels" id="labels">
+    <text id="label-E" data-ref="E" class="geom-label" x="105" y="90">E</text>
+    <text id="label-C" data-ref="C" class="geom-label" x="83" y="192">C</text>
+    <text id="label-A" data-ref="A" class="geom-label" x="61" y="337">A</text>
+    <text id="label-A" data-ref="A" class="geom-label" x="53.02" y="337">A</text>
+    <text id="label-F" data-ref="F" class="geom-label" x="376" y="90">F</text>
+    <text id="label-H" data-ref="H" class="geom-label" x="237" y="202">H</text>
+    <text id="label-D" data-ref="D" class="geom-label" x="406" y="192">D</text>
+    <text id="label-G" data-ref="G" class="geom-label" x="255" y="341">G</text>
+    <text id="label-B" data-ref="B" class="geom-label" x="396" y="341">B</text>
   </g>
 </svg>

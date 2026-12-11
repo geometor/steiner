@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 8
-:excerpt: Finds the intersections of a straight line with a conic determined by four points and one tangent (or four tangents and one point) by reducing via Problems 4–5 to Problem 2.
+:subtitle: Line Intersections with a Conic Given by Four Points and One Tangent
+:excerpt: Given four points and one tangent determining a conic section, let us find its mutual intersection points with a given straight line.
 
 Problem 8
 =========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 8
 
-« *To find the mutual intersection points of a given straight line and a conic section of which (a) four points and one tangent, or (b) four tangents and one point are given.* »
+.. enunciation::
 
-By **Problem 4** (Case a) one finds the point of contact on the given tangent—providing five points on the conic—or by **Problem 5** (Case b) one obtains five tangents, reducing both cases immediately to **Problem 2**.
+   To find the mutual intersection points of a given straight line and a conic section of which *a*) four points and one tangent, or *b*) four tangents and one point are given.
 
 .. toctree::
    :hidden:

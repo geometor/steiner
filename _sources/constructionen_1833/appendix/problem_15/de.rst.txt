@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Tangenten an einen Kegelschnitt durch drei Tangenten nebst zwei Berührungspunkten
 :canonical_id: Prob. 15
 :order: 16
 :folio: 0078

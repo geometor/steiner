@@ -12,9 +12,9 @@
 
 .. rubric:: Lineage of Minimal-Instrument Geometry — Folio 0009 (p. 5)
 
-* **1672 / 1797 — Compass Alone**: :person:`Georg Mohr <mohr>` (:cite:`mohr-1672`) and :person:`Lorenzo Mascheroni <mascheroni>` (:cite:`mascheroni-1797`) demonstrate that the straightedge is dispensable whenever straight lines are represented implicitly by pairs of points.
-* **1759 / 1817 — Transversal & Perspective Precursors**: :person:`Lambert <lambert>` and :person:`Brianchon <brianchon>` construct parallels and harmonic points with straightedge alone given auxiliary figures.
-* **1822 / 1833 — Straightedge + Fixed Circle**: :person:`Poncelet <poncelet>` states the fixed-circle principle; :person:`Steiner <steiner>` supplies a self-contained elementary proof in three chapters (rectilinear harmonic properties, circle similitude/power, and the eight fundamental problems).
+Tracing the lineage of restricted constructions before 1833, Steiner credits :person:`Johann Heinrich Lambert <lambert>` (1759), :person:`Charles-Julien Brianchon <brianchon>` (1817), and :person:`Jean-Victor Poncelet <poncelet>` (:cite:`poncelet-1822`) with anticipating how parallels, harmonic points, and single-circle reductions replace the compass. While Poncelet first stated that one fixed circle suffices, Steiner notes that his own memoir provides the first complete, self-contained elementary demonstration built systematically from first principles.
+
+The treatise is organized into three chapters and an appendix: Chapter I builds affine and harmonic straightedge primitives from rectilinear figures; Chapter II derives pole–polar involutions, similitude centers, and radical axes for circles; and Chapter III solves all eight fundamental Euclidean problems with a single fixed circle before proving in § 19 that the center :math:`M` is indispensable.
 
 .. picture:: /_static/figures/fig_mascheroni_steiner_duality.svg
    :alt: Duality between Mascheroni compass-only geometry and Steiner straightedge-plus-fixed-circle geometry

@@ -1,12 +1,13 @@
 :layout: book
+:canonical_id: §§ 1–2
 :order: 1
 :breadcrumb_title: Introductory Survey
 :title: Introductory Survey
+:subtitle: The Fixed-Circle Theorem and Its Historical Lineage (§§ 1–2)
 :folio: 0007
-:excerpt: Introductory Survey (§§ 1–2) stating Steiner's core thesis that a straightedge and one fixed circle with its center suffice for all Euclidean constructions, and reviewing Mascheroni, Poncelet, Lambert, and Brianchon.
+:excerpt: Every problem of elementary geometry yields to the straightedge alone once one fixed circle and its center M are drawn in the plane; here I state the eight fundamental problems and trace the lineage through Mascheroni and Poncelet.
 :card_image: constructionen_1833/chapter_03/problem_01/0055.g1.svg
 :media_style: vector
-:canonical_id: §§ 1–2
 
 .. _steiner-01-en:
 .. _steiner-01-de:

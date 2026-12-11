@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Gemeinschaftliche Punkte zweier Kegelschnitte mit zwei bekannten gemeinsamen Punkten
 :canonical_id: Prob. 16
 :order: 17
 :folio: 0078
@@ -12,7 +13,9 @@
 Aufgabe 16
 ==========
 
-»Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier gemeinschaftlichen Tangenten finden.«
+.. enunciation::
+
+   »Wenn von zwei Kegelschnitten zwei gemeinschaftliche (oder Durchschnitts-) Punkte und ausserdem von jedem insbesondere irgend drei Punkte gegeben sind, so soll man ihre übrigen zwei gemeinschaftlichen Punkte, sowie ihre vier gemeinschaftlichen Tangenten finden.«
 
 Es mögen die Kegelschnitte durch :math:`K` und :math:`K_1`, ihre gegebenen zwei gemeinschaftlichen Punkte durch :math:`\mathfrak{R}, \mathfrak{S}`, die übrigen gegebenen drei Punkte des Kegelschnitts :math:`K` durch :math:`\mathfrak{A}, \mathfrak{B}, \mathfrak{C}` und die des :math:`K_1` durch :math:`\mathfrak{A}_1, \mathfrak{B}_1, \mathfrak{C}_1` bezeichnet und die gesuchten [103] zwei gemeinschaftlichen Punkte :math:`\mathfrak{r}, \mathfrak{s}` genannt werden: dann kann die Aufgabe unter anderen z. B. wie folgt gelöst werden.
 

@@ -12,5 +12,6 @@
 
 .. rubric:: The Radical Center of Three Circles · Concurrency of Radical Axes — Folio 0050 (p. 46)
 
-* **Concurrency**: :math:`N_1 Q_1 \cap N_2 Q_2 \cap N_3 Q_3 = \{q\}` (whenever centers :math:`M_1, M_2, M_3` are non-collinear).
-* **Equal Tangents**: :math:`qB_1 = qB_2 = qB_3` when :math:`q` is external to all three circles.
+Considering three circles whose centers are non-collinear, Steiner proves that their three pairwise lines of equal powers concur at a single point :math:`q`, the radical center (*Punkt gleicher Potenzen*). Whenever :math:`q` lies outside the three circles, all six tangents drawn from :math:`q` to the three circles have equal length (:math:`qB_1 = qB_2 = qB_3`), and the circle centered at :math:`q` with that tangent radius cuts all three circles orthogonally.
+
+This concurrency furnishes a purely linear bridge for transferring intersections from a drawn auxiliary circle to arbitrary non-drawn circles in § 17 and Chapter III.

@@ -7,16 +7,17 @@
 :track_label: English
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :title: Problem 14
-:excerpt: Finds the intersections of a straight line with the unique conic determined by three points together with the tangents at two of them.
+:subtitle: Line Intersections with a Conic Given by Three Points and Two Tangents at Them
+:excerpt: Given three points on a conic together with the tangents at two of them, let us find its mutual intersection points with a given straight line.
 
 Problem 14
 ==========
 
-.. rubric:: Jakob Steiner — *Die geometrischen Constructionen* (Berlin, 1833 / Leipzig, 1895)
+.. rubric:: Anhang · Aufgabe 14
 
-« *To find the mutual intersection points of a given straight line and a conic given by (a) three points together with the tangents at two of them, or (b) three tangents together with the contact points of two of them.* »
+.. enunciation::
 
-Giving three points and two tangents at two of them fixes a unique conic; **Problem 2** yields its line intersections.
+   To find the mutual intersection points of a given straight line and a conic section given by *a*) three points and the tangents at two of them, or *b*) three tangents and the points of contact of two of them.
 
 .. toctree::
    :hidden:

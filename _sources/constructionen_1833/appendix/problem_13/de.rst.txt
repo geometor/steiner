@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Tangenten an einen Kegelschnitt durch vier Tangenten nebst Berührungspunkt
 :canonical_id: Prob. 13
 :order: 14
 :folio: 0077

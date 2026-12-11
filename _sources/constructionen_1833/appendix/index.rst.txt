@@ -1,15 +1,16 @@
 :layout: book
+:canonical_id: Appendix
 :order: 5
 :breadcrumb_title: Appendix
-:title: Appendix: Miscellaneous Problems, Together with Indications of Their Solution by Means of the Straightedge and a Fixed Circle
+:title: Appendix
+:subtitle: Miscellaneous Problems, Together with Indications of Their Solution by Means of the Straightedge and a Fixed Circle
 :folio: 0070
-:excerpt: The Appendix (§ 20 and Oettingen's 1895 annotations) extends the fixed-circle straightedge method across 22 higher problems covering projective-dual conic incidence, inscribed polygons, and practical field surveying.
+:excerpt: Twenty-two higher problems extend the fixed-circle straightedge method across projective conic intersections, Castillon–Poncelet polygons, and practical surveying around an inaccessible center.
 :card_image: problem_22/0082.g1.svg
 :media_style: vector
-:canonical_id: Appendix
 
-Appendix: Miscellaneous Problems, Together with Indications of Their Solution by Means of the Straightedge and a Fixed Circle
-=============================================================================================================================
+Appendix
+========
 
 .. rubric:: Anhang — Vermischte Aufgaben, nebst Andeutung ihrer Lösung mittelst des Lineals und eines festen Kreises (§ 20, pp. 66–80 / [90]–[110]) & Anmerkungen (pp. 81–85)
 

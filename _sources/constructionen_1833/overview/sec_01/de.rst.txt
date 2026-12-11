@@ -1,5 +1,6 @@
 :type: de
 :layout: book
+:subtitle: Hauptsatz vom festen Hülfskreis und Acht Grundaufgaben
 :canonical_id: § 1
 :order: 1
 :folio: 0007
